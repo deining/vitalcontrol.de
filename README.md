@@ -58,7 +58,7 @@ Transfer the content of this folder to the web server hosting the site `vitalcon
 ## Theming
 
 The VitalControl web site makes use of the [docsy][] hugo theme aimed at technical documentation projects.
-It pulls in the theme component as a [hugo module](https://gohugo.io/hugo-modules/theme-components/).
+It pulls in the theme component as a [hugo module][].
 
 ## Troubleshooting
 
@@ -68,7 +68,7 @@ To do so, clone the latest version of the docsy theme into the parent folder of 
 
 ```shell
 cd /path/to/your/local-site-repo/
-git clone --branch v0.12.0 https://github.com/google/docsy.git ../docsy
+git clone --branch release https://github.com/docsy/docsy.git ../docsy
 ```
 
 Now open the file `hugo.work`, located in the root of your site repo.
@@ -81,4 +81,5 @@ use .
 use ../docsy/
 ```
 
-[docsy]: https://github.com/google/docsy
+[docsy]: https://github.com/docsy/docsy
+[hugo module]: https://gohugo.io/hugo-modules/theme-components/
