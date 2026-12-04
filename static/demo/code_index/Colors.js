@@ -37,10 +37,10 @@ var index;if(!index)throw new Error("The application file '_project.js' isn't ye
 );if(index.jb)throw new Error("The unit file 'Colors.js' included twice!");index.
 jb=(function(){var A=index;var C={};
 
-C.CV=0xFFFFFFFF;C.CL=0xFFE6DED8;C.Rk=0x00000000;C.Text=0xFF333333;C.AV=0xFFB6771A;
-C.Ia=0xFF00DCFF;C.E2=0xFF3DD87D;C.Gn=0xFF001EFF;C.Bm=0xFFFFFFFF;C.Bb=0xFF7B7975;
-C.AfA=0xFFFFB03B;C.Bkf=0xFFD9D2CC;C.ARi=0xFFF5ECE5;C.Am8=0xFF6E6E6E;C.Aeg=0xFF5F5350;
-C.Bpw=0xAA5F5350;C.BkG=0xE6FFFFFF;
+C.CV=0xFFFFFFFF;C.CM=0xFFE6DED8;C.Rx=0x00000000;C.Text=0xFF333333;C.AV=0xFFB6771A;
+C.Ib=0xFF00DCFF;C.E5=0xFF3DD87D;C.Gn=0xFF001EFF;C.Bm=0xFFFFFFFF;C.Bc=0xFF7B7975;
+C.AfL=0xFFFFB03B;C.BkH=0xFFD9D2CC;C.ARJ=0xFFF5ECE5;C.Ang=0xFF6E6E6E;C.Aeq=0xFF5F5350;
+C.BpZ=0xAA5F5350;C.Bk8=0xE6FFFFFF;
 C._Init=function(){};C._ReInit=function(){};C.DJ=function(D){};return C;})();
 
 /* VitalControl demonstration application, © Urban GmbH & Co.KG 2025 */
