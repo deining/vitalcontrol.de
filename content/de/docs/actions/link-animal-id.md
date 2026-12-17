@@ -55,7 +55,7 @@ Um einem Tier, das über eine elektronische Ohrmarke verfügt, eine Ohrmarkennum
 5. Dem Tier wurde erfolgreich eine Ohrmarkennummer zugewiesen.
 
 {{< tabpane >}}
-{{< tab header="Zuordnung mittels Scan einer elektronisches Ohrmarke:" text=true disabled=true />}}
+{{< tab header="Zuordnung mittels Scan einer elektronischen Ohrmarke:" text=true disabled=true />}}
 {{% tab header="Transponderscan" text=true %}}
 ![VitalControl: Menüfolge Aktionen Tier ID zuordnen](../bilder/zuweisung-ohrmarkennummer-scan-transponderscan.png "Tier ID zuordnen")
 {{% /tab %}}

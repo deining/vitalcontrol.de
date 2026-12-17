@@ -27,7 +27,7 @@ weight: 20
 
    ![VitalControl: Reichweitentest: Transponder erkannt](../abbildungen/transponder-erkannt.png "Transponder erkannt")
 
-1. Bewegen Sie den Transponder mehrmals an der Grenze des Lesefelds hin un her. So ermitteln Sie die Lesereichweite des RFID-Scanners in Verbindung mit dem von Ihnen verwendeten Transponder.
+1. Bewegen Sie den Transponder mehrmals an der Grenze des Lesefelds hin und her. So ermitteln Sie die Lesereichweite des RFID-Scanners in Verbindung mit dem von Ihnen verwendeten Transponder.
 
 ## Überprüfung von Transpondern {#transponder-check}
 

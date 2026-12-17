@@ -35,7 +35,7 @@ Je nach Tierart können Sie bis zu 16 verschiedene Aktionen für ein Tier ausfü
 
 > [!NOTE] Hinweis
 >
-> Jede Aktion ist über ein Symbol gekennzeichnet. Bewegen Sie den Mauszeiger über ein Symbol in der obigen Grafik und lassen ihn kurz ruhen. Im einem Tooltip werden ihnen jetzt Infos zur jeweiligen Aktion präsentiert. Klicken Sie auf eines der Symbole, so werden Sie zu einer Beschreibung der jeweiligen Aktion weitergeleitet.
+> Jede Aktion ist über ein Symbol gekennzeichnet. Bewegen Sie den Mauszeiger über ein Symbol in der obigen Grafik und lassen Sie ihn kurz ruhen. In einem Tooltip werden Ihnen jetzt Informationen zur jeweiligen Aktion angezeigt. Klicken Sie auf eines der Symbole, so werden Sie zu einer Beschreibung der jeweiligen Aktion weitergeleitet.
 
 ## Allgemeiner Ablauf
 
@@ -51,7 +51,7 @@ Innerhalb des Menüs &nbsp;<img src="/icons/actions.svg" width="40" align="botto
 
 5. Nachdem Sie die von Ihnen gewünschte(n) Aktion(en) für das Tier durchgeführt haben, kehren Sie wieder zu Schritt 2 `Tierauswahl` zurück. Dazu drücken Sie die linke obere Taste `F1` unterhalb des Symbols <img src="/icons/footer/exit.svg" width="24" align="bottom" alt="Zurück" />&nbsp; `Zurück` links unten in der Fußzeile.
 
-6. Es öffnet sich automatisch wieder das Fenster aus Schritt zwei und Sie können das nächste Tier auswählen oder mittels der Taste `F1` unterhalb des `Zurück`-Symbols in das Hautpmenü zurückspringen.
+6. Es öffnet sich automatisch wieder das Fenster aus Schritt zwei und Sie können das nächste Tier auswählen oder mittels der Taste `F1` unterhalb des `Zurück`-Symbols in das Hauptmenü zurückspringen.
 
 {{< tabpane >}}
 {{< tab header="Allgemeiner Ablauf:" text=true disabled=true />}}

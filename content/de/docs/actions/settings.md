@@ -20,7 +20,7 @@ In diesem Einstellungsmenü legen Sie fest, welche Aktionen Ihnen innerhalb des 
 
 3. Wählen Sie in diesem Menü mit den Pfeiltasten △ ▽ den Menüpunkt `Menüeinträge` aus und bestätigen Sie mit `OK`.
 
-4. Es öffnet sich ein weiteres Untermenü, in dem alle Aktionen aufgelistet sind, die sie sich im Aktionsmenü anzeigen lassen können. Wählen Sie die gewünschte Aktion mit den Pfeiltasten △ ▽ aus und bestätigen Sie mit `OK`. Die Aktion wird Ihnen nun, abhängig von ihrem Ausgangsstatus, angezeigt oder nicht mehr angezeigt. Ein gelbe Kreis markiert angezeigte Aktionen, ein grauer Kreis markiert nicht angezeigte Aktionen.
+4. Es öffnet sich ein weiteres Untermenü, in dem alle Aktionen aufgelistet sind, die Sie sich im Aktionsmenü anzeigen lassen können. Wählen Sie die gewünschte Aktion mit den Pfeiltasten △ ▽ aus und bestätigen Sie mit `OK`. Die Aktion wird Ihnen nun, abhängig von Ihrem Ausgangsstatus, angezeigt oder nicht mehr angezeigt. Ein gelber Kreis markiert angezeigte Aktionen, ein grauer Kreis markiert nicht angezeigte Aktionen.
 
 5. Möchten Sie die `Reihenfolge zurücksetzen`, wählen Sie den entsprechenden Menüpunkt mit den Pfeiltasten aus und bestätigen Sie mit `OK`.
 

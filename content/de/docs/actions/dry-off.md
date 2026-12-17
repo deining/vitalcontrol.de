@@ -11,21 +11,21 @@ Kategorien: [Trockenstellen]
 Tags: [Trockenstellen]
 ---
 {{% alert title="Hinweise" %}}
-Diese Funktion wird ihnen nur bei Kühen angezeigt, nicht aber bei Kälbern oder bei Lämmern.
-Falls diese Funktion von ihnen nicht benötigt wird, können Sie sie im [Einstellungsmenü zu den Aktionen](/docs/aktionen/einstellungen/) deaktivieren.
+Diese Funktion wird Ihnen nur bei Kühen angezeigt, nicht aber bei Kälbern oder bei Lämmern.
+Falls diese Funktion von Ihnen nicht benötigt wird, können Sie sie im [Einstellungsmenü zu den Aktionen](/docs/aktionen/einstellungen/) deaktivieren.
 {{% /alert %}}
 
 ## Trockenstellen {#dry-off}
 
 {{% alert title="Hinweis" %}}
-Abhängig von dem Ausgangsstatus der Kuh können Sie das Tier entweder trockenstellen und somit auf die Trockenstellerliste hinzufügen oder Sie können das Tier als Frischmelker markieren und somit auf die Frischmelkerliste setzen. Die Unterscheidung der Funktion wird durch ein Plus- oder ein Minus-Symbol verdeutlicht.
+Abhängig von dem Ausgangsstatus der Kuh können Sie das Tier entweder trockenstellen und somit zur Trockensteherliste hinzufügen oder Sie können das Tier als Frischmelker markieren und somit auf die Frischmelkerliste setzen. Die Unterscheidung der Funktion wird durch ein Plus- oder ein Minus-Symbol verdeutlicht.
 {{% /alert %}}
 
 ### Eine Kuh trockenstellen {#dry-off-a-cow}
 
 1. Wählen Sie im Hauptbildschirm Ihres VitalControl-Geräts den Menüpunkt &nbsp;<img src="/icons/actions.svg" width="40" align="bottom" alt="Aktionen" /> `Aktionen` und drücken Sie die Taste `OK`.
 
-2. Scannen Sie jetzt den Transponder des Tiers ein. Alternativ können Sie das Tier auch manuell aus der Tierliste auswählen, Bestätigen Sie hierfür mit `OK` und wählen Sie mit den Pfeiltasten △ ▽ die Tier-ID aus. Wählen Sie das Tier dann durch erneutes Drücken von `OK` aus.
+2. Scannen Sie jetzt den Transponder des Tiers ein. Alternativ können Sie das Tier auch manuell aus der Tierliste auswählen. Bestätigen Sie hierfür mit `OK` und wählen Sie mit den Pfeiltasten △ ▽ die Tier-ID aus. Wählen Sie das Tier dann durch erneutes Drücken von `OK` aus.
 
 3. Es öffnet sich ein Untermenü mit den Tieraktionen. Wählen Sie mit den Pfeiltasten ◁ ▷ △ ▽ die Aktion <img src="/icons/actions/dryoff-plus.svg" width="35" align="bottom" alt="Trockenstellen" /> `Trockenstellen` aus und bestätigen Sie mit `OK`.
 
@@ -45,7 +45,7 @@ Abhängig von dem Ausgangsstatus der Kuh können Sie das Tier entweder trockenst
 
 1. Wählen Sie im Hauptbildschirm Ihres VitalControl-Geräts den Menüpunkt &nbsp;<img src="/icons/actions.svg" width="40" align="bottom" alt="Aktionen" /> `Aktionen` und drücken Sie die Taste `OK`.
 
-2. Scannen Sie jetzt den Transponder des Tiers ein. Alternativ können Sie das Tier auch manuell aus der Tierliste auswählen, Bestätigen Sie hierfür mit `OK` und wählen Sie mit den Pfeiltasten △ ▽ die Tier-ID aus. Wählen Sie das Tier dann durch erneutes Drücken von `OK` aus.
+2. Scannen Sie jetzt den Transponder des Tiers ein. Alternativ können Sie das Tier auch manuell aus der Tierliste auswählen. Bestätigen Sie hierfür mit `OK` und wählen Sie mit den Pfeiltasten △ ▽ die Tier-ID aus. Wählen Sie das Tier dann durch erneutes Drücken von `OK` aus.
 
 3. Es öffnet sich ein Untermenü mit den Tieraktionen. Wählen Sie mit den Pfeiltasten ◁ ▷ △ ▽ die Aktion <img src="/icons/actions/dryoff-minus.svg" width="35" align="bottom" alt="Trockenstellen" /> `Trockenstellen` aus und bestätigen Sie mit `OK`.
 

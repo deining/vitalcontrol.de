@@ -14,7 +14,7 @@ Dieser Stick muss zwingend ein Verzeichnis `backup` enthalten, in dem sich eine 
 ![USB-Stick mit Datensicherungsdatei VitalControl](../images/backup-datei.png "USB Stick mit Datei Datensicherung")
 
 {{% alert title="HINWEIS" %}}
-Im Verzeichnis `backup` ihres USB-Sticks können sich mehrere Sicherungsdateien mit der Endung `.vcu` befinden. Das VitalControl-Gerät verwendet für die Rücksicherung immer die Datei mit dem Namen `backup.vcu`, dies ist immer auch die neueste Datei. Wollen Sie eine ältere Sicherungsdateien (mit dem Sicherungsdatum im Dateinamen) zurückspielen, so müssen Sie diese ältere Sicherungsdatei vor der Rücksicherung nach `backup.vcu` umbenennen!
+Im Verzeichnis `backup` Ihres USB-Sticks können sich mehrere Sicherungsdateien mit der Endung `.vcu` befinden. Das VitalControl-Gerät verwendet für die Rücksicherung immer die Datei mit dem Namen `backup.vcu`, dies ist immer auch die neueste Datei. Wollen Sie eine ältere Sicherungsdatei (mit dem Sicherungsdatum im Dateinamen) zurückspielen, so müssen Sie diese ältere Sicherungsdatei vor der Rücksicherung nach `backup.vcu` umbenennen!
 {{% /alert %}}
 
 ## Daten aufs VitalControl zurücksichern {#data-restoration-to-vitalcontrol-device}	
