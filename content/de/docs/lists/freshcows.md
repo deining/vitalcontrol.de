@@ -14,7 +14,7 @@ Tags: [Listen, Frischmelker]
 ## Frischmelkerliste {#fresh-cows-list}
 
 {{% alert title="Erläuterung" %}}
-Beim Management von Frischmelkern ist es gute fachliche Praxis, mehrere Tage nach der Geburt täglich eine Tierkontrolle durchzuführen. Die Frischmelkerliste es VitalControls unterstützt sie bei dieser Tierkontrolle, insbesondere bei der Temperaturerfassung. Für jedes Tier wird mittels eines Säulendiagramms ein Überblick über alle Tage der Kontrollperiode gegeben, jeder Tag der Periode durch eine Säule repräsentiert. Je nach Farbe der Säule (grün, gelb oder rot) ist ersichtlich, ob für das jeweilige Tier an diesem Tag eine normale, eine erhöhte oder kritisch erhöhte Temperatur gemessen wurde.
+Beim Management von Frischmelkern ist es gute fachliche Praxis, mehrere Tage nach der Geburt täglich eine Tierkontrolle durchzuführen. Die Frischmelkerliste des VitalControls unterstützt Sie bei dieser Tierkontrolle, insbesondere bei der Temperaturerfassung. Für jedes Tier wird mittels eines Säulendiagramms ein Überblick über alle Tage der Kontrollperiode gegeben, jeder Tag der Periode durch eine Säule repräsentiert. Je nach Farbe der Säule (grün, gelb oder rot) ist ersichtlich, ob für das jeweilige Tier an diesem Tag eine normale, eine erhöhte oder kritisch erhöhte Temperatur gemessen wurde.
 {{% /alert %}}
 
 In der Frischmelkerliste finden Sie ihre Frischmelker aufgelistet. Tiere, für die eine Abkalbung registriert wurde, erscheinen automatisch auf dieser Liste und werden dort für die von Ihnen [festgelegte Zeitdauer](../../einstellungen/erfassung-tierdaten/#control-period-of-fresh-cows)) angezeigt. Folgende Aktionen stehen Ihnen für diese Liste zur Verfügung:

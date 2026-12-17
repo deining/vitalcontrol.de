@@ -12,7 +12,7 @@ Tags: [Aktionen, Tierhistorie]
 ---
 ## Tierhistorie {#animal-history}
 
-Die Tierhistorie gibt Ihnen einen Überblick über die bisher erfassten Daten und die Entwicklung des ausgewählten Tieres. Die angezeigte Information können Sie frei wählen. Auch können Sie auswählen ob Ihnen die Historie als Tabelle oder als Diagramm dargestellt werden soll. Die Tierhistorie hilft Ihnen besonders bei auffälligen Tieren einzusehen ob und wann diese das letzte Mal auffällig waren. Auch hilft Sie Transparenz zu schaffen sollten mehrere Personen die Tierkontrolle durchführen.
+Die Tierhistorie gibt Ihnen einen Überblick über die erfassten Daten und die Entwicklung des ausgewählten Tieres. Sie können selbst festlegen, welche Informationen angezeigt werden und ob die Historie als Tabelle oder Diagramm erscheint. So erkennen Sie bei auffälligen Tieren schnell, wann sie zuletzt auffällig waren. Außerdem erleichtert die Tierhistorie die Zusammenarbeit, wenn mehrere Personen die Tierkontrolle durchführen.
 
 Um die Tierhistorie einzusehen gehen Sie wie folgt vor:
 

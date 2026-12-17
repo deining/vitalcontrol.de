@@ -21,9 +21,9 @@ Innerhalb dieser Liste finden Sie alle Tiere denen noch keine Ohrmarkennummer zu
 
 3. Es öffnet sich eine Liste mit Ihren Tieren, denen noch keine Ohrmarkennummer zugewiesen wurde.
 
-4. Wählen Sie mit den Pfeiltasten △ ▽ das gewünschte Tier aus und bestätigen Sie mit `OK`. Alternativ können Sie Tier ein suchen. Drücken Sie dazu die mittlere `An/Aus` Taste <img src="/icons/footer/search.svg" width="15" align="bottom" alt="Ohrmarke" /> und nutzen Sie die Pfeiltasten ◁ ▷ △ ▽ um die gewünschten Ziffern der Ohrmarkennummer auszuwählen. Bestätigen Sie abschließend mit `OK`.
+4. Wählen Sie mit den Pfeiltasten △ ▽ das gewünschte Tier aus und bestätigen Sie mit `OK`. Alternativ können Sie ein Tier suchen. Drücken Sie dazu die mittlere `An/Aus` Taste <img src="/icons/footer/search.svg" width="15" align="bottom" alt="Ohrmarke" /> und nutzen Sie die Pfeiltasten ◁ ▷ △ ▽, um die gewünschten Ziffern der Ohrmarkennummer auszuwählen. Bestätigen Sie abschließend mit `OK`.
 
-5. Es öffnet sich ein Untermenü in denen Sie alle Daten für das Tier bearbeiten können. Der Menüpunkt `Ohrmarkennummer` ist automatisch ausgewählt.
+5. Es öffnet sich ein Untermenü, in dem Sie alle Daten für das Tier bearbeiten können. Der Menüpunkt `Ohrmarkennummer` ist automatisch ausgewählt.
 
 6. Bestätigen Sie mit `OK` oder drücken Sie die `An/Aus` Taste. Verwenden Sie die Pfeiltasten ◁ ▷ △ ▽ um die gewünschte Ohrmarkennummer einzustellen. Bestätigen Sie abschließend mit `OK`.
 

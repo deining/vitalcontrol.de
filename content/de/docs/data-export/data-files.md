@@ -31,7 +31,7 @@ Bei allen vier Dateien wird das [CSV](https://de.wikipedia.org/wiki/CSV_(Dateifo
 
 ## Weiterverarbeitung der Daten {#further-processing-of-exported-data}
 
-Sie können jede dieser 4 Exportdateien in einem Tabellenkalkulationsprogramm ihrer Wahl öffnen (wie etwa [Microsoft Excel](https://products.office.com/excel) oder [OpenOffice Calc](https://www.openoffice.org/de/)) und dort eine erweiterte Auswertungen der Daten durchführen. Beispielhaft ist unten die Ansicht der Tabelle `animals.csv` in einem Tabellenkalkulationsprogramm wiedergegeben.
+Sie können jede dieser 4 Exportdateien in einem Tabellenkalkulationsprogramm Ihrer Wahl öffnen (wie etwa [Microsoft Excel](https://products.office.com/excel) oder [OpenOffice Calc](https://www.openoffice.org/de/)) und dort eine erweiterte Auswertung der Daten durchführen. Beispielhaft ist unten die Ansicht der Tabelle `animals.csv` in einem Tabellenkalkulationsprogramm wiedergegeben.
 
 ![Exportierte Tierdaten, geöffnet in Tabellenkalkulationsprogramm](../images/tiere.png "Tabellenkalkulationsprogramm mit Tierdaten")
 
