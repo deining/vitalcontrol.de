@@ -9,7 +9,6 @@ description: >
   Facilite o controle de suas vacas frescas.
 categories: [Listas]
 tags: [Listas, vaca fresca]
-translationKey: lists/fresh-cows
 ---
 ### Lista de vacas frescas {#fresh-cows-list}
 

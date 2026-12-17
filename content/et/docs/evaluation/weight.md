@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Hindamine]
 Sildid: [Hindamine, kaal]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="Vihje" %}}

@@ -3,7 +3,6 @@ title: Provádění akcí na zvířeti
 linkTitle: Akce
 description: Provádění různých akcí na zvířeti.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

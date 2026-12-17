@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Buzağılama]
 Etiketler: [Buzağılama]
-translationKey: actions/calving
 ---
 {{% alert title="İpucu" %}}
 Bu işlev yalnızca inekler için görüntülenir, buzağılar veya kuzular için değil.

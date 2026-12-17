@@ -9,7 +9,6 @@ description: >
   Faciliter kontrollen af dine nykælvere.
 kategorier: [Lister]
 tags: [Lister, nykælver]
-translationKey: lists/fresh-cows
 ---
 ### Liste over nykælvere {#fresh-cows-list}
 

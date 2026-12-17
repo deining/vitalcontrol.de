@@ -9,7 +9,6 @@ description: >
   Hoe een nieuw dier te registreren met het VitalControl-apparaat.
 categorieën: [Nieuw dier]
 tags: [Dieren registreren]
-translationKey: new/animal
 ---
 ## Een nieuw dier aanmaken {#create-a-new-animal}
 

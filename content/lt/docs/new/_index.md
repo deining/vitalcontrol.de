@@ -2,7 +2,6 @@
 title: Veršiavimosi ir įsigytų gyvūnų registracija
 linkTitle: Naujas
 description: Kaip registruoti naujus gyvūnus VitalControl įrenginyje.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

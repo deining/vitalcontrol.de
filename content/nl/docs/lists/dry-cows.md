@@ -9,7 +9,6 @@ description: >
  Bekijk uw lijst met droge koeien.
 categorieën: [Lijsten]
 tags: [Lijsten, droge koe]
-translationKey: lists/dry-cows
 ---
 ## Lijst van droge koeien {#dry-cows-list}
 

@@ -7,7 +7,6 @@ description: >
   Синхронизирайте животните, съхранени на устройството VitalControl, с животните, регистрирани на автоматичната хранилка, и прехвърлете измерените стойности, записани с устройството VitalControl, към хранилката за целите на оценка и по-добра визуализация.
 weight: 20
 categories: [Обмен на данни, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/bg
 ---

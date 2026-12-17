@@ -9,7 +9,6 @@ description: >
  Shranjevanje ustreznih nastavitev za zbiranje podatkov o živalih
 categories: [nastavitve]
 tags: [nastavitve, pridobivanje podatkov]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Pregled {#overview}

@@ -9,7 +9,6 @@ description: >
  Veja informações importantes sobre o seu rebanho.
 categories: [Rebanho]
 tags: [Rebanho, Temperatura, Peso, Avaliação, Dados do animal]
-translationKey: herd
 ---
 ## Rebanho {#herd}
 

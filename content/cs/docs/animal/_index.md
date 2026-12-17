@@ -9,7 +9,6 @@ description: >
  Zobrazte důležité informace týkající se jednotlivých zvířat.
 kategorie: [Zvíře]
 štítky: [Zvíře, Teplota, Výška, Data o zvířatech]
-translationKey: animal/animal
 ---
 ## Zvíře {#animal}
 

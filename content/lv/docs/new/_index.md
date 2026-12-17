@@ -2,7 +2,6 @@
 title: Teliņu un iegādāto dzīvnieku reģistrācija
 linkTitle: Jauns
 description: Kā reģistrēt jaunus dzīvniekus uz VitalControl ierīces.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

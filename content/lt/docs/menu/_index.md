@@ -9,7 +9,6 @@ description: >
   Rodo interaktyvų VitalControl įrenginio meniu medį.
 kategorijos: [Meniu]
 Žymos: [Pagrindinis meniu, Veiksmai]
-translationKey: menu-tree
 no_list: true
 ---
 

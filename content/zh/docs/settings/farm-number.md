@@ -7,7 +7,6 @@ categories: [設定]
 tags: [設定, 農場編號]
 description: >
   在 VitalControl 裝置上永久儲存您的官方十二位數國家農場 ID。
-translationKey: settings/farm-number
 ---
 {{< alert title="注意" >}}
 輸入農場編號目前僅對德國農民有意義。其他國籍的農民目前輸入農場 ID 並**無**益處。這可能會隨著 VitalControl 的未來[韌體版本]({{< relref "../firmware/versions/" >}})而改變。

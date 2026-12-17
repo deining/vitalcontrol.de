@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Priklic informacij o prodajalcu
-translationKey: device/info/about
 ---
 ## Priklic menija "O napravi" {#call-up-menu-about}
 

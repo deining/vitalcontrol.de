@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Categories: [Actions]
 tags: [Actions, groznica, temperatura]
-translationKey: actions/temperature
 ---
 
 ## Mjerenje groznice {#measure-fever}

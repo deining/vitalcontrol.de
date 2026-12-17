@@ -9,7 +9,6 @@ description: >
   Hvordan opprette flere nye dyr på VitalControl-enheten ved hjelp av en enkelt handling.
 categories: [Nye dyr]
 tags: [Nye dyr]
-translationKey: new/animals
 ---
 ## Opprett flere nye dyr {#create-several-new-animals}
 

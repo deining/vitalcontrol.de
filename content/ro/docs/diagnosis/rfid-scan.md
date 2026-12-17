@@ -6,7 +6,6 @@ draft: false
 categorii: [Diagnosis, RFID Scan]
 description: >
   Verificați raza de acțiune a scannerului RFID sau afișați protocolul de citire și numerele stocate pe transpondere necunoscute.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

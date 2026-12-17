@@ -9,7 +9,6 @@ description: >
  Check out your on watch list.
 categories: [Lists]
 tags: [Lists, on watch]
-translationKey: lists/on-watch
 ---
 ## On watch list {#on-watch-list}
 

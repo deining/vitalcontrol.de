@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Actions]
 tags: [Actions, on watch]
-translationKey: actions/on-watch
 ---
 
 ## On watch {#on-watch}

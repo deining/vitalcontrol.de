@@ -6,5 +6,4 @@ description: >
   VitalControl ierīcei ir vairākas savienošanas iespējas efektīvai datu apmaiņai ar citiem aparatūras un programmatūras risinājumiem.
 draft: false
 weight: 20
-translationKey: data-link
 ---

@@ -8,7 +8,6 @@ description: >
   Проверьте драйверы устройства, обновите прошивку и выполните тест дальности
 категории: [Устройство]
 теги: [Устройство]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

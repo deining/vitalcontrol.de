@@ -9,7 +9,6 @@ description: >
   Kasuta vöötkoodi skannerit mitmesuguste loomade registreerimiseks.
 kategooriad: [Hulgi-registreerimine]
 Sildid: [Hulgi-registreerimine]
-translationKey: new/bulk-recording
 ---
 ## Hulgi-registreerimine {#bulk-recording}
 

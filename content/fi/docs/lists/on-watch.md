@@ -9,7 +9,6 @@ description: >
  Tarkista tarkkailulistasi.
 luokat: [Listat]
 tagit: [Listat, On Watch]
-translationKey: lists/on-watch
 ---
 ## Tarkkailulistalla {#on-watch-list}
 

@@ -8,7 +8,6 @@ description: >
   Cihaz sürücülerinizi kontrol edin, donanım yazılımınızı güncelleyin ve menzil testi yapın
 Kategoriler: [Cihaz]
 Etiketler: [Cihaz]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

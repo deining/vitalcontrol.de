@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Műveletek, Műveletek láncolata]
 címkék: [Műveletek, Műveletek láncolata]
-translationKey: actions/settings
 ---
 ## Menüelemek {#menu-items}
 

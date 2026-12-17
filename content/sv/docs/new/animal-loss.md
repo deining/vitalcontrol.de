@@ -9,7 +9,6 @@ description: >
   Hur man registrerar förlusten av ett djur med hjälp av VitalControl-enheten.
 Kategorier: [Animal-loss]
 Taggar: [Animal-loss]
-translationKey: new/animal-loss
 ---
 ## Registrera förlusten av ett djur {#record-the-loss-of-an-animal}
 

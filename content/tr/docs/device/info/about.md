@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Tedarikçi bilgilerini çağır
-translationKey: device/info/about
 ---
 ## Menü "Hakkında" Çağırma {#call-up-menu-about}
 

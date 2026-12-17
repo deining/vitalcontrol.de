@@ -9,7 +9,6 @@ description: >
  Verifică lista vacilor tale uscate.
 categorii: [Liste]
 etichete: [Liste, vacă uscată]
-translationKey: lists/dry-cows
 ---
 ## Lista vacilor uscate {#dry-cows-list}
 

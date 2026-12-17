@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Dispositivo, Exportação de dados]
 tags: [Dispositivo, Exportação de dados]
-translationKey: device/data-management
 no_list: true
 maphilight: true
 ---

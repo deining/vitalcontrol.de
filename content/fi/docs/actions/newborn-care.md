@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 luokat: [Toiminnot]
 tagit: [Toiminnot, vastasyntyneen hoito]
-translationKey: actions/newborn-care
 ---
 
 ## Vastasyntyneen hoito

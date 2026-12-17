@@ -8,7 +8,6 @@ description: >
 categorii: [Export de date]
 etichete: [fișiere de export, temperaturi, greutăți, evaluări]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Informații generale {#general-information}
 

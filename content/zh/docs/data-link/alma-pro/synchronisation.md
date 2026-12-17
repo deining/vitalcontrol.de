@@ -7,7 +7,6 @@ description: >
   將儲存在 VitalControl 裝置上的動物與自動飼料機上註冊的動物同步，並將使用 VitalControl 裝置記錄的測量值傳輸到飼料機以進行評估和更好的可視化。
 weight: 20
 categories: [資料交換, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/zh
 ---

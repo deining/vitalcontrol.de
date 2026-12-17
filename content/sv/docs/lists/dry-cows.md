@@ -9,7 +9,6 @@ description: >
  Kolla in din lista över sinlagda kor.
 Kategorier: [Lists]
 Taggar: [Lists, dry cow]
-translationKey: lists/dry-cows
 ---
 ## Lista över sinlagda kor {#dry-cows-list}
 

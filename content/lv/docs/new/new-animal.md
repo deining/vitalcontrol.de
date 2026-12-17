@@ -9,7 +9,6 @@ description: >
   Kā reģistrēt jaunu dzīvnieku, izmantojot VitalControl ierīci.
 categories: [Jauns dzīvnieks]
 tags: [Reģistrēt dzīvniekus]
-translationKey: new/animal
 ---
 ## Izveidot jaunu dzīvnieku {#create-a-new-animal}
 

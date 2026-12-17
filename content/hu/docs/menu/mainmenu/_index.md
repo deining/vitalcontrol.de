@@ -1,7 +1,6 @@
 ---
 title: Főmenü
 linkTitle: Főmenü
-translationKey: mainmenu
 weight: 130
 no_list: true
 maphilight: true

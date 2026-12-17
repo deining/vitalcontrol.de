@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [settings]
 tags: [settings, 最大年齡, 購買小牛的最大年齡, 動物ID分配]
-translationKey: settings/link-transponder
 ---
 ## 設定購買小牛的最大年齡 {#set-maximum-age-of-purchased-calves}
 要在您的設備上設定 `{{<T "MaxAgeNewOnFarm" >}}`，請按以下步驟操作。

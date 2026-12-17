@@ -9,7 +9,6 @@ description: >
  Zobacz ważne informacje o swoim stadzie.
 kategorie: [Stado]
 tagi: [Stado, Temperatura, Waga, Ocena, Dane zwierząt]
-translationKey: herd
 ---
 ## Stado {#herd}
 

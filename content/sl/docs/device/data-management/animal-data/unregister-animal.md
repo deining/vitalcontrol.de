@@ -8,7 +8,6 @@ description: >
  Odjava živali iz vašega VitalControl.
 Kategorien: [Podatki o živalih]
 Tags: [Podatki o živalih, Odjava]
-translationKey: device/unregister-animals
 ---
 ## Odjava živali {#unregister-animals}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Transponder]
 Sildid: [Transponder]
-translationKey: actions/transponder-unlink
 ---
 {{% alert title="Hoiatus" color="warning" %}}
 See toiming ei ole vaikimisi lubatud! Aktiveerige see, nagu kirjeldatud [toimingute seadistuses](../settings/).

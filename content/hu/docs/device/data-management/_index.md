@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Eszköz, Adat exportálás]
 címkék: [Eszköz, Adat exportálás]
-translationKey: device/data-management
 no_list: true
 maphilight: true
 ---

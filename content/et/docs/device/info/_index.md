@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Seade]
 Sildid: [Seade]
-translationKey: device/info
 no_list: true
 maphilight: true
 ---

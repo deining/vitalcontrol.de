@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Åtgärder, Åtgärdskedja]
 Taggar: [Åtgärder, Åtgärdskedja]
-translationKey: actions/settings
 ---
 ## Menyalternativ {#menu-items}
 

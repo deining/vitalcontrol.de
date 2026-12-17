@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [分娩]
 tags: [分娩]
-translationKey: actions/calving
 ---
 {{% alert title="提示" %}}
 此功能僅顯示於母牛，不適用於小牛或羔羊。

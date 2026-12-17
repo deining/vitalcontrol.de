@@ -9,7 +9,6 @@ description: >
  Efectuați mai multe acțiuni pentru animale consecutiv
 categorii: [Lanț de acțiuni]
 etichete: [Lanț de acțiuni, Acțiuni]
-translationKey: action-chain
 ---
 ## Lanț de acțiuni {#chain-of-actions}
 

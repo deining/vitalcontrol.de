@@ -9,7 +9,6 @@ description: >
  查看您的監控清單。
 categories: [清單]
 tags: [清單, 監控]
-translationKey: lists/on-watch
 ---
 ## 監控清單 {#on-watch-list}
 

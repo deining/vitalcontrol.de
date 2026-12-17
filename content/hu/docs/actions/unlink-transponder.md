@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Transponder]
 címkék: [Transponder]
-translationKey: actions/transponder-unlink
 ---
 {{% alert title="Figyelem" color="warning" %}}
 Ez a művelet alapértelmezés szerint nincs engedélyezve! Aktiválja ezt a [művelet beállítás](../settings/) leírása szerint.

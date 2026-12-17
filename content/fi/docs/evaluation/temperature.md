@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Arviointi]
 tagit: [Arviointi, Lämpötila]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Vihje" %}}
 Oletusasetuksissa kaikki VitalControl-laitteeseen tallennetut eläimet sisältyvät arviointiin. Käyttämällä [suodatinta](../../filter/) voit rajoittaa arvioinnin vain tietylle eläinryhmälle laitteessasi, esimerkiksi vain urospuolisille eläimille tai tiettyyn enimmäisikään saakka.

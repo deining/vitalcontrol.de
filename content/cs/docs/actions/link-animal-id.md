@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Národní ID zvířete]
 štítky: [Národní ID zvířete]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Varování" color="warning" %}}
 Tato akce není ve výchozím nastavení povolena! Aktivujte ji podle popisu v [nastavení akce](../settings/).

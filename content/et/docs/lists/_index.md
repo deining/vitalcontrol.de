@@ -2,7 +2,6 @@
 title: Nimekirjad
 linkTitle: Nimekirjad
 description: Kontrollige oma loomade nimekirju
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

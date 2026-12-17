@@ -8,7 +8,6 @@ description: >
 kategooriad: [Andmete eksport]
 Sildid: [ekspordifailid, temperatuurid, kaalud, hinnangud]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Üldine teave {#general-information}
 

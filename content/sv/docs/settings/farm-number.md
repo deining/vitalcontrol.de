@@ -7,7 +7,6 @@ Kategorier: [Inställningar]
 Taggar: [Inställningar, Gårdsnummer]
 description: >
   Spara ditt officiella tolv-siffriga nationella gårds-ID permanent på VitalControl-enheten.
-translationKey: settings/farm-number
 ---
 {{< alert title="Uppmärksamhet" >}}
 Att ange gårdsnumret är för närvarande endast av intresse för tyska bönder. Bönder från alla andra nationaliteter har för närvarande **inte** nytta av att ange gårds-ID. Detta kan ändras med framtida [firmwareversioner]({{< relref "../firmware/versions/" >}}) av VitalControl.

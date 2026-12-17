@@ -9,7 +9,6 @@ description: >
  Check out your on action list.
 categories: [Lists]
 tags: [Lists, Action]
-translationKey: lists/action
 ---
 ## Action list {#action-list}
 

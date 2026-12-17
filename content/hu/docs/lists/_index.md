@@ -2,7 +2,6 @@
 title: Listák
 linkTitle: Listák
 description: Nézze meg az állatai listáit
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

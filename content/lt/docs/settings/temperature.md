@@ -9,7 +9,6 @@ description: >
  Nustatykite temperatūros nustatymus savo VitalControl įrenginiui
 kategorijos: [settings]
 Žymos: [settings, temperature, threshold, anus spotlight]
-translationKey: settings/temperature
 ---
 ## Nustatykite slenkstį ir temperatūros diapazonus {#set-the-threshold--temperature-ranges}
 {{% alert title = "Patarimas" %}}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Actions]
 štítky: [Actions, Alarm]
-translationKey: actions/alarm
 ---
 
 ## Upozornění {#alert}

@@ -7,5 +7,4 @@ description: >
   Rögzítse a hőmérsékleteket, súlyokat és egészségügyi adatokat könnyedén a VitalControl eszközzel, és importálja a rögzített adatokat a *Herde* szoftverbe.
 weight: 30
 kategóriák: [DSP Herde]
-translationKey: DSPherde
 ---

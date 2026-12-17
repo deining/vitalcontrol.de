@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Értékelés]
 címkék: [Értékelés, Halálozás]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Tipp" %}}
 Az állatszűrőket nem használhatja a veszteségi arány elemzésében. A borjúveszteségeket automatikusan megjelenítjük Önnek.

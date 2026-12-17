@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Seade]
 Sildid: [Seade]
-translationKey: device/flashlight
 ---
 ## Aktiveeri ja deaktiveeri valgus {#activate-and-deactivate-light}
 

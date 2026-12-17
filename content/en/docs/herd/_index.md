@@ -9,7 +9,6 @@ description: >
  View important information about your herd.
 categories: [Herd]
 tags: [Herd, Temperature, Weight, Rating, Animal data]
-translationKey: herd
 maphilight: true
 ---
 

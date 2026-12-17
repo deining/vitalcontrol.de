@@ -6,7 +6,6 @@ draft: false
 categories: [Diagnostika, RFID skeniranje]
 description: >
   Preverite domet vašega RFID skenerja ali prikažite bralni protokol in številke, shranjene na neznanih transponderjih.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

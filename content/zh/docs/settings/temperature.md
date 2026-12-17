@@ -9,7 +9,6 @@ description: >
  設定您的 VitalControl 裝置應用程式的溫度設定
 categories: [settings]
 tags: [settings, temperature, threshold, anus spotlight]
-translationKey: settings/temperature
 ---
 ## 設定閾值和溫度範圍 {#set-the-threshold--temperature-ranges}
 {{% alert title = "提示" %}}

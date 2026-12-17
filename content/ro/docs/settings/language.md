@@ -8,7 +8,6 @@ description: >
   Setează și stochează permanent limba interfeței utilizatorului pe dispozitivul tău VitalControl.
 categorii: [Setări]
 etichete: [Setări, Limbă]
-translationKey: settings/language
 ---
 ## Setarea limbii tale {#setting-your-language}
 

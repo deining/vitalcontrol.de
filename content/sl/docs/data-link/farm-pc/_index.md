@@ -6,7 +6,6 @@ weight: 15
 description: >
  Izvozite podatke o živalih in vrednosti meritev iz naprave VitalControl v več CSV datotek
 categories: [Izvoz podatkov]
-translationKey: farmPC
 ---
 Postopek za izvoz podatkov iz VitalControl na masovno shranjevalno napravo vašega računalnika:
 

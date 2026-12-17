@@ -9,7 +9,6 @@ description: >
  İzleme listenizi kontrol edin.
 Kategoriler: [Listeler]
 Etiketler: [Listeler, izleme]
-translationKey: lists/on-watch
 ---
 ## İzleme listesinde {#on-watch-list}
 

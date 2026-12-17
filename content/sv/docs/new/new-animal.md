@@ -9,7 +9,6 @@ description: >
   Hur man registrerar ett nytt djur med hjälp av VitalControl-enheten.
 Kategorier: [Nytt djur]
 Taggar: [Registrera djur]
-translationKey: new/animal
 ---
 ## Skapa ett nytt djur {#create-a-new-animal}
 

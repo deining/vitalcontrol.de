@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Åtgärder]
 Taggar: [Åtgärder, djurdata, redigera]
-translationKey: actions/edit
 ---
 
 ## Redigera djurdata {#edit-animal-data}

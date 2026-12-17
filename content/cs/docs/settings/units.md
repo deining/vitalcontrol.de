@@ -9,7 +9,6 @@ description: >
  Zde vyberete jednotky pro teplotu a hmotnost.
 kategorie: [settings]
 štítky: [settings, units]
-translationKey: settings/units
 ---
 ## Nastavení jednotky teploty {#set-temperature-unit}
 

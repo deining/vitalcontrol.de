@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [動作, 動作鏈]
 tags: [動作, 動作鏈]
-translationKey: actions/settings
 ---
 ## 選單項目 {#menu-items}
 

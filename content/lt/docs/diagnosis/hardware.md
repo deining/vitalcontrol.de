@@ -3,7 +3,6 @@ title: Aparatinės įrangos komponentų patikrinimas jūsų VitalControl įrengi
 linkTitle: Aparatinė įranga
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Patikrinkite savo VitalControl įrenginio aparatinės įrangos komponentus, ypač jei įtariate aparatinės įrangos gedimą.
 kategorijos: [Diagnostika, Aparatinė įranga]

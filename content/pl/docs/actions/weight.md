@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Actions]
 tagi: [Actions, weight]
-translationKey: actions/weight
 ---
 
 ## Zapisz wagę {#record-weight}

@@ -9,7 +9,6 @@ description: >
   Bruk strekkodeskanneren for å registrere en rekke dyr.
 categories: [Bulk-recording]
 tags: [Bulk-recording]
-translationKey: new/bulk-recording
 ---
 ## Bulk-registrering {#bulk-recording}
 

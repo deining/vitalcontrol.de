@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Procjena]
 tags: [Procjena, težina]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="Savjet" %}}

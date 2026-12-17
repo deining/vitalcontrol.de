@@ -7,7 +7,6 @@ description: >
   Synkroniser dyrene lagret på VitalControl-enheten med dyr administrert av *Herde*-programvaren og overfør målte verdier registrert med VitalControl-enheten til *Herde*-programvaren.
 weight: 20
 categories: [Datautveksling, DSP Herde]
-translationKey: DSPherde/data-exchange
 ---
 Følg trinnene nedenfor for å synkronisere data mellom programvaren `Herde` og VitalControl-enheten:
 

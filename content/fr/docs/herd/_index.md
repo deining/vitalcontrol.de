@@ -9,7 +9,6 @@ description: >
  Voir les informations importantes sur votre troupeau.
 catégories: [Troupeau]
 étiquettes: [Troupeau, Température, Poids, Classement, Données animales]
-translationKey: herd
 ---
 ## Troupeau {#herd}
 

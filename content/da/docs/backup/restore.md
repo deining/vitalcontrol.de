@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Via en datagendannelse kan hele dataen fra en VitalControl-enhed gendannes på en anden enhed ved hjælp af en backupfil.
-translationKey: restore
 ---
 {{% usb-drive/en "For at gendanne en databackup til din VitalControl-enhed," %}}
 

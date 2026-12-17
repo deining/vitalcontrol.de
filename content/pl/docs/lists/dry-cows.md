@@ -9,7 +9,6 @@ description: >
  Sprawdź listę swoich krów zasuszonych.
 kategorie: [Listy]
 tagi: [Listy, krowa zasuszona]
-translationKey: lists/dry-cows
 ---
 ## Lista krów zasuszonych {#dry-cows-list}
 

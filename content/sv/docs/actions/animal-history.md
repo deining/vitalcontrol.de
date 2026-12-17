@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Åtgärder]
 Taggar: [Åtgärder, Djurhistorik]
-translationKey: actions/animalshistory
 ---
 
 ## Djurhistorik {#animal-history}

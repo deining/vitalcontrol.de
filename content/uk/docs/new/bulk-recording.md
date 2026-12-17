@@ -9,7 +9,6 @@ description: >
   Використовуйте сканер штрих-кодів для реєстрації різних тварин.
 categories: [Масова реєстрація]
 tags: [Масова реєстрація]
-translationKey: new/bulk-recording
 ---
 ## Масова реєстрація {#bulk-recording}
 

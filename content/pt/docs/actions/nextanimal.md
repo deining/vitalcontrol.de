@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Actions]
 tags: [Actions]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Próximo animal {#next-animal}

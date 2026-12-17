@@ -9,7 +9,6 @@ description: >
   Tukaj lahko prilagodite več tovarniško nastavljenih standardov glede registracije novih živali zahtevam vaše kmetije.
 categories: [nastavitve]
 tags: [nastavitve, Privzete vrednosti]
-translationKey: settings/new-animals
 ---
 ## Nastavitev privzetih vrednosti {#set-default-values}
 ### Nastavitev zabeležene teže {#set-recorded-weights}

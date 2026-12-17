@@ -9,7 +9,6 @@ description: >
  Pogledajte važne informacije o svom stadu.
 categories: [Stado]
 tags: [Stado, Temperatura, Težina, Ocjena, Podaci o životinjama]
-translationKey: herd
 ---
 ## Stado {#herd}
 

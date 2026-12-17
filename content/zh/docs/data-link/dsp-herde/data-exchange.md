@@ -8,7 +8,6 @@ description: >
   將 VitalControl 設備上儲存的動物與 *Herde* 軟體管理的動物同步，並將使用 VitalControl 設備記錄的測量值傳輸到 *Herde* 軟體。
 weight: 20
 categories: [數據交換, DSP Herde]
-translationKey: DSPherde/data-exchange
 ---
 按照以下步驟同步軟體 `Herde` 與 VitalControl 設備之間的數據：
 

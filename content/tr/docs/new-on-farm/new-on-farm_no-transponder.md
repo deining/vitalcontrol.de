@@ -9,7 +9,6 @@ description: >
   Burada transponderi olmayan yeni hayvanlara bir transponder atarsınız.
 Kategoriler: [Çiftlikte yeni, transponder]
 Etiketler: [Çiftlikte yeni, transponder]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Çiftlikte yeni, transponder yok {#new-on-farm-no-transponder}
 

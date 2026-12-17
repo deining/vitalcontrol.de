@@ -8,7 +8,6 @@ description: >
  Deregistrează animalele din VitalControl-ul tău.
 Kategorien: [Animaldata]
 etichete: [Animaldata, Unregister]
-translationKey: device/unregister-animals
 ---
 ## Deregistrează animale {#unregister-animals}
 

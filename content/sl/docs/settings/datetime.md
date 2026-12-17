@@ -9,7 +9,6 @@ description: >
   Tukaj nastavite datum in čas.
 categories: [Nastavitve]
 tags: [Nastavitve, Datum in čas]
-translationKey: settings/datetime
 ---
 ## Nastavitev datuma {#to-set-the-date}
 {{% alert title="Opozorilo" color="warning" %}}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Novērtēšana]
 tags: [Novērtēšana, Mirstība]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Padoms" %}}
 Jūs nevarat izmantot dzīvnieku filtrus zaudējumu likmes analīzē. Teļi zaudējumi tiek automātiski parādīti jums.

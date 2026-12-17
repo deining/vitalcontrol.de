@@ -9,7 +9,6 @@ description: >
   Hier stelt u de datum en tijd in.
 categorieën: [Instellingen]
 tags: [Instellingen, Datum & Tijd]
-translationKey: settings/datetime
 ---
 ## De datum instellen {#to-set-the-date}
 

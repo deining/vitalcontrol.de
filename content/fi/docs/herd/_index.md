@@ -9,7 +9,6 @@ description: >
  Näytä tärkeää tietoa laumastasi.
 luokat: [Lauma]
 tagit: [Lauma, Lämpötila, Paino, Luokitus, Eläintiedot]
-translationKey: herd
 ---
 ## Lauma {#herd}
 

@@ -6,7 +6,6 @@ weight: 15
 description: >
  VitalControl-laitteesta useisiin CSV-tiedostoihin vietävien eläindatan ja mittausarvojen vienti
 luokat: [Data export]
-translationKey: farmPC
 ---
 Noudata seuraavia ohjeita viedäksesi dataa VitalControl-laitteesta massamuistilaitteeseen tietokoneellasi:
 

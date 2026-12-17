@@ -5,7 +5,6 @@ date: 2023-07-26
 description: >
   Impostazioni del dispositivo e del processo per il tuo dispositivo VitalControl
 weight: 70
-translationKey: settings
 no_list: true
 maphilight: true
 ---

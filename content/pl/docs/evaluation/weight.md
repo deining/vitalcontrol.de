@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Ocena]
 tagi: [Ocena, waga]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="Wskazówka" %}}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Laite]
 tagit: [Laite]
-translationKey: device/temperature-measurement
 ---
 ## Testaa lämpötilan mittausta {#test-temperature-measurement}
 

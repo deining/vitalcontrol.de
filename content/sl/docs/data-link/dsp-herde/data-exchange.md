@@ -7,7 +7,6 @@ description: >
   Sinhronizirajte živali, shranjene na napravi VitalControl, z živalmi, ki jih upravlja programska oprema *Herde*, in prenesite izmerjene vrednosti, zabeležene z napravo VitalControl, v programsko opremo *Herde*.
 weight: 20
 categories: [Izmenjava podatkov, DSP Herde]
-translationKey: DSPherde/data-exchange
 ---
 Sledite spodnjim korakom za sinhronizacijo podatkov med programsko opremo `Herde` in napravo VitalControl:
 

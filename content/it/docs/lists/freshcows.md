@@ -9,7 +9,6 @@ description: >
   Facilita il controllo delle tue vacche fresche.
 categorie: [Lists]
 etichette: [Lists, fresh cow]
-translationKey: lists/fresh-cows
 ---
 ### Elenco delle vacche fresche {#fresh-cows-list}
 

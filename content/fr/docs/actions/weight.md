@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 catégories: [Actions]
 étiquettes: [Actions, poids]
-translationKey: actions/weight
 ---
 
 ## Enregistrer le poids {#record-weight}

@@ -9,7 +9,6 @@ description: >
   Itt állíthatja be az új állatok regisztrációjára vonatkozó gyári alapbeállításokat a farmja igényeihez.
 kategóriák: [settings]
 címkék: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Alapértelmezett értékek beállítása {#set-default-values}
 ### Rögzített súly(ok) beállítása {#set-recorded-weights}

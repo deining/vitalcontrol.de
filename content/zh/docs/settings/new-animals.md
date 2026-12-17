@@ -9,7 +9,6 @@ description: >
   在這裡，您可以根據農場的需求調整多個出廠設定的動物註冊標準。
 categories: [settings]
 tags: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## 設定預設值 {#set-default-values}
 ### 設定記錄的重量 {#set-recorded-weights}

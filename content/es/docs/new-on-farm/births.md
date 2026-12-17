@@ -9,7 +9,6 @@ description: >
   Aquí puedes ver tus nacimientos y crear un archivo de exportación.
 categorías: [Nacimientos]
 etiquetas: [Nacimientos]
-translationKey: new-on-farm/births
 ---
 ## Nacimientos {#births}
 

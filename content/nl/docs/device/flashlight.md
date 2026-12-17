@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorieën: [Apparaat]
 tags: [Apparaat]
-translationKey: device/flashlight
 ---
 ## Licht activeren en deactiveren {#activate-and-deactivate-light}
 

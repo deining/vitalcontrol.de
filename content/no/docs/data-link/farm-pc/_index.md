@@ -6,7 +6,6 @@ weight: 15
 description: >
  Eksporter dyredata og måleverdier fra VitalControl-enheten til flere CSV-filer
 categories: [Dataeksport]
-translationKey: farmPC
 ---
 Følg disse trinnene for å eksportere data fra VitalControl til en masselagringsenhet på din PC:
 

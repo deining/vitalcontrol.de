@@ -9,7 +9,6 @@ description: >
   Hvordan registrere tap av et dyr ved bruk av VitalControl-enheten.
 categories: [Dyretap]
 tags: [Dyretap]
-translationKey: new/animal-loss
 ---
 ## Registrer tap av et dyr {#record-the-loss-of-an-animal}
 

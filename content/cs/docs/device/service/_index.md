@@ -8,7 +8,6 @@ description: >
   Zkontrolujte ovladače zařízení, aktualizujte firmware a proveďte test dosahu
 kategorie: [Zařízení]
 štítky: [Zařízení]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

@@ -7,7 +7,6 @@ description: >
   Synchroniseer de dieren die zijn opgeslagen op het VitalControl-apparaat met dieren die zijn geregistreerd op de automatische voederbak en draag gemeten waarden die zijn opgenomen met het VitalControl-apparaat over naar de voederbak voor evaluatiedoeleinden en betere visualisatie.
 weight: 20
 categories: [Gegevensuitwisseling, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/nl
 ---

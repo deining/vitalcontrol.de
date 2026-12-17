@@ -2,7 +2,6 @@
 title: Eszköz
 linkTitle: Eszköz
 description: Eszköz- és folyamatbeállítások a VitalControl eszközéhez
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [settings]
 tags: [settings, device]
-translationKey: settings/device
 ---
 ## Desligar dispositivo após {#shutdown-device-after}
 Para definir o período de inatividade até que o dispositivo seja desligado, proceda da seguinte forma.

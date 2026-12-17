@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Ocena]
 tagi: [Ocena, Śmiertelność]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Wskazówka" %}}
 Nie możesz używać filtrów zwierząt w analizie wskaźnika strat. Straty cieląt są automatycznie wyświetlane.

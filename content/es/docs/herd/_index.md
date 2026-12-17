@@ -9,7 +9,6 @@ description: >
  Ver información importante sobre tu rebaño.
 categorías: [Rebaño]
 etiquetas: [Rebaño, Temperatura, Peso, Calificación, Datos del animal]
-translationKey: herd
 ---
 ## Rebaño {#herd}
 

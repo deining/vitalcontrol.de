@@ -5,7 +5,6 @@ date: 2017-01-06
 weight: 40
 toc_hide: true
 hide_summary: true
-translationKey: export-birth-db-nais
 description: >
   Експорт народжень, зареєстрованих у VitalControl, до файлу CSV, який можна використовувати для масового звітування про зареєстровані народження до національної служби ідентифікації тварин.
 ---

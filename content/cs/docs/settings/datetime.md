@@ -9,7 +9,6 @@ description: >
   Zde nastavíte datum a čas.
 kategorie: [Nastavení]
 štítky: [Nastavení, Datum a čas]
-translationKey: settings/datetime
 ---
 ## Nastavení data {#to-set-the-date}
 {{% alert title="Varování" color="warning" %}}

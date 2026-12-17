@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Umpeutus]
 tagit: [Umpeutus]
-translationKey: actions/dry-cows
 ---
 
 ## Umpeutus {#dry-off}

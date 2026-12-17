@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Transponderi]
 tagit: [Transponderi]
-translationKey: actions/transponder-unlink
 ---
 {{% alert title="Varoitus" color="warning" %}}
 Tämä toiminto ei ole oletusarvoisesti käytössä! Aktivoi tämä kuten on kuvattu [toiminnon asetuksissa](../settings/).

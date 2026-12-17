@@ -9,7 +9,6 @@ description: >
  Εδώ επιλέγετε μονάδες για τη θερμοκρασία και τη μάζα.
 κατηγορίες: [settings]
 ετικέτες: [settings, units]
-translationKey: settings/units
 ---
 ## Ρύθμιση μονάδας θερμοκρασίας {#set-temperature-unit}
 

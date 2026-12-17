@@ -9,7 +9,6 @@ description: >
   Bekijk uw alarmlijst.
 categorieën: [Lijsten]
 tags: [Lijsten, alarm]
-translationKey: lists/alarm
 ---
 ## Alarmlijst {#alarm-list}
 

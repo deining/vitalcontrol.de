@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Kuidas installida VCSynchronizer tarkvara oma Windowsi arvutisse
-translationKey: vcsynchronizer/installation  
 ---
 1. Laadi alla [installifail](/download/SetupVitalControlSynchronizer.exe) VC Synchronizer tarkvara jaoks.
 

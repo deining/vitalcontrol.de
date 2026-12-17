@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [裝置]
 tags: [裝置]
-translationKey: device/flashlight
 ---
 ## 啟用和停用燈光 {#activate-and-deactivate-light}
 

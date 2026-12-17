@@ -2,7 +2,6 @@
 title: Değerlendirme
 linkTitle: Değerlendirme
 description: Depolanan verilerinizi değerlendirin.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

@@ -8,7 +8,6 @@ description: >
   Tarkista laitteesi ajurit, päivitä laiteohjelmistosi ja suorita kantomatkan testaus
 luokat: [Laite]
 tagit: [Laite]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

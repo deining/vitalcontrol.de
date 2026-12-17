@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akce]
 štítky: [Akce, Historie zvířat]
-translationKey: actions/animalshistory
 ---
  
 ## Historie zvířat {#animal-history}

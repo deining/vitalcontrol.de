@@ -3,7 +3,6 @@ title: Tarkista VitalControl-laitteesi laitteistokomponentit
 linkTitle: Laitteisto
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Tarkista VitalControl-laitteesi laitteistokomponentit, erityisesti jos epäilet laitteistovikaa.
 luokat: [Diagnostiikka, Laitteisto]

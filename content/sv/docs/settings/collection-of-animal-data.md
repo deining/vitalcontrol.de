@@ -9,7 +9,6 @@ description: >
  Lagring av relevanta inställningar för insamling av djurdata
 Kategorier: [settings]
 Taggar: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Översikt {#overview}

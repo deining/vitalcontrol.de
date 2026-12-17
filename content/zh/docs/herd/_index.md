@@ -9,7 +9,6 @@ description: >
  查看有關您的畜群的重要資訊。
 categories: [畜群]
 tags: [畜群, 溫度, 重量, 評分, 動物資料]
-translationKey: herd
 ---
 ## 畜群 {#herd}
 

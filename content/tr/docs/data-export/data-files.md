@@ -8,7 +8,6 @@ description: >
 Kategoriler: [Veri dışa aktarma]
 Etiketler: [dışa aktarma dosyaları, sıcaklıklar, ağırlıklar, derecelendirmeler]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Genel bilgiler {#general-information}
 

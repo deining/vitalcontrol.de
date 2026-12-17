@@ -9,7 +9,6 @@ description: >
  Тут ви можете переглянути всіх тварин, яким ще не призначено національний ідентифікатор тварини, та призначити національний ідентифікатор тварини.
 categories: [New on farm]
 tags: [New on farm]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Національний ідентифікатор тварини не призначено {#no-national-animal-id-assigned}
 

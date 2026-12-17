@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Дії]
 tags: [Дії]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Наступна тварина {#next-animal}

@@ -7,7 +7,6 @@ description: >
   Синхронизируйте животных, хранящихся на устройстве VitalControl, с животными, зарегистрированными на автоматической кормушке, и передавайте измеренные значения, записанные с помощью устройства VitalControl, на кормушку для целей оценки и лучшей визуализации.
 weight: 20
 categories: [Обмен данными, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/ru
 ---

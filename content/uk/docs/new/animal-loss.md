@@ -9,7 +9,6 @@ description: >
   Як зареєструвати втрату тварини за допомогою пристрою VitalControl.
 categories: [Втрата тварини]
 tags: [Втрата тварини]
-translationKey: new/animal-loss
 ---
 ## Запис втрати тварини {#record-the-loss-of-an-animal}
 

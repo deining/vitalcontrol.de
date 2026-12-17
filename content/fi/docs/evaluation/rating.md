@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Arviointi]
 tagit: [Arviointi, Arvostelu]
-translationKey: evaluation/rating
 ---
 {{% alert title="Vihje" %}}
 Oletusasetuksissa kaikki VitalControl-laitteeseen tallennetut eläimet sisältyvät arviointiin. Käyttämällä [suodatinta](../../filter/) voit rajoittaa arvioinnin vain tiettyyn eläinryhmään laitteellasi, esim. vain urospuolisiin eläimiin tai tiettyyn enimmäisikään asti.

@@ -7,7 +7,6 @@ kategorie: [Settings]
 tagi: [Settings, Farm number]
 description: >
   Trwale zapisz swój oficjalny dwunastocyfrowy krajowy identyfikator gospodarstwa na urządzeniu VitalControl.
-translationKey: settings/farm-number
 ---
 {{< alert title="Attention" >}}
 Wprowadzenie numeru gospodarstwa jest obecnie istotne tylko dla niemieckich rolników. Rolnicy innych narodowości obecnie **nie** odnoszą korzyści z wprowadzenia identyfikatora gospodarstwa. Może się to zmienić w przyszłych [wersjach oprogramowania]({{< relref "../firmware/versions/" >}}) VitalControl.

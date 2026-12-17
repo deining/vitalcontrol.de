@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorieën: [instellingen]
 tags: [instellingen, apparaat]
-translationKey: settings/device
 ---
 ## Zet uit na {#shutdown-device-after}
 

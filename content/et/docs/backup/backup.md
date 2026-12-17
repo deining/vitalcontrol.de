@@ -7,7 +7,6 @@ description: >
   Andmete varundamise teel luuakse varundusfail, mis sisaldab kõiki VitalControl seadmes talletatud andmeid.
 kategooriad: [Andmete varundamine]
 Sildid: [varundusfail, USB mälupulk]
-translationKey: backup
 ---
 {{% usb-drive/et "Selleks, et teostada oma seadmele andmete varundamist," %}}
 

@@ -9,7 +9,6 @@ description: >
   Kako registrirati novo telitev z napravo VitalControl.
 categories: [Telitev]
 tags: [Telitev]
-translationKey: new/calving
 ---
 ## Registracija telitve {#register-a-calving}
 

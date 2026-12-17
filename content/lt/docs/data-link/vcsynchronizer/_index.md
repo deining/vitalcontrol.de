@@ -5,7 +5,6 @@ date: 2023-07-19
 description: >
   Programa duomenų sinchronizavimui tarp VitalControl ir trečiųjų šalių programų.
 weight: 10
-translationKey: vcsynchronizer
 ---
 #### VCSynchronizer versija {{% version/vcsynchronizer component="vcsynchronizer" %}}, {{% version/vcsynchronizer component="vcsynchronizer" info="date" %}}
 

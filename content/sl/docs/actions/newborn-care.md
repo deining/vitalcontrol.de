@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 categories: [Dejanja]
 tags: [Dejanja, nega novorojenčka]
-translationKey: actions/newborn-care
 ---
 
 ## Nega novorojenčka

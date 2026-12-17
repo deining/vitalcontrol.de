@@ -6,5 +6,4 @@ weight: 50
 draft: false
 description: >
   Hooldusega seotud teemad ja funktsioonid, mis on kasulikud tõrkeotsinguks.
-translationKey: vcsynchronizer/maintenance  
 ---

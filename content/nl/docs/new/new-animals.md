@@ -9,7 +9,6 @@ description: >
   Hoe u meerdere nieuwe dieren tegelijkertijd kunt aanmaken op het VitalControl-apparaat met één enkele actie.
 categorieën: [Nieuwe dieren]
 tags: [Nieuwe dieren]
-translationKey: new/animals
 ---
 ## Meerdere nieuwe dieren aanmaken {#create-several-new-animals}
 

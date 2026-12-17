@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Действия]
 теги: [Действия, жар, температура]
-translationKey: actions/temperature
 ---
 
 ## Измерение жара {#measure-fever}

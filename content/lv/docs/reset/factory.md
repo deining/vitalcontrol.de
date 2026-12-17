@@ -6,7 +6,6 @@ weight: 20
 description: >
   Atjaunot noklusējuma vērtības jūsu VitalControl ierīcē, veicot rūpnīcas atiestatīšanu.
 categories: [Atiestatīšana]
-translationKey: reset/factory
 ---
 ## Rūpnīcas atiestatīšanas veikšana {#performing-a-factory-reset}
 

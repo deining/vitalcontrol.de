@@ -8,7 +8,6 @@ description: >
   Ρυθμίστε και αποθηκεύστε μόνιμα τη γλώσσα του χρήστη στη συσκευή σας VitalControl.
 κατηγορίες: [Ρυθμίσεις]
 ετικέτες: [Ρυθμίσεις, Γλώσσα]
-translationKey: settings/language
 ---
 ## Ρύθμιση της γλώσσας σας {#setting-your-language}
 

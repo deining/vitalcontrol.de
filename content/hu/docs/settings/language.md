@@ -8,7 +8,6 @@ description: >
   Állítsa be és tárolja véglegesen a felhasználói felület nyelvét a VitalControl készülékén.
 kategóriák: [Beállítások]
 címkék: [Beállítások, Nyelv]
-translationKey: settings/language
 ---
 ## Nyelv beállítása {#setting-your-language}
 

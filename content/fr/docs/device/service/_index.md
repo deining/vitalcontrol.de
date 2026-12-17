@@ -8,7 +8,6 @@ description: >
   Vérifiez vos pilotes de périphérique, mettez à jour votre firmware et effectuez un test de portée
 catégories: [Appareil]
 étiquettes: [Appareil]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

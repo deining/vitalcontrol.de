@@ -2,7 +2,6 @@
 title: Vasikate ja ostetud loomade registreerimine
 linkTitle: Uus
 description: Kuidas registreerida uusi loomi VitalControl seadmel.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

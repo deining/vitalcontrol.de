@@ -9,7 +9,6 @@ description: >
  Perform multiple animal actions subsequently
 categories: [Chain of actions]
 tags: [Chain of actions, Actions]
-translationKey: action-chain
 ---
 ## Chain of actions {#chain-of-actions}
 

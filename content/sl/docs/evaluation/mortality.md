@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Ocena]
 tags: [Ocena, Smrtnost]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Namig" %}}
 V analizi stopnje izgube ne morete uporabljati filtrov za živali. Izgube telet so vam samodejno prikazane.

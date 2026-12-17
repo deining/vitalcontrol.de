@@ -9,7 +9,6 @@ description: >
   Parāda VitalControl ierīces interaktīvo izvēlnes koku.
 Categories: [Izvēlne]
 tags: [Galvenā izvēlne, Darbības]
-translationKey: menu-tree
 no_list: true
 ---
 

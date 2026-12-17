@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 catégories: [Veaux]
 étiquettes: [Veaux]
-translationKey: actions/calving
 ---
 {{% alert title="Astuce" %}}
 Cette fonction est uniquement affichée pour les vaches, mais pas pour les veaux ou les agneaux.

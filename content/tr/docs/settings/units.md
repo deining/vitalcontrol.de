@@ -9,7 +9,6 @@ description: >
  Burada sıcaklık ve kütle için birimleri seçersiniz.
 Kategoriler: [settings]
 Etiketler: [settings, units]
-translationKey: settings/units
 ---
 ## Sıcaklık birimini ayarlama {#set-temperature-unit}
 

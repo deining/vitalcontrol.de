@@ -7,7 +7,6 @@ description: >
 date: 2023-07-26
 luokat: [Suodatin]
 tagit: [Suodatin]
-translationKey: filter
 ---
 ## Suodattimien käyttö {#applying-filters}
 

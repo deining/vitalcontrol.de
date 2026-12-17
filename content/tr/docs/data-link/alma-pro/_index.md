@@ -7,5 +7,4 @@ description: >
   Tüm hayvanları besleyiciden VitalControl cihazına aktarın ve kaydedilen sıcaklıkları, ağırlıkları ve hayvan değerlendirmelerini besleyiciye aktarın.
 weight: 20
 Kategoriler: [Alma Pro]
-translationKey: alma-pro
 ---

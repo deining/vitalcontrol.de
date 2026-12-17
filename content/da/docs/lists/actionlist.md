@@ -9,7 +9,6 @@ description: >
  Tjek din handlingsliste.
 kategorier: [Lister]
 tags: [Lister, Handling]
-translationKey: lists/action
 ---
 ## Handlingsliste {#action-list}
 

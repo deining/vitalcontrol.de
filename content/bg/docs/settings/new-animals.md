@@ -9,7 +9,6 @@ description: >
   Тук можете да настроите няколко фабрично зададени стандарта относно регистрацията на нови животни според изискванията на вашата ферма.
 категории: [settings]
 тагове: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Задаване на стандартни стойности {#set-default-values}
 ### Задаване на записани тегла {#set-recorded-weights}

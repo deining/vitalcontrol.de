@@ -8,7 +8,6 @@ description: >
  Відреєструйте тварин з вашого VitalControl.
 Kategorien: [Animal data]
 Tags: [Animal data, Unregister]
-translationKey: device/unregister-animals
 ---
 ## Відреєструвати тварин {#unregister-animals}
 

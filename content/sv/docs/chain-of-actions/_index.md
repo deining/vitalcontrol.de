@@ -9,7 +9,6 @@ description: >
  Utför flera djuråtgärder efter varandra
 Kategorier: [Kedja av åtgärder]
 Taggar: [Kedja av åtgärder, Åtgärder]
-translationKey: action-chain
 ---
 ## Kedja av åtgärder {#chain-of-actions}
 

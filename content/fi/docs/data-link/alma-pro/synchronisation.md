@@ -7,7 +7,6 @@ description: >
   Synkronoi VitalControl-laitteeseen tallennetut eläimet automaattiruokkijaan rekisteröityjen eläinten kanssa ja siirrä VitalControl-laitteella mitatut arvot ruokkijaan arviointia ja parempaa visualisointia varten.
 weight: 20
 categories: [Datan vaihto, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/fi
 ---

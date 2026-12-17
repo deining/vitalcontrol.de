@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [settings]
 tags: [settings, Maksimal alder, maksimal alder for kjøpte kalver, Tildeling dyre-ID]
-translationKey: settings/link-transponder
 ---
 ## Sett maksimal alder for kjøpte kalver {#set-maximum-age-of-purchased-calves}
 For å sette `{{<T "MaxAgeNewOnFarm" >}}` på enheten din, gjør følgende.

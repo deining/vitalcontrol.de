@@ -5,7 +5,6 @@ weight: 30
 date: 2017-01-05
 toc_hide: true
 hide_summary: true
-translationKey: import-db-nais
 description: >
  Uvozite živali iz vaše črede iz nacionalne baze podatkov o živalih vaše države v VitalControl.
 ---

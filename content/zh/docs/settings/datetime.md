@@ -9,7 +9,6 @@ description: >
   在此設定日期和時間。
 categories: [設定]
 tags: [設定, 日期和時間]
-translationKey: settings/datetime
 ---
 ## 設定日期 {#to-set-the-date}
 {{% alert title="警告" color="warning" %}}

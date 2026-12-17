@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Acțiuni]
 etichete: [Acțiuni, date animal, editare]
-translationKey: actions/edit
 ---
 
 ## Editare date animal {#edit-animal-data}

@@ -9,7 +9,6 @@ description: >
   Taze ineklerinizi kontrol etmeyi kolaylaştırın.
 Kategoriler: [Listeler]
 Etiketler: [Listeler, taze inek]
-translationKey: lists/fresh-cows
 ---
 ### Taze inekler listesi {#fresh-cows-list}
 

@@ -7,5 +7,4 @@ description: >
   Імпортуйте всіх тварин з годівниці на пристрій VitalControl та передайте записані температури, ваги та оцінки тварин до годівниці.
 weight: 20
 categories: [Alma Pro]
-translationKey: alma-pro
 ---

@@ -2,7 +2,6 @@
 title: Ierīce
 linkTitle: Ierīce
 description: Ierīces un procesa iestatījumi jūsu VitalControl ierīcei
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

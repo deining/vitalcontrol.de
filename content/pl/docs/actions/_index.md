@@ -3,7 +3,6 @@ title: Wykonywanie działań na zwierzęciu
 linkTitle: Działania
 description: Wykonywanie różnych działań na zwierzęciu.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

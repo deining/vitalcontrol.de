@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Transponder]
 Etiketler: [Transponder]
-translationKey: actions/transponder-unlink
 ---
 {{% alert title="Uyarı" color="warning" %}}
 Bu eylem varsayılan olarak etkinleştirilmemiştir! Bunu [eylem ayarı](../settings/) bölümünde açıklandığı gibi etkinleştirin.

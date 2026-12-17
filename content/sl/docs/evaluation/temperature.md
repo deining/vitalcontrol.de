@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Evaluation]
 tags: [Evaluation, Temperature]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Namig" %}}
 V privzeti nastavitvi so v oceno vključene vse živali, shranjene na VitalControl. Z uporabo [filtra](../../filter/) lahko omejite oceno na podmnožico živali na vaši napravi, npr. samo na moške živali ali na živali do določene največje starosti.

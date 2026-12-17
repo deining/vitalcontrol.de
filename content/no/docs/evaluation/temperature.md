@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Evaluation]
 tags: [Evaluation, Temperature]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Hint" %}}
 I standardinnstillingen er alle dyr lagret på VitalControl inkludert i evalueringen. Ved å bruke et [filter](../../filter/) kan du begrense evalueringen til et delsett av dyrene på enheten din, f.eks. kun til hannlige dyr eller til dyr opp til en viss maksimal alder.

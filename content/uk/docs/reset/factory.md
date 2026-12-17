@@ -6,7 +6,6 @@ weight: 20
 description: >
   Відновлення значень за замовчуванням на вашому пристрої VitalControl шляхом виконання заводського скидання.
 categories: [Скидання]
-translationKey: reset/factory
 ---
 ## Виконання заводського скидання {#performing-a-factory-reset}
 

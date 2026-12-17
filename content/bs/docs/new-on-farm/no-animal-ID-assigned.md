@@ -9,7 +9,6 @@ description: >
  Ovdje možete vidjeti sve životinje kojima još nije dodijeljen nacionalni ID životinje i dodijeliti im nacionalni ID životinje.
 categories: [Novo na farmi]
 tags: [Novo na farmi]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Nije dodijeljen nacionalni ID životinje {#no-national-animal-id-assigned}
 

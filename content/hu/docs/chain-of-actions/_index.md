@@ -9,7 +9,6 @@ description: >
  Több állati akció egymás utáni végrehajtása
 kategóriák: [Akciólánc]
 címkék: [Akciólánc, Akciók]
-translationKey: action-chain
 --- 
 ## Akciólánc {#chain-of-actions}
 

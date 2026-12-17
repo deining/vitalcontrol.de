@@ -8,7 +8,6 @@ description: >
   Sprawdź sterowniki urządzeń, zaktualizuj oprogramowanie układowe i przeprowadź test zasięgu
 kategorie: [Urządzenie]
 tagi: [Urządzenie]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

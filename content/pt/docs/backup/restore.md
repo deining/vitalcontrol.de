@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Via uma restauração de dados, todos os dados de um dispositivo VitalControl podem ser restaurados em um dispositivo diferente usando um arquivo de backup.
-translationKey: restore
 ---
 {{% usb-drive/en "Para restaurar um backup de dados no seu dispositivo VitalControl," %}}
 

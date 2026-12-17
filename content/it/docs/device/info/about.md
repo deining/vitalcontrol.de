@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Richiamare le informazioni del fornitore
-translationKey: device/info/about
 ---
 ## Richiamare il menu "Informazioni" {#call-up-menu-about}
 

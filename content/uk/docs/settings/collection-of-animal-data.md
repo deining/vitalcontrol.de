@@ -9,7 +9,6 @@ description: >
  Зберігання відповідних налаштувань для збору даних про тварин
 categories: [settings]
 tags: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Огляд {#overview}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [settings]
 etichete: [settings, Maximum age, maximum age of purchased calves, Assignment animal ID]
-translationKey: settings/link-transponder
 ---
 ## Setează vârsta maximă a vițeilor achiziționați {#set-maximum-age-of-purchased-calves}
 Pentru a seta `{{<T "MaxAgeNewOnFarm" >}}` pe dispozitivul tău, urmează pașii de mai jos.

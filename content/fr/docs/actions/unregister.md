@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 catégories: [Actions]
 étiquettes: [Actions, Désinscription]
-translationKey: actions/unregister
 ---
 {{% alert title="Attention" color="warning" %}}
 Dès que vous supprimez l'enregistrement des données de l'animal, il n'est plus disponible pour des fins d'évaluation ! Si vous désinscrivez un animal, mais souhaitez par exemple évaluer à nouveau le développement de l'animal par la suite, vous devez conserver l'enregistrement des données de l'animal !

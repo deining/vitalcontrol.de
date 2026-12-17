@@ -9,7 +9,6 @@ description: >
   Полегшення контролю ваших свіжих корів.
 categories: [Lists]
 tags: [Lists, fresh cow]
-translationKey: lists/fresh-cows
 ---
 ### Список свіжих корів {#fresh-cows-list}
 

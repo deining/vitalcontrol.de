@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Evaluation]
 tags: [Evaluation, Temperature]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Hint" %}}
 In the default setting, all animals stored on the VitalControl are included in the evaluation. By using a [filter](../../filter/) you can restrict the evaluation to a subset of the animals on your device, e.g. only to male animals or to animals up to a certain maximum age.

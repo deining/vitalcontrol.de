@@ -8,7 +8,6 @@ description: >
  Ici, vous sélectionnez les unités pour la température et la masse.
 catégories: [settings]
 étiquettes: [settings, units]
-translationKey: settings/units
 ---
 ## Définir l'unité de température {#set-temperature-unit}
 

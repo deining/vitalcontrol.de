@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [settings]
 Sildid: [settings, device]
-translationKey: settings/device
 ---
 ## Lülita seade välja pärast {#shutdown-device-after}
 Seadistamaks aega, mis kulub tegevusetuseni, mil seade lülitub välja, toimige järgnevalt.

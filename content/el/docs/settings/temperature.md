@@ -9,7 +9,6 @@ description: >
  Ρυθμίστε τις ρυθμίσεις θερμοκρασίας για την εφαρμογή της συσκευής σας VitalControl
 κατηγορίες: [settings]
 ετικέτες: [settings, temperature, threshold, anus spotlight]
-translationKey: settings/temperature
 ---
 ## Ρύθμιση των ορίων & εύρους θερμοκρασιών {#set-the-threshold--temperature-ranges}
 {{% alert title = "Συμβουλή" %}}

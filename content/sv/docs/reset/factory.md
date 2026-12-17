@@ -6,7 +6,6 @@ weight: 20
 description: >
   Återställ standardvärden på din VitalControl-enhet genom att utföra en fabriksåterställning.
 Kategorier: [Återställning]
-translationKey: reset/factory
 ---
 ## Utföra en fabriksåterställning {#performing-a-factory-reset}
 

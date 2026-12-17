@@ -2,7 +2,6 @@
 title: Nauji ūkyje
 linkTitle: Nauji ūkyje
 description: Tvarkykite savo naujus gyvūnus.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

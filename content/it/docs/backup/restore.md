@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Tramite un ripristino dei dati, l'intero set di dati di un dispositivo VitalControl può essere ripristinato su un altro dispositivo utilizzando un file di backup.
-translationKey: restore
 ---
 {{% usb-drive/it "Per ripristinare un backup dei dati sul tuo dispositivo VitalControl," %}}
 

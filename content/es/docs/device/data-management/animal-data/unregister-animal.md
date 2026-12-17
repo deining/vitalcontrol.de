@@ -8,7 +8,6 @@ description: >
  Desregistrar animales de tu VitalControl.
 Kategorien: [Animaldata]
 etiquetas: [Animaldata, Dar de baja]
-translationKey: device/unregister-animals
 ---
 ## Desregistrar animales {#unregister-animals}
 

@@ -5,7 +5,6 @@ date: 2017-01-06
 weight: 40
 toc_hide: true
 hide_summary: true
-translationKey: export-birth-db-nais
 description: >
   Εξαγωγή των καταγεγραμμένων γεννήσεων με το VitalControl σε αρχείο CSV, το οποίο μπορεί να χρησιμοποιηθεί για μαζική αναφορά των καταγεγραμμένων γεννήσεων στην εθνική υπηρεσία ταυτοποίησης ζώων.
 ---

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [settings]
 Etiketler: [settings, Maksimum yaş, satın alınan buzağıların maksimum yaşı, Hayvan kimliği ataması]
-translationKey: settings/link-transponder
 ---
 ## Satın alınan buzağıların maksimum yaşını ayarlayın {#set-maximum-age-of-purchased-calves}
 Cihazınızda `{{<T "MaxAgeNewOnFarm" >}}` ayarlamak için aşağıdaki adımları izleyin.

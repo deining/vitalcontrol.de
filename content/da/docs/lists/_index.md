@@ -2,7 +2,6 @@
 title: Lister
 linkTitle: Lister
 description: Tjek listerne over dine dyr
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

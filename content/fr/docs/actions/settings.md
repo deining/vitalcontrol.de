@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 catégories: [Actions, Chaîne d'actions]
 étiquettes: [Actions, Chaîne d'actions]
-translationKey: actions/settings
 ---
 ## Éléments de menu {#menu-items}
 

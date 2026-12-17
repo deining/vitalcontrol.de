@@ -2,7 +2,6 @@
 title: Vasikoiden ja ostettujen eläinten rekisteröinti
 linkTitle: Uusi
 description: Kuinka rekisteröidä uusia eläimiä VitalControl-laitteella.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

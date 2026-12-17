@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Device]
 Etiketler: [Device]
-translationKey: device/temperature-measurement
 ---
 ## Sıcaklık ölçümünü test et {#test-temperature-measurement}
 

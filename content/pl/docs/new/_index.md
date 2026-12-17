@@ -2,7 +2,6 @@
 title: Rejestracja wycieleń i zakupionych zwierząt
 linkTitle: Nowy
 description: Jak zarejestrować nowe zwierzęta na urządzeniu VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

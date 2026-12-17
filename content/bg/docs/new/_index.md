@@ -2,7 +2,6 @@
 title: Регистрация на теленета и закупени животни
 linkTitle: Нов
 description: Как да регистрирате нови животни на устройството VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

@@ -6,5 +6,4 @@ description: >
   Flere koblingsalternativer finnes for VitalControl-enheten for effektiv datautveksling med andre maskinvare- og programvareløsninger.
 draft: false
 weight: 20
-translationKey: data-link
 ---

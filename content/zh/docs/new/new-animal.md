@@ -9,7 +9,6 @@ description: >
   如何使用 VitalControl 設備註冊新動物。
 categories: [新動物]
 tags: [註冊動物]
-translationKey: new/animal
 ---
 ## 創建新動物 {#create-a-new-animal}
 

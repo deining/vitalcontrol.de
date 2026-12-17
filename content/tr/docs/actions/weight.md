@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Actions]
 Etiketler: [Actions, weight]
-translationKey: actions/weight
 ---
 
 ## Ağırlık kaydet {#record-weight}

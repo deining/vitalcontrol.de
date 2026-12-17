@@ -9,7 +9,6 @@ description: >
   Hier kunt u uw geboortes bekijken en een exportbestand aanmaken.
 categorieën: [Geboortes]
 tags: [Geboortes]
-translationKey: new-on-farm/births
 ---
 ## Geboortes {#births}
 

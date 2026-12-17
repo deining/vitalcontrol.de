@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Actions]
 címkék: [Actions, weight]
-translationKey: actions/weight
 ---
 
 ## Súly rögzítése {#record-weight}

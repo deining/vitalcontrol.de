@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Actions]
 címkék: [Actions, állatadatok, szerkesztés]
-translationKey: actions/edit
 ---
 
 ## Állatadatok szerkesztése {#edit-animal-data}

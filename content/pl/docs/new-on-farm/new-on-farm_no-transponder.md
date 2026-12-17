@@ -9,7 +9,6 @@ description: >
   Tutaj przypisujesz transponder nowym zwierzętom bez transpondera.
 kategorie: [Nowe na farmie, transponder]
 tagi: [Nowe na farmie, transponder]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Nowe na farmie, brak transpondera {#new-on-farm-no-transponder}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Įvertinimas]
 Žymos: [Įvertinimas, Reitingas]
-translationKey: evaluation/rating
 ---
 {{% alert title="Patarimas" %}}
 Pagal numatytuosius nustatymus, visi VitalControl saugomi gyvūnai yra įtraukti į vertinimą. Naudodami [filtrą](../../filter/) galite apriboti vertinimą iki tam tikros jūsų įrenginyje esančių gyvūnų grupės, pvz., tik vyriškos lyties gyvūnams arba gyvūnams iki tam tikro maksimalaus amžiaus.

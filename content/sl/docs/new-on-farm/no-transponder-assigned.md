@@ -9,7 +9,6 @@ description: >
  Tukaj lahko vidite vse živali, ki še nimajo dodeljenega transponderja, in jim dodelite transponder.
 categories: [Novo na kmetiji, Nacionalna identifikacija živali]
 tags: [Novo na kmetiji, Nacionalna identifikacija živali]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Brez dodeljenega transponderja {#no-transponder-assigned}
 

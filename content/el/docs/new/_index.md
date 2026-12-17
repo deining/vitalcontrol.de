@@ -2,7 +2,6 @@
 title: Εγγραφή των γεννήσεων και αγορασμένων ζώων
 linkTitle: Νέο
 description: Πώς να εγγράψετε νέα ζώα στη συσκευή VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

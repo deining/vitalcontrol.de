@@ -8,7 +8,6 @@ description: >
   Check your device drivers, update your firmware and perform a range test
 categories: [Device]
 tags: [Device]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

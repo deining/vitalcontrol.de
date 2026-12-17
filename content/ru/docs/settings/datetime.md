@@ -9,7 +9,6 @@ description: >
   Здесь вы можете настроить дату и время.
 категории: [Настройки]
 теги: [Настройки, Дата и время]
-translationKey: settings/datetime
 ---
 ## Как установить дату {#to-set-the-date}
 {{% alert title="Внимание" color="warning" %}}

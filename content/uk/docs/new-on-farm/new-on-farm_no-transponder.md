@@ -9,7 +9,6 @@ description: >
   Тут ви призначаєте транспондер новим тваринам без транспондера.
 categories: [Новий на фермі, транспондер]
 tags: [Новий на фермі, транспондер]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Новий на фермі, без транспондера {#new-on-farm-no-transponder}
 

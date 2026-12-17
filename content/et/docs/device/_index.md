@@ -2,7 +2,6 @@
 title: Seade
 linkTitle: Seade
 description: Seadme ja protsessi seaded teie VitalControl seadme jaoks
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

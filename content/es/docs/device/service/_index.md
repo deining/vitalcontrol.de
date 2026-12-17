@@ -8,7 +8,6 @@ description: >
   Verifica los controladores de tu dispositivo, actualiza tu firmware y realiza una prueba de alcance
 categorías: [Dispositivo]
 etiquetas: [Dispositivo]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

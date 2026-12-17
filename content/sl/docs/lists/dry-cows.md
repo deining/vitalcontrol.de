@@ -9,7 +9,6 @@ description: >
  Preverite seznam svojih suhih krav.
 categories: [Seznami]
 tags: [Seznami, suha krava]
-translationKey: lists/dry-cows
 ---
 ## Seznam suhih krav {#dry-cows-list}
 

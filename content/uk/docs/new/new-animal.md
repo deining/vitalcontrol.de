@@ -9,7 +9,6 @@ description: >
   Як зареєструвати нову тварину за допомогою пристрою VitalControl.
 categories: [Нова тварина]
 tags: [Реєстрація тварин]
-translationKey: new/animal
 ---
 ## Створення нової тварини {#create-a-new-animal}
 

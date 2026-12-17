@@ -6,7 +6,6 @@ weight: 20
 description: >
   Atkurti numatytąsias vertes jūsų VitalControl įrenginyje atliekant gamyklinį atstatymą.
 kategorijos: [Atstatymas]
-translationKey: reset/factory
 ---
 ## Gamyklinio atstatymo atlikimas {#performing-a-factory-reset}
 

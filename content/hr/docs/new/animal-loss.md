@@ -9,7 +9,6 @@ description: >
   Kako registrirati gubitak životinje pomoću uređaja VitalControl.
 categories: [Gubitak životinje]
 tags: [Gubitak životinje]
-translationKey: new/animal-loss
 ---
 ## Zabilježite gubitak životinje {#record-the-loss-of-an-animal}
 

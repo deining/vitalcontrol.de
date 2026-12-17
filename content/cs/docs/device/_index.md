@@ -2,7 +2,6 @@
 title: Zařízení
 linkTitle: Zařízení
 description: Nastavení zařízení a procesů pro vaše zařízení VitalControl
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Actions]
 tags: [Actions, animal-loss]
-translationKey: actions/animal-loss
 ---
 
 ## Втрата тварини {#animal-loss}

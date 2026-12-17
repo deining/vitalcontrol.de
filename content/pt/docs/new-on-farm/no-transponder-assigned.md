@@ -9,7 +9,6 @@ description: >
  Aqui você pode ver todos os animais que ainda não foram atribuídos a um transponder e atribuir um transponder a eles.
 categories: [Novo na fazenda, ID nacional do animal]
 tags: [Novo na fazenda, ID nacional do animal]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Sem transponder atribuído {#no-transponder-assigned}
 

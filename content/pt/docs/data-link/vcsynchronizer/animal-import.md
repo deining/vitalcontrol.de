@@ -5,7 +5,6 @@ weight: 30
 date: 2017-01-05
 toc_hide: true
 hide_summary: true
-translationKey: import-db-nais
 description: >
  Importe os animais do seu rebanho do banco de dados nacional de animais do seu país para o VitalControl.
 ---

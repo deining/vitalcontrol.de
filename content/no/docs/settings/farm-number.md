@@ -7,7 +7,6 @@ categories: [Innstillinger]
 tags: [Innstillinger, Gårdsnummer]
 description: >
   Lagre ditt offisielle tolv-sifrede nasjonale gårds-ID permanent på VitalControl-enheten.
-translationKey: settings/farm-number
 ---
 {{< alert title="Oppmerksomhet" >}}
 Å legge inn gårdsnummeret er for øyeblikket kun relevant for tyske bønder. Bønder fra alle andre nasjonaliteter har for øyeblikket **ikke** nytte av å legge inn gårds-ID. Dette kan endre seg med fremtidige [fastvareversjoner]({{< relref "../firmware/versions/" >}}) av VitalControl.

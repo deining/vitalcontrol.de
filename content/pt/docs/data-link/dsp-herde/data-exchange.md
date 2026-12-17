@@ -7,7 +7,6 @@ description: >
   Sincronize os animais armazenados no dispositivo VitalControl com os animais gerenciados pelo software *Herde* e transfira os valores medidos registrados com o dispositivo VitalControl para o software *Herde*.
 weight: 20
 categories: [Troca de dados, DSP Herde]
-translationKey: DSPherde/data-exchange
 ---
 Siga os passos abaixo para sincronizar os dados entre o software `Herde` e o dispositivo VitalControl:
 

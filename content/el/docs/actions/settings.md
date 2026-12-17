@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Δράσεις, Αλυσίδα Δράσεων]
 ετικέτες: [Δράσεις, Αλυσίδα δράσεων]
-translationKey: actions/settings
 ---
 ## Στοιχεία μενού {#menu-items}
 

@@ -2,7 +2,6 @@
 title: Listor
 linkTitle: Listor
 description: Kolla listorna över dina djur
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

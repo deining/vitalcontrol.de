@@ -9,7 +9,6 @@ description: >
   Consulta tu lista de alarmas.
 categorías: [Listas]
 etiquetas: [Listas, alarma]
-translationKey: lists/alarm
 ---
 ## Lista de alarmas {#alarm-list}
 

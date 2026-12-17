@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [settings]
 tagi: [settings, device]
-translationKey: settings/device
 ---
 ## Wyłącz urządzenie po {#shutdown-device-after}
 Aby ustawić okres nieaktywności, po którym urządzenie zostanie wyłączone, postępuj w następujący sposób.

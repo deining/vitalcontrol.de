@@ -2,7 +2,6 @@
 title: Saraksti
 linkTitle: Saraksti
 description: Pārbaudiet savu dzīvnieku sarakstus
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

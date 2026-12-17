@@ -9,7 +9,6 @@ description: >
   Kaip užregistruoti naują veršiavimąsi naudojant VitalControl įrenginį.
 kategorijos: [Veršiavimasis]
 Žymos: [Veršiavimasis]
-translationKey: new/calving
 ---
 ## Veršiavimosi registracija {#register-a-calving}
 

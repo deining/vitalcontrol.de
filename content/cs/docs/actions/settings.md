@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akce, Řetězec akcí]
 štítky: [Akce, Řetězec akcí]
-translationKey: actions/settings
 ---
 ## Položky menu {#menu-items}
 

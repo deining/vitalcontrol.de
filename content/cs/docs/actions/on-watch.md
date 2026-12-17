@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akce]
 štítky: [Akce, na sledování]
-translationKey: actions/on-watch
 ---
 
 ## Na sledování {#on-watch}

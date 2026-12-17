@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Działania]
 tagi: [Działania, gorączka, temperatura]
-translationKey: actions/temperature
 ---
 
 ## Mierzenie gorączki {#measure-fever}

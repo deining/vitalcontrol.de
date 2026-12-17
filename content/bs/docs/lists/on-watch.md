@@ -9,7 +9,6 @@ description: >
  Pogledajte svoju listu za praćenje.
 categories: [Liste]
 tags: [Liste, na praćenju]
-translationKey: lists/on-watch
 ---
 ## Na listi za praćenje {#on-watch-list}
 

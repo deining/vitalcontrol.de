@@ -7,7 +7,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Filter]
 Etiketler: [Filter]
-translationKey: filter
 ---
 ## Filtreleri uygulama {#applying-filters}
 

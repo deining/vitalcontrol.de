@@ -9,7 +9,6 @@ description: >
   Kako stvoriti više novih životinja na uređaju VitalControl koristeći jednu akciju.
 categories: [Nove životinje]
 tags: [Nove životinje]
-translationKey: new/animals
 ---
 ## Stvaranje nekoliko novih životinja {#create-several-new-animals}
 

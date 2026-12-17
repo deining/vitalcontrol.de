@@ -7,7 +7,6 @@ description: >
   Sincroniza los animales almacenados en el dispositivo VitalControl con los animales registrados en el comedero automático y transfiere los valores medidos registrados con el dispositivo VitalControl al comedero para fines de evaluación y mejor visualización.
 weight: 20
 categories: [Intercambio de datos, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/es
 ---

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Kansallinen eläin ID]
 tagit: [Kansallinen eläin ID]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Varoitus" color="warning" %}}
 Tämä toiminto ei ole oletusarvoisesti käytössä! Aktivoi tämä kuten on kuvattu [toimintoasetuksissa](../settings/).

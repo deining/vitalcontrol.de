@@ -7,7 +7,6 @@ description: >
   Synchronise the animals stored on VitalControl device with animals registered on the automatic feeder and transfer measured values recorded with VitalControl device to the feeder for evaluation purposes and better visualisation.
 weight: 20
 categories: [VitalControl, Data exchange, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/en
 ---

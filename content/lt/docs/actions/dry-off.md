@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Nusausinti]
 Žymos: [Nusausinti]
-translationKey: actions/dry-cows
 ---
 
 ## Nusausinti {#dry-off}

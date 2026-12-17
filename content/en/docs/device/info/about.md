@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Call up vendor information
-translationKey: device/info/about
 ---
 ## Call up menu "About" {#call-up-menu-about}
 

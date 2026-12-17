@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Chamar informações do fornecedor
-translationKey: device/info/about
 ---
 ## Chamar menu "Sobre" {#call-up-menu-about}
 

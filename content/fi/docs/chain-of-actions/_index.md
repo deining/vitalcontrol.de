@@ -9,7 +9,6 @@ description: >
  Suorita useita eläintoimintoja peräkkäin
 luokat: [Toimintaketju]
 tagit: [Toimintaketju, Toiminnot]
-translationKey: action-chain
 ---
 ## Toimintaketju {#chain-of-actions}
 

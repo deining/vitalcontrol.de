@@ -9,7 +9,6 @@ description: >
   Tutaj możesz zobaczyć swoje bieżące zakupy i wyeksportować dane.
 kategorie: [Nowość na farmie]
 tagi: [Nowość na farmie]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Zakupione zwierzęta {#purchased-animals}
 

@@ -9,7 +9,6 @@ description: >
  Seadista oma VitalControl seadme rakenduse temperatuuri seaded
 kategooriad: [settings]
 Sildid: [settings, temperature, threshold, anus spotlight]
-translationKey: settings/temperature
 ---
 ## Määra läveväärtused ja temperatuurivahemikud {#set-the-threshold--temperature-ranges}
 {{% alert title = "Vihje" %}}

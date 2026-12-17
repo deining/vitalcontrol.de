@@ -9,7 +9,6 @@ description: >
   Vaata oma häirete nimekirja.
 kategooriad: [Nimekirjad]
 Sildid: [Nimekirjad, häire]
-translationKey: lists/alarm
 ---
 ## Häirete nimekiri {#alarm-list}
 

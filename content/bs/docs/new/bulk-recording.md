@@ -9,7 +9,6 @@ description: >
   Koristite skener bar kodova za snimanje različitih životinja.
 categories: [Masovno snimanje]
 tags: [Masovno snimanje]
-translationKey: new/bulk-recording
 ---
 ## Masovno snimanje {#bulk-recording}
 

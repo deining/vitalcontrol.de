@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Cum să instalați software-ul VCSynchronizer pe PC-ul dvs. cu Windows
-translationKey: vcsynchronizer/installation  
 ---
 1. Descărcați [fișierul de instalare](/download/SetupVitalControlSynchronizer.exe) pentru software-ul VC Synchronizer.
 

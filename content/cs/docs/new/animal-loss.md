@@ -9,7 +9,6 @@ description: >
   Jak zaregistrovat ztrátu zvířete pomocí zařízení VitalControl.
 kategorie: [Animal-loss]
 štítky: [Animal-loss]
-translationKey: new/animal-loss
 ---
 ## Záznam ztráty zvířete {#record-the-loss-of-an-animal}
 

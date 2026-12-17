@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Kutsu esile tootja teave
-translationKey: device/info/about
 ---
 ## Kutsu esile menüü "Info" {#call-up-menu-about}
 

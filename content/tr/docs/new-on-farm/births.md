@@ -9,7 +9,6 @@ description: >
   Burada doğumlarınızı görebilir ve bir dışa aktarma dosyası oluşturabilirsiniz.
 Kategoriler: [Doğumlar]
 Etiketler: [Doğumlar]
-translationKey: new-on-farm/births
 ---
 ## Doğumlar {#births}
 

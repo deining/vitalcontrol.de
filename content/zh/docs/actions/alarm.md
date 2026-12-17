@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [動作]
 tags: [動作, 警報]
-translationKey: actions/alarm
 ---
 
 ## 警示 {#alert}

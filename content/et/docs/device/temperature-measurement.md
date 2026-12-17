@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Device]
 Sildid: [Device]
-translationKey: device/temperature-measurement
 ---
 ## Testi temperatuuri mõõtmist {#test-temperature-measurement}
 

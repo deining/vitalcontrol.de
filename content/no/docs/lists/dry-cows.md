@@ -9,7 +9,6 @@ description: >
  Sjekk ut listen over dine sinte kyr.
 categories: [Lister]
 tags: [Lister, sint ku]
-translationKey: lists/dry-cows
 ---
 ## Liste over sinte kyr {#dry-cows-list}
 

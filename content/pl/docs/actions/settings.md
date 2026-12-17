@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akcje, Łańcuch Akcji]
 tagi: [Akcje, Łańcuch akcji]
-translationKey: actions/settings
 ---
 ## Elementy menu {#menu-items}
 

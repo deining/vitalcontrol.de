@@ -9,7 +9,6 @@ description: >
   Uporabite čitalnik črtne kode za beleženje različnih živali.
 categories: [Bulk-recording]
 tags: [Bulk-recording]
-translationKey: new/bulk-recording
 ---
 ## Bulk-recording {#bulk-recording}
 

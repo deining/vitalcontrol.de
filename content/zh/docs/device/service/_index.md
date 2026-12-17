@@ -8,7 +8,6 @@ description: >
   檢查您的設備驅動程式，更新您的韌體並執行範圍測試
 categories: [設備]
 tags: [設備]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

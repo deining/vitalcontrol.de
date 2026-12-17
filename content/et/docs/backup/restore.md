@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Andmete taastamise teel saab VitalControl seadme kogu andmestiku taastada teisele seadmele, kasutades varundusfaili.
-translationKey: restore
 ---
 {{% usb-drive/et "Andmete varunduse taastamiseks teie VitalControl seadmesse," %}}
 

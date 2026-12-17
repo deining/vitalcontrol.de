@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Torka av]
 Taggar: [Torka av]
-translationKey: actions/dry-cows
 ---
 
 ## Torka av {#dry-off}

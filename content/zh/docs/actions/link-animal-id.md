@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [國家動物 ID]
 tags: [國家動物 ID]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="警告" color="warning" %}}
 此操作預設未啟用！請按照[操作設定](../settings/)中的說明啟用此功能。

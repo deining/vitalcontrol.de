@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Actions]
 tagi: [Actions, dane zwierzęcia, edytuj]
-translationKey: actions/edit
 ---
 
 ## Edytuj dane zwierzęcia {#edit-animal-data}

@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Iškvieskite tiekėjo informaciją
-translationKey: device/info/about
 ---
 ## Iškvieskite meniu "Apie" {#call-up-menu-about}
 

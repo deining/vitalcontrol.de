@@ -3,7 +3,6 @@ title: Izvajanje dejanj na živali
 linkTitle: Dejanja
 description: Izvajanje različnih dejanj na živali.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

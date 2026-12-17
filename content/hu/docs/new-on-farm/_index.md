@@ -2,7 +2,6 @@
 title: Új a farmon
 linkTitle: Új a farmon
 description: Kezelje új állatait.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

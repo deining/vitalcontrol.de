@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Actions]
 Žymos: [Actions, fever, temperature]
-translationKey: actions/temperature
 ---
 
 ## Matuoti karščiavimą {#measure-fever}

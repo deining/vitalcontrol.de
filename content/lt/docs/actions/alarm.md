@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Veiksmai]
 Žymos: [Veiksmai, Signalizacija]
-translationKey: actions/alarm
 ---
 
 ## Signalas {#alert}

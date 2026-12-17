@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Naprava, Izvoz podatkov]
 tags: [Naprava, Izvoz podatkov]
-translationKey: device/data-management
 no_list: true
 maphilight: true
 ---

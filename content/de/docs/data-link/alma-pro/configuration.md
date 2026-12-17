@@ -8,7 +8,6 @@ description: >
 slug: konfiguration
 weight: 10
 Kategorien: [VitalControl, Alma Pro]
-translationKey: alma-pro/configuration
 maphilight: true
 aliases: /vc/conf/de
 ---

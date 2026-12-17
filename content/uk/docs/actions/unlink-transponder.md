@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Transponder]
 tags: [Transponder]
-translationKey: actions/transponder-unlink
 ---
 {{% alert title="Попередження" color="warning" %}}
 Ця дія не увімкнена за замовчуванням! Активуйте це, як описано в [налаштуваннях дій](../settings/).

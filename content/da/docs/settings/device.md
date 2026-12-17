@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [settings]
 tags: [settings, device]
-translationKey: settings/device
 ---
 ## Sluk enhed efter {#shutdown-device-after}
 For at indstille perioden med inaktivitet, indtil enheden slukkes, skal du gøre følgende.

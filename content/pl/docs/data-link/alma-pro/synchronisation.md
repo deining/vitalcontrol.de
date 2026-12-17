@@ -7,7 +7,6 @@ description: >
   Synchronizuj zwierzęta zapisane na urządzeniu VitalControl ze zwierzętami zarejestrowanymi na automatycznym karmniku i przenieś zmierzone wartości zarejestrowane za pomocą urządzenia VitalControl do karmnika w celu oceny i lepszej wizualizacji.
 weight: 20
 categories: [Wymiana danych, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/pl
 ---

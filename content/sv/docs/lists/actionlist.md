@@ -9,7 +9,6 @@ description: >
  Kolla in din åtgärdslista.
 Kategorier: [Lists]
 Taggar: [Lists, Action]
-translationKey: lists/action
 ---
 ## Åtgärdslista {#action-list}
 

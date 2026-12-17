@@ -8,7 +8,6 @@ description: >
   Ellenőrizze az eszközmeghajtókat, frissítse a firmware-t és végezzen hatótávolság-tesztet
 kategóriák: [Eszköz]
 címkék: [Eszköz]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

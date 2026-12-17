@@ -3,7 +3,6 @@ title: Állatokkal végzett műveletek
 linkTitle: Műveletek
 description: Különböző állati műveletek végrehajtása.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

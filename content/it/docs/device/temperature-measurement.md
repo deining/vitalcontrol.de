@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorie: [Device]
 etichette: [Device]
-translationKey: device/temperature-measurement
 ---
 ## Test misurazione della temperatura {#test-temperature-measurement}
 

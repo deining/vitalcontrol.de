@@ -7,5 +7,4 @@ description: >
   Importuokite visus gyvūnus iš šėryklos į VitalControl įrenginį ir perduokite užregistruotas temperatūras, svorius ir gyvūnų įvertinimus į šėryklą.
 weight: 20
 kategorijos: [Alma Pro]
-translationKey: alma-pro
 ---

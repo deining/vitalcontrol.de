@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Hodnocení]
 štítky: [Hodnocení, Úmrtnost]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Tip" %}}
 Nemůžete použít filtry zvířat v rámci analýzy míry ztrát. Ztráty telat se vám automaticky zobrazí.

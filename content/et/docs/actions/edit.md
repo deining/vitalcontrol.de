@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Tegevused]
 Sildid: [Tegevused, looma andmed, muuda]
-translationKey: actions/edit
 ---
 
 ## Muuda looma andmeid {#edit-animal-data}

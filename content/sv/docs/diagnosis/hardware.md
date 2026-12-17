@@ -3,7 +3,6 @@ title: Kontrollera hårdvarukomponenterna på din VitalControl-enhet
 linkTitle: Hårdvara
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Kontrollera hårdvarukomponenterna på din VitalControl-enhet, särskilt om du misstänker ett hårdvarufel.
 Kategorier: [Diagnos, Hårdvara]

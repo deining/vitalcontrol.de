@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Actions]
 Etiketler: [Actions, newborn care]
-translationKey: actions/newborn-care
 ---
 
 ## Yenidoğan bakımı

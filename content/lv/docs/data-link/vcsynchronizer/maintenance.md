@@ -6,5 +6,4 @@ weight: 50
 draft: false
 description: >
   Apkopes saistītās tēmas un funkcijas, kas ir noderīgas problēmu novēršanai.
-translationKey: vcsynchronizer/maintenance  
 ---

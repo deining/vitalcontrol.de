@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Veiksmai, Veiksmų grandinė]
 Žymos: [Veiksmai, Veiksmų grandinė]
-translationKey: actions/settings
 ---
 ## Meniu elementai {#menu-items}
 

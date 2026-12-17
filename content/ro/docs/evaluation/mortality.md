@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Evaluation]
 etichete: [Evaluation, Mortality]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Hint" %}}
 Nu poți folosi filtre pentru animale în analiza ratei de pierdere. Pierderile de viței sunt afișate automat.

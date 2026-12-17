@@ -9,7 +9,6 @@ description: >
  Šeit varat apskatīt visus dzīvniekus, kuriem vēl nav piešķirts transponders, un piešķirt tiem transponderu.
 categories: [Jauns saimniecībā, Nacionālais dzīvnieku ID]
 tags: [Jauns saimniecībā, Nacionālais dzīvnieku ID]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Nav piešķirts transponders {#no-transponder-assigned}
 

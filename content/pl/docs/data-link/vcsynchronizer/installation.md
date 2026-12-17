@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Jak zainstalować oprogramowanie VCSynchronizer na komputerze z systemem Windows
-translationKey: vcsynchronizer/installation  
 ---
 1. Pobierz [plik instalacyjny](/download/SetupVitalControlSynchronizer.exe) oprogramowania VC Synchronizer.
 

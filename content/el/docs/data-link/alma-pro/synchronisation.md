@@ -7,7 +7,6 @@ description: >
   Συγχρονίστε τα ζώα που είναι αποθηκευμένα στη συσκευή VitalControl με τα ζώα που είναι καταχωρημένα στην αυτόματη ταΐστρα και μεταφέρετε τις μετρημένες τιμές που έχουν καταγραφεί με τη συσκευή VitalControl στην ταΐστρα για σκοπούς αξιολόγησης και καλύτερης οπτικοποίησης.
 weight: 20
 categories: [Ανταλλαγή δεδομένων, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/el
 ---

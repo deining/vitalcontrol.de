@@ -9,7 +9,6 @@ description: >
   Här kan du se dina födslar och skapa en exportfil.
 Kategorier: [Födslar]
 Taggar: [Födslar]
-translationKey: new-on-farm/births
 ---
 ## Födslar {#births}
 

@@ -9,7 +9,6 @@ description: >
  Eseguire più azioni sugli animali in successione
 categorie: [Catena di azioni]
 etichette: [Catena di azioni, Azioni]
-translationKey: action-chain
 ---
 ## Catena di azioni {#chain-of-actions}
 

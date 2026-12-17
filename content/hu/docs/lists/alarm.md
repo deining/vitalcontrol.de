@@ -9,7 +9,6 @@ description: >
   Nézze meg a riasztási listáját.
 kategóriák: [Lists]
 címkék: [Lists, alarm]
-translationKey: lists/alarm
 ---
 ## Riasztási lista {#alarm-list}
 

@@ -7,5 +7,4 @@ description: >
   Легко записуйте температури, ваги та дані про здоров'я за допомогою пристрою VitalControl та імпортуйте записані дані в програмне забезпечення *Herde*.
 weight: 30
 categories: [DSP Herde]
-translationKey: DSPherde
 ---

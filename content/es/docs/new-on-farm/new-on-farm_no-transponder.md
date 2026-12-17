@@ -9,7 +9,6 @@ description: >
   Aquí asignas un transpondedor a nuevos animales sin transpondedor.
 categorías: [Nuevo en la granja, transpondedor]
 etiquetas: [Nuevo en la granja, transpondedor]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Nuevo en la granja, sin transpondedor {#new-on-farm-no-transponder}
 

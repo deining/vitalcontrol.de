@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Evaluare]
 etichete: [Evaluare, Rating]
-translationKey: evaluation/rating
 ---
 {{% alert title="Hint" %}}
 În setarea implicită, toate animalele stocate pe VitalControl sunt incluse în evaluare. Prin utilizarea unui [filtru](../../filter/) poți restrânge evaluarea la un subset de animale de pe dispozitivul tău, de exemplu doar la animale de sex masculin sau la animale până la o anumită vârstă maximă.

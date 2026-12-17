@@ -9,7 +9,6 @@ description: >
  Stockage des paramètres pertinents pour la collecte de données animales
 catégories: [paramètres]
 étiquettes: [paramètres, acquisition de données]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Vue d'ensemble {#overview}

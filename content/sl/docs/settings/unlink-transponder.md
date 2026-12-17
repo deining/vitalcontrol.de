@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Nastavitve]
 Tags: [Nastavitve, Transponder, ID živali]
-translationKey: settings/unlink-transponder
 ---
 ## Odstrani povezavo transponderja {#unlink-transponder}
 

@@ -9,7 +9,6 @@ description: >
   Siin saate vaadata oma praeguseid oste ja eksportida andmeid.
 kategooriad: [Uus farmis]
 Sildid: [Uus farmis]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Ostetud loomad {#purchased-animals}
 

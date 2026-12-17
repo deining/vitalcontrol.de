@@ -9,7 +9,6 @@ description: >
   Тут ви можете переглянути ваші поточні покупки та експортувати дані.
 categories: [Новинки на фермі]
 tags: [Новинки на фермі]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Придбані тварини {#purchased-animals}
 

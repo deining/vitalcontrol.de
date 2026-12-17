@@ -9,7 +9,6 @@ description: >
  Čia galite peržiūrėti visus gyvūnus, kuriems dar nepriskirtas transponderis, ir priskirti jiems transponderį.
 kategorijos: [Naujas ūkyje, Nacionalinis gyvūnų ID]
 Žymos: [Naujas ūkyje, Nacionalinis gyvūnų ID]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Nepriskirtas transponderis {#no-transponder-assigned}
 

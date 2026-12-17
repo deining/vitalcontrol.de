@@ -6,7 +6,6 @@ draft: false
 weight: 10
 type: docs
 slug: zugang
-translationKey: massenmeldung/zugang
 description: >
   Nehmen Sie gemäß der folgenden Anleitung im HI-Tier Portal unter Zuhilfenahme der CSV-Exportdatei eine Massenmeldung für ihre zugekauften Tiere vor.
 ---

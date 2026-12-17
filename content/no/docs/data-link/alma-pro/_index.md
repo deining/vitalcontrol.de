@@ -7,5 +7,4 @@ description: >
   Importer alle dyr fra fôrer til VitalControl-enheten og overfør registrerte temperaturer, vekter og dyrevurderinger til fôrer.
 weight: 20
 categories: [Alma Pro]
-translationKey: alma-pro
 ---

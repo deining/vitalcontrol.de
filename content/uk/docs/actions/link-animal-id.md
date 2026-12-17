@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Національний ідентифікатор тварини]
 tags: [Національний ідентифікатор тварини]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Попередження" color="warning" %}}
 Ця дія не активована за замовчуванням! Активуйте її, як описано в [налаштуваннях дій](../settings/).

@@ -9,7 +9,6 @@ description: >
   Comment enregistrer la perte d'un animal à l'aide de l'appareil VitalControl.
 catégories: [Animal-loss]
 étiquettes: [Animal-loss]
-translationKey: new/animal-loss
 ---
 ## Enregistrer la perte d'un animal {#record-the-loss-of-an-animal}
 

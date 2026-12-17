@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 categorie: [Azioni]
 etichette: [Azioni, cura del neonato]
-translationKey: actions/newborn-care
 ---
 
 ## Cura del neonato

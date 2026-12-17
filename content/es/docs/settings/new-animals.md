@@ -9,7 +9,6 @@ description: >
   Aquí puedes ajustar varios estándares preestablecidos de fábrica sobre el registro de nuevos animales a los requisitos de tu granja.
 categorías: [settings]
 etiquetas: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Establecer Valores por defecto {#set-default-values}
 ### Configurar peso(s) registrado(s) {#set-recorded-weights}

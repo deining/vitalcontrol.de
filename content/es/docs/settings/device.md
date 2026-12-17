@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorías: [settings]
 etiquetas: [settings, device]
-translationKey: settings/device
 ---
 ## Apagar dispositivo después de {#shutdown-device-after}
 Para configurar el período de inactividad hasta que el dispositivo se apague, proceda de la siguiente manera.

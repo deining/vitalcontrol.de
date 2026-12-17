@@ -9,7 +9,6 @@ description: >
  Aseta lämpötila-asetukset VitalControl-laitteesi sovellukselle
 luokat: [settings]
 tagit: [settings, temperature, threshold, Mittauskohteen valo]
-translationKey: settings/temperature
 ---
 ## Aseta kynnysarvot ja lämpötila-alueet {#set-the-threshold--temperature-ranges}
 {{% alert title = "Vihje" %}}

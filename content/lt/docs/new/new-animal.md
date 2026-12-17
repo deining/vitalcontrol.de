@@ -9,7 +9,6 @@ description: >
   Kaip užregistruoti naują gyvūną naudojant VitalControl įrenginį.
 kategorijos: [Naujas gyvūnas]
 Žymos: [Registruoti gyvūnus]
-translationKey: new/animal
 ---
 ## Sukurti naują gyvūną {#create-a-new-animal}
 

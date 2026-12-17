@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Categories: [Dejanja]
 tags: [Dejanja, vročina, temperatura]
-translationKey: actions/temperature
 ---
 
 ## Merjenje vročine {#measure-fever}

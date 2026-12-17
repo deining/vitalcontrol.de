@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Secagem]
 tags: [Secagem]
-translationKey: actions/dry-cows
 ---
 
 ## Secagem {#dry-off}

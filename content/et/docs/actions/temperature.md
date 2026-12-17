@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Tegevused]
 Sildid: [Tegevused, palavik, temperatuur]
-translationKey: actions/temperature
 ---
 
 ## Mõõda palavikku {#measure-fever}

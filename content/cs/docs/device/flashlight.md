@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Zařízení]
 štítky: [Zařízení]
-translationKey: device/flashlight
 ---
 ## Aktivace a deaktivace světla {#activate-and-deactivate-light}
 

@@ -2,7 +2,6 @@
 title: Nouveau à la ferme
 linkTitle: Nouveau à la ferme
 description: Gérez vos nouveaux animaux.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

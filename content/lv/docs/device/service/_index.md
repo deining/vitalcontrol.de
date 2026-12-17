@@ -8,7 +8,6 @@ description: >
   Pārbaudiet savu ierīču draiverus, atjauniniet programmaparatūru un veiciet darbības pārbaudi
 categories: [Ierīce]
 tags: [Ierīce]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

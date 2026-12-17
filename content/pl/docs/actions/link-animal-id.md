@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Krajowy identyfikator zwierzęcia]
 tagi: [Krajowy identyfikator zwierzęcia]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Ostrzeżenie" color="warning" %}}
 Ta akcja nie jest domyślnie włączona! Aktywuj ją zgodnie z opisem w [ustawieniach akcji](../settings/).

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Categories: [Actions]
 tags: [Actions, fever, temperature]
-translationKey: actions/temperature
 ---
 
 ## Вимірювання температури {#measure-fever}

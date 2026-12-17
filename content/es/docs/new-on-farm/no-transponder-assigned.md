@@ -9,7 +9,6 @@ description: >
  Aquí puedes ver todos los animales que aún no tienen asignado un transpondedor y asignarles uno.
 categorías: [Nuevo en la granja, ID nacional del animal]
 etiquetas: [Nuevo en la granja, ID nacional del animal]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Sin transpondedor asignado {#no-transponder-assigned}
 

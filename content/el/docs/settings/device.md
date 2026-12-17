@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [settings]
 ετικέτες: [settings, device]
-translationKey: settings/device
 ---
 ## Απενεργοποίηση συσκευής μετά από {#shutdown-device-after}
 Για να ορίσετε την περίοδο αδράνειας μέχρι την απενεργοποίηση της συσκευής, προχωρήστε ως εξής.

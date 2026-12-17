@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Actions]
 теги: [Actions]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Следующее животное {#next-animal}

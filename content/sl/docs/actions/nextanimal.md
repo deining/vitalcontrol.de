@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Dejanja]
 tags: [Dejanja]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Naslednja žival {#next-animal}

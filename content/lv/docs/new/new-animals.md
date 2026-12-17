@@ -9,7 +9,6 @@ description: >
   Kā izveidot vairākus jaunus dzīvniekus uz VitalControl ierīces, izmantojot vienu darbību.
 categories: [Jauni dzīvnieki]
 tags: [Jauni dzīvnieki]
-translationKey: new/animals
 ---
 ## Izveidot vairākus jaunus dzīvniekus {#create-several-new-animals}
 

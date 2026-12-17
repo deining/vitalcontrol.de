@@ -6,5 +6,4 @@ description: >
   VitalControl seadme jaoks on olemas mitu ühendamisvõimalust efektiivseks andmevahetuseks teiste riist- ja tarkvaralahendustega.
 draft: false
 weight: 20
-translationKey: data-link
 ---

@@ -9,7 +9,6 @@ description: >
   Gebruik de barcodescanner om een verscheidenheid aan dieren te registreren.
 categorieën: [Bulk-recording]
 tags: [Bulk-recording]
-translationKey: new/bulk-recording
 ---
 ## Massa opname {#bulk-recording}
 

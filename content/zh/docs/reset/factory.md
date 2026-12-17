@@ -6,7 +6,6 @@ weight: 20
 description: >
   透過執行出廠重設來恢復 VitalControl 裝置的預設值。
 categories: [重設]
-translationKey: reset/factory
 ---
 ## 執行出廠重設 {#performing-a-factory-reset}
 

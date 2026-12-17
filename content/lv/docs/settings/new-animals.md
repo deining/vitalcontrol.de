@@ -9,7 +9,6 @@ description: >
   Šeit jūs varat pielāgot vairākus rūpnīcā iestatītus standartus attiecībā uz jaunu dzīvnieku reģistrāciju atbilstoši jūsu saimniecības prasībām.
 categories: [iestatījumi]
 tags: [iestatījumi, Noklusējuma vērtības]
-translationKey: settings/new-animals
 ---
 ## Iestatīt noklusējuma vērtības {#set-default-values}
 ### Iestatīt reģistrēto svaru {#set-recorded-weights}

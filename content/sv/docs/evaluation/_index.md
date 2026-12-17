@@ -2,7 +2,6 @@
 title: Utvärdering
 linkTitle: Utvärdering
 description: Utvärdera dina sparade data.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

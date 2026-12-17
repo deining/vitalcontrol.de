@@ -9,7 +9,6 @@ description: >
   Izmantojiet svītrkodu skeneri, lai reģistrētu dažādus dzīvniekus.
 categories: [Masveida ierakstīšana]
 tags: [Masveida ierakstīšana]
-translationKey: new/bulk-recording
 ---
 ## Masveida ierakstīšana {#bulk-recording}
 

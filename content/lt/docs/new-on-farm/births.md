@@ -9,7 +9,6 @@ description: >
   Čia galite peržiūrėti savo gimimus ir sukurti eksporto failą.
 kategorijos: [Gimimai]
 Žymos: [Gimimai]
-translationKey: new-on-farm/births
 ---
 ## Gimimai {#births}
 

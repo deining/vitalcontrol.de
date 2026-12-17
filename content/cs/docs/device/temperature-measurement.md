@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Device]
 štítky: [Device]
-translationKey: device/temperature-measurement
 ---
 ## Test měření teploty {#test-temperature-measurement}
 

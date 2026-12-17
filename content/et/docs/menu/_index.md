@@ -9,7 +9,6 @@ description: >
   Näitab VitalControl seadme interaktiivset menüüpuud.
 kategooriad: [Menu]
 Sildid: [Põhimenüü, Tegevused]
-translationKey: menu-tree
 no_list: true
 ---
 

@@ -7,7 +7,6 @@ description: >
   Za pomocą kopii zapasowej danych tworzony jest plik kopii zapasowej, który zawiera wszystkie dane przechowywane na urządzeniu VitalControl.
 kategorie: [Kopia zapasowa danych]
 tagi: [plik kopii zapasowej, pendrive USB]
-translationKey: backup
 ---
 {{% usb-drive/en "Aby wykonać kopię zapasową danych dla swojego urządzenia," %}}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akce]
 štítky: [Akce, údaje o zvířeti, upravit]
-translationKey: actions/edit
 ---
 
 ## Upravit údaje o zvířeti {#edit-animal-data}

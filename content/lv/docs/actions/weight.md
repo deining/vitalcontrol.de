@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Darbības]
 tags: [Darbības, svars]
-translationKey: actions/weight
 ---
 
 ## Ierakstīt svaru {#record-weight}

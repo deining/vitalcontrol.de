@@ -9,7 +9,6 @@ description: >
  Provádění více akcí zvířete po sobě
 kategorie: [Řetězec akcí]
 štítky: [Řetězec akcí, Akce]
-translationKey: action-chain
 ---
 ## Řetězec akcí {#chain-of-actions}
 

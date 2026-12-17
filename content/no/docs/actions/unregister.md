@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Handlinger]
 tags: [Handlinger, Avregistrere]
-translationKey: actions/unregister
 ---
 {{% alert title="Advarsel" color="warning" %}}
 Så snart du sletter dyrets dataregistrering, er den ikke lenger tilgjengelig for evalueringsformål! Hvis du avregistrerer et dyr, men for eksempel vil evaluere dyrets utvikling igjen senere, må du beholde dyrets dataregistrering!

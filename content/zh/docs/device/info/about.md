@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  調出供應商資訊
-translationKey: device/info/about
 ---
 ## 調出菜單 "關於" {#call-up-menu-about}
 

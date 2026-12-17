@@ -9,7 +9,6 @@ description: >
   Helpottaa tuoreiden lehmiesi hallintaa.
 luokat: [Listat]
 tagit: [Listat, tuore lehmä]
-translationKey: lists/fresh-cows
 ---
 ### Tuoreiden lehmien lista {#fresh-cows-list}
 

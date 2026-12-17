@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 catégories: [Actions]
 étiquettes: [Actions, animal-loss]
-translationKey: actions/animal-loss
 ---
 
 ## Animal loss {#animal-loss}

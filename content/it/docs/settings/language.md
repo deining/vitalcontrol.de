@@ -8,7 +8,6 @@ description: >
   Imposta e memorizza permanentemente la lingua dell'interfaccia utente sul tuo dispositivo VitalControl.
 categorie: [Impostazioni]
 etichette: [Impostazioni, Lingua]
-translationKey: settings/language
 ---
 ## Impostare la tua lingua {#setting-your-language}
 

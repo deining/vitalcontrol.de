@@ -2,7 +2,6 @@
 title: Αξιολόγηση
 linkTitle: Αξιολόγηση
 description: Αξιολογήστε τα αποθηκευμένα σας δεδομένα.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

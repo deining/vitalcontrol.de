@@ -9,7 +9,6 @@ description: >
   Hogyan regisztráljunk egy új állatot a VitalControl eszközzel.
 kategóriák: [Új állat]
 címkék: [Állatok regisztrálása]
-translationKey: new/animal
 ---
 ## Új állat létrehozása {#create-a-new-animal}
 

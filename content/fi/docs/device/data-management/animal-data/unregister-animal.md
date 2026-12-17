@@ -8,7 +8,6 @@ description: >
  Poista eläimet rekisteristäsi VitalControl-laitteesta.
 Kategorien: [Animaldata]
 tagit: [Animaldata, Unregister]
-translationKey: device/unregister-animals
 ---
 ## Poista eläimet rekisteristä {#unregister-animals}
 

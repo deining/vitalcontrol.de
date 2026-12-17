@@ -2,7 +2,6 @@
 title: Оценка
 linkTitle: Оценка
 description: Оценете вашите съхранени данни.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

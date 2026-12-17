@@ -7,7 +7,6 @@ description: >
 date: 2023-07-26
 categories: [Filter]
 tags: [Filter]
-translationKey: filter
 ---
 ## Anvende filtre {#applying-filters}
 

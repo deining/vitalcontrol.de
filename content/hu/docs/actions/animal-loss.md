@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Actions]
 címkék: [Actions, animal-loss]
-translationKey: actions/animal-loss
 ---
 
 ## Állatveszteség {#animal-loss}

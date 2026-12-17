@@ -9,7 +9,6 @@ description: >
   查看您的警報清單。
 categories: [清單]
 tags: [清單, 警報]
-translationKey: lists/alarm
 ---
 ## 警報清單 {#alarm-list}
 

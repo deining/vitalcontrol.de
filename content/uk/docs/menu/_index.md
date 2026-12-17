@@ -9,7 +9,6 @@ description: >
   Показує інтерактивне дерево меню пристрою VitalControl.
 Categories: [Menu]
 tags: [Main menu, Actions]
-translationKey: menu-tree
 no_list: true
 ---
 

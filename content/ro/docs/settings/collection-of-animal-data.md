@@ -9,7 +9,6 @@ description: >
  Stocarea setărilor relevante pentru colectarea datelor despre animale
 categorii: [settings]
 etichete: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Prezentare generală {#overview}

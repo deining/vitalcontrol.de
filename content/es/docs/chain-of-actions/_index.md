@@ -9,7 +9,6 @@ description: >
  Realizar múltiples acciones animales de manera consecutiva
 categorías: [Cadena de acciones]
 etiquetas: [Cadena de acciones, Acciones]
-translationKey: action-chain
 ---
 ## Cadena de acciones {#chain-of-actions}
  

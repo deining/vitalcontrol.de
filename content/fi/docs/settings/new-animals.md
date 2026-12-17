@@ -9,7 +9,6 @@ description: >
   Täällä voit mukauttaa useita tehdasasetuksia uusien eläinten rekisteröinnin vaatimuksiin tilallasi.
 luokat: [asetukset]
 tagit: [asetukset, Oletusarvot]
-translationKey: settings/new-animals
 ---
 ## Aseta oletusarvot {#set-default-values}
 ### Aseta tallennettu paino {#set-recorded-weights}

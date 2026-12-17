@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Hindamine]
 Sildid: [Hindamine, Suremus]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Vihje" %}}
 Suremuse määra analüüsis ei saa kasutada loomafiltreid. Vasikate kaod kuvatakse teile automaatselt.

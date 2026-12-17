@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Nationellt djur-ID]
 Taggar: [Nationellt djur-ID]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Varning" color="warning" %}}
 Denna åtgärd är inte aktiverad som standard! Aktivera detta enligt beskrivningen i [åtgärdsinställningar](../settings/).

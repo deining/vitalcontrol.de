@@ -7,7 +7,6 @@ description: >
   Genom en databas säkerhetskopia skapas en säkerhetskopieringsfil som innehåller all data som lagras på VitalControl-enheten.
 Kategorier: [Databas säkerhetskopia]
 Taggar: [säkerhetskopieringsfil, USB-minne]
-translationKey: backup
 ---
 {{% usb-drive/en "För att utföra en databas säkerhetskopia för din enhet," %}}
 

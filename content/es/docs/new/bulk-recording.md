@@ -9,7 +9,6 @@ description: >
   Utiliza el escáner de códigos de barras para registrar una variedad de animales.
 categorías: [Registro-masivo]
 etiquetas: [Registro-masivo]
-translationKey: new/bulk-recording
 ---
 ## Registro granel {#bulk-recording}
 

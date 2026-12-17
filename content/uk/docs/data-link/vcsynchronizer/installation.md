@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Як встановити програмне забезпечення VCSynchronizer на ваш ПК з Windows
-translationKey: vcsynchronizer/installation  
 ---
 1. Завантажте [файл встановлення](/download/SetupVitalControlSynchronizer.exe) для програмного забезпечення VC Synchronizer.
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [settings]
 теги: [settings, device]
-translationKey: settings/device
 ---
 ## Выключение устройства после {#shutdown-device-after}
 Чтобы установить период неактивности до выключения устройства, выполните следующие действия.

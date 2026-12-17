@@ -2,7 +2,6 @@
 title: Dispositivo
 linkTitle: Dispositivo
 description: Configurações de dispositivo e processo para o seu dispositivo VitalControl
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

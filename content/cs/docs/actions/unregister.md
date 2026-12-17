@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akce]
 štítky: [Akce, Odhlásit]
-translationKey: actions/unregister
 ---
 {{% alert title="Varování" color="warning" %}}
 Jakmile odstraníte záznam o zvířeti, již není k dispozici pro účely hodnocení! Pokud odhlásíte zvíře, ale chcete například znovu hodnotit jeho vývoj, musíte si záznam o zvířeti ponechat!

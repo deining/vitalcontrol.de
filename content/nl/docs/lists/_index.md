@@ -2,7 +2,6 @@
 title: Lijsten
 linkTitle: Lijsten
 description: Controleer de lijsten van uw dieren
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

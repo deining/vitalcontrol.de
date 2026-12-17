@@ -9,7 +9,6 @@ description: >
  Tukaj izberete enote za temperaturo in maso.
 categories: [nastavitve]
 tags: [nastavitve, enote]
-translationKey: settings/units
 ---
 ## Nastavitev enote za temperaturo {#set-temperature-unit}
 

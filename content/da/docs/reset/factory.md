@@ -6,7 +6,6 @@ weight: 20
 description: >
   Gendannelse af standardværdier på din VitalControl-enhed ved at udføre en fabriksnulstilling.
 kategorier: [Reset]
-translationKey: reset/factory
 ---
 ## Udførelse af en fabriksnulstilling {#performing-a-factory-reset}
 

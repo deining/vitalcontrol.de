@@ -2,7 +2,6 @@
 title: Hindamine
 linkTitle: Hindamine
 description: Hinda oma salvestatud andmeid.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

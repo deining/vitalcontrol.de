@@ -7,7 +7,6 @@ kategooriad: [Seaded]
 Sildid: [Seaded, Talunumber]
 description: >
   Salvesta oma ametlik kaheteistkohaline riiklik talunumber püsivalt VitalControl seadmesse.
-translationKey: settings/farm-number
 ---
 {{< alert title="Tähelepanu" >}}
 Talunumbri sisestamine on hetkel oluline ainult Saksamaa põllumeestele. Teiste rahvuste põllumehed ei saa praegu talu ID sisestamisest kasu. See võib muutuda tulevaste [tarkvaraversioonidega]({{< relref "../firmware/versions/" >}}) VitalControl'is.

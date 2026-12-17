@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorie: [Asciugare]
 etichette: [Asciugare]
-translationKey: actions/dry-cows
 ---
 
 ## Asciugare {#dry-off}

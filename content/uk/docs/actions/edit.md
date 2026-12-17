@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Дії]
 tags: [Дії, дані тварини, редагувати]
-translationKey: actions/edit
 ---
 
 ## Редагувати дані тварини {#edit-animal-data}

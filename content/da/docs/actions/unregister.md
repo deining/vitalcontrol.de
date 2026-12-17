@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Handlinger]
 tags: [Handlinger, Afmeld]
-translationKey: actions/unregister
 ---
 {{% alert title="Advarsel" color="warning" %}}
 Så snart du sletter dyrets dataoptegnelse, er den ikke længere tilgængelig til evalueringsformål! Hvis du afmelder et dyr, men for eksempel vil evaluere dyrets udvikling igen bagefter, skal du beholde dyrets dataoptegnelse!

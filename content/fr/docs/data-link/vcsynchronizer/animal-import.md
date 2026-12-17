@@ -5,7 +5,6 @@ weight: 30
 date: 2017-01-05
 toc_hide: true
 hide_summary: true
-translationKey: import-db-nais
 description: >
  Importez les animaux de votre troupeau depuis la base de données nationale des animaux de votre pays dans VitalControl.
 ---

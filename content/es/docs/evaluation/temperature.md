@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorías: [Evaluación]
 etiquetas: [Evaluación, Temperatura]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Consejo" %}}
 En la configuración predeterminada, todos los animales almacenados en el VitalControl están incluidos en la evaluación. Utilizando un [filtro](../../filter/) puedes restringir la evaluación a un subconjunto de los animales en tu dispositivo, por ejemplo, solo a animales machos o a animales hasta una cierta edad máxima.

@@ -9,7 +9,6 @@ description: >
   Kaip sukurti kelis naujus gyvūnus VitalControl įrenginyje naudojant vieną veiksmą.
 kategorijos: [Nauji gyvūnai]
 Žymos: [Nauji gyvūnai]
-translationKey: new/animals
 ---
 ## Sukurti kelis naujus gyvūnus {#create-several-new-animals}
 

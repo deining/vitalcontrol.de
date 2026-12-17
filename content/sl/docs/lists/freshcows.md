@@ -9,7 +9,6 @@ description: >
   Olajšajte nadzor nad svojimi svežimi kravami.
 categories: [Lists]
 tags: [Lists, fresh cow]
-translationKey: lists/fresh-cows
 ---
 ### Seznam svežih krav {#fresh-cows-list}
 

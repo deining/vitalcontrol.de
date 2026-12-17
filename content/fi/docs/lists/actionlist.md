@@ -9,7 +9,6 @@ description: >
  Tutustu toimintolistaasi.
 luokat: [Listat]
 tagit: [Listat, Toiminta]
-translationKey: lists/action
 ---
 ## Toimintolista {#action-list}
 

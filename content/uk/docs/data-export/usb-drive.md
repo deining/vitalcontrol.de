@@ -7,7 +7,6 @@ description: >
   Експорт файлів даних CSV, що містять дані про тварин та значення вимірювань, збережені на пристрої VitalControl, на USB флеш-накопичувач.
 categories: [Експорт даних]
 tags: [CSV файли, USB флеш-накопичувач]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/en "In order to perform an export of your device data," %}}
 

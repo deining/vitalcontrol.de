@@ -9,7 +9,6 @@ description: >
   Use o scanner de código de barras para registrar uma variedade de animais.
 categories: [Bulk-recording]
 tags: [Bulk-recording]
-translationKey: new/bulk-recording
 ---
 ## Registro em massa {#bulk-recording}
 

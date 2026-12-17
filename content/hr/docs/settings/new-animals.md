@@ -9,7 +9,6 @@ description: >
   Ovdje možete prilagoditi nekoliko tvornički postavljenih standarda vezanih uz registraciju novih životinja prema zahtjevima vaše farme.
 categories: [settings]
 tags: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Postavljanje zadanih vrijednosti {#set-default-values}
 ### Postavljanje zabilježenih težina {#set-recorded-weights}

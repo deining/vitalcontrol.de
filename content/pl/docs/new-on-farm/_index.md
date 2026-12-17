@@ -2,7 +2,6 @@
 title: Nowe na farmie
 linkTitle: Nowe na farmie
 description: Zarządzaj swoimi nowymi zwierzętami.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

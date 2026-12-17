@@ -9,7 +9,6 @@ description: >
   在這裡您可以查看當前的購買情況並匯出數據。
 categories: [農場新功能]
 tags: [農場新功能]
-translationKey: new-on-farm/new-on-farm
 ---
 ## 購買的動物 {#purchased-animals}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Akcije]
 tags: [Akcije, Odjavi]
-translationKey: actions/unregister
 ---
 {{% alert title="Upozorenje" color="warning" %}}
 Čim izbrišete podatke o životinji, oni više nisu dostupni za evaluaciju! Ako odjavite životinju, ali želite, na primjer, ponovo evaluirati razvoj životinje kasnije, morate zadržati podatke o životinji!

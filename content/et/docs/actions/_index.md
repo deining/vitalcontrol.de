@@ -3,7 +3,6 @@ title: Loomadele tegevuste sooritamine
 linkTitle: Tegevused
 description: Erinevate loomade tegevuste sooritamine.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

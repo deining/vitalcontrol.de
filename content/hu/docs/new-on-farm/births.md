@@ -9,7 +9,6 @@ description: >
   Itt megtekintheti a születéseket és létrehozhat egy export fájlt.
 kategóriák: [Születések]
 címkék: [Születések]
-translationKey: new-on-farm/births
 ---
 ## Születések {#births}
 

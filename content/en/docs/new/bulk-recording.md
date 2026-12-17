@@ -9,7 +9,6 @@ description: >
   Use the barcode scanner to record a variety of animals.
 categories: [Bulk-recording]
 tags: [Bulk-recording]
-translationKey: new/bulk-recording
 ---
 ## Bulk-recording {#bulk-recording}
 

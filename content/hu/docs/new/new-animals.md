@@ -9,7 +9,6 @@ description: >
   Hogyan lehet több új állatot létrehozni a VitalControl eszközön egyetlen művelettel.
 kategóriák: [Új állatok]
 címkék: [Új állatok]
-translationKey: new/animals
 ---
 ## Több új állat létrehozása {#create-several-new-animals}
 

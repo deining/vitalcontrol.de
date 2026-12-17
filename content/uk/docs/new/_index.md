@@ -2,7 +2,6 @@
 title: Реєстрація отелень та придбаних тварин
 linkTitle: Новий
 description: Як зареєструвати нових тварин на пристрої VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

@@ -2,7 +2,6 @@
 title: Listas
 linkTitle: Listas
 description: Verifique as listas dos seus animais
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

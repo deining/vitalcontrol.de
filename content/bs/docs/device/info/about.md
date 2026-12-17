@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Pozivanje informacija o dobavljaču
-translationKey: device/info/about
 ---
 ## Pozivanje menija "O aplikaciji" {#call-up-menu-about}
 

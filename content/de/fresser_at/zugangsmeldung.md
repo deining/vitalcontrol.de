@@ -7,7 +7,6 @@ weight: 50
 url: fresser/at/zugang
 type: docs
 slug: zugang
-translationKey: massenmeldung/zugang/ama
 description: >
   Nehmen Sie gemäß der folgenden Anleitung im österreichischen AMA-Portal unter Zuhilfenahme der CSV-Exportdatei eine Massenmeldung für ihre zugekauften Tiere vor.
 ---

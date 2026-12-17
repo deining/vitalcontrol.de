@@ -2,7 +2,6 @@
 title: Apparaat
 linkTitle: Apparaat
 description: Apparaat- en procesinstellingen voor uw VitalControl-apparaat
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

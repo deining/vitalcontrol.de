@@ -9,7 +9,6 @@ description: >
   使用條碼掃描器記錄各種動物。
 categories: [批量記錄]
 tags: [批量記錄]
-translationKey: new/bulk-recording
 ---
 ## 批量記錄 {#bulk-recording}
 

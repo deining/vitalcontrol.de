@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Poikiminen]
 tagit: [Poikiminen]
-translationKey: actions/calving
 ---
 {{% alert title="Vihje" %}}
 Tämä toiminto näkyy vain lehmille, ei vasikoille tai karitsoille.

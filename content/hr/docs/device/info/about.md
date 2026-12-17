@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Prikaz informacija o dobavljaču
-translationKey: device/info/about
 ---
 ## Prikaz izbornika "O uređaju" {#call-up-menu-about}
 

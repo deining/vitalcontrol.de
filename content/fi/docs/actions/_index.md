@@ -3,7 +3,6 @@ title: Suorita toimintoja eläimelle
 linkTitle: Toiminnot
 description: Suorita erilaisia toimintoja eläimille.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Ellés]
 címkék: [Ellés]
-translationKey: actions/calving
 ---
 {{% alert title="Tipp" %}}
 Ez a funkció csak tehenek esetében jelenik meg, borjak vagy bárányok esetében nem.

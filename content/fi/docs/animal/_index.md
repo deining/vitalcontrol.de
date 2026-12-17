@@ -9,7 +9,6 @@ description: >
  Näytä tärkeää tietoa yksittäisistä eläimistä.
 luokat: [Eläin]
 tagit: [Eläin, Lämpötila, Korkeus, Eläintiedot]
-translationKey: animal/animal
 ---
 ## Eläin {#animal}
 

@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Gyártói információk megjelenítése
-translationKey: device/info/about
 ---
 ## Menü "Névjegy" megnyitása {#call-up-menu-about}
 

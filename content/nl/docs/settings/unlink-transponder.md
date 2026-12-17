@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Instellingen]
 Tags: [Instellingen, Transponder, DierID]
-translationKey: settings/unlink-transponder
 ---
 ## Transponder afnemen {#unlink-transponder}
 

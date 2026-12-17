@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Устройство, Експорт на данни]
 тагове: [Устройство, Експорт на данни]
-translationKey: device/save-data
 no_list: true
 maphilight: true
 ---

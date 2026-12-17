@@ -9,7 +9,6 @@ description: >
  Itt megtekintheti az összes olyan állatot, amelyhez még nem rendeltek transzpondert, és hozzárendelhet egy transzpondert.
 kategóriák: [Új a farmon, Nemzeti állatazonosító]
 címkék: [Új a farmon, Nemzeti állatazonosító]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Nincs transzponder hozzárendelve {#no-transponder-assigned}
  

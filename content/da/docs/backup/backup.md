@@ -7,7 +7,6 @@ description: >
   Ved hjælp af en databackup oprettes en backupfil, som indeholder alle data, der er gemt på VitalControl-enheden.
 kategorier: [Databackup]
 tags: [backupfil, USB-flashdrev]
-translationKey: backup
 ---
 {{% usb-drive/en "For at udføre en databackup for din enhed," %}}
 

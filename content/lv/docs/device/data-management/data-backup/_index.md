@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Ierīce, Datu eksports]
 tags: [Ierīce, Datu eksports]
-translationKey: device/save-data
 no_list: true
 maphilight: true
 ---

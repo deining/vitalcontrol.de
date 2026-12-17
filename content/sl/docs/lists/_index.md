@@ -2,7 +2,6 @@
 title: Seznami
 linkTitle: Seznami
 description: Preverite sezname svojih živali
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Действия]
 теги: [Действия, Оценка]
-translationKey: actions/animal-rating
 ---
 
 ## Оцените ваших животных {#rate-your-animals}

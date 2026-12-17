@@ -6,7 +6,6 @@ weight: 15
 description: >
  Eksportējiet dzīvnieku datus un mērījumu vērtības no VitalControl ierīces uz vairākiem CSV failiem
 categories: [Datu eksports]
-translationKey: farmPC
 ---
 Veiciet šādas darbības, lai eksportētu datus no VitalControl uz jūsu datora masveida atmiņas ierīci:
 

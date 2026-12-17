@@ -9,7 +9,6 @@ description: >
  Перевірте свій список дій.
 categories: [Списки]
 tags: [Списки, Дія]
-translationKey: lists/action
 ---
 ## Список дій {#action-list}
 

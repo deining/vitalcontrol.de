@@ -9,7 +9,6 @@ description: >
  Patikrinkite savo sausų karvių sąrašą.
 kategorijos: [Lists]
 Žymos: [Lists, dry cow]
-translationKey: lists/dry-cows
 ---
 ## Sausų karvių sąrašas {#dry-cows-list}
 

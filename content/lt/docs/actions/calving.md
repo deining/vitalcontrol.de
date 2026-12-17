@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Veršiavimasis]
 Žymos: [Veršiavimasis]
-translationKey: actions/calving
 ---
 {{% alert title="Patarimas" %}}
 Ši funkcija rodoma tik karvėms, bet ne veršeliams ar ėriukams.

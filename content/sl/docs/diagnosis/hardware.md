@@ -3,7 +3,6 @@ title: Preverjanje strojnih komponent vaše naprave VitalControl
 linkTitle: Strojna oprema
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Preverite strojne komponente vaše naprave VitalControl, še posebej, če sumite na okvaro strojne opreme.
 categories: [Diagnoza, Strojna oprema]

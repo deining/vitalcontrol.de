@@ -2,7 +2,6 @@
 title: Ocena
 linkTitle: Ocena
 description: Oceń swoje przechowywane dane.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

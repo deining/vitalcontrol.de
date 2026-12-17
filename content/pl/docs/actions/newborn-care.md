@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 kategorie: [Actions]
 tagi: [Actions, newborn care]
-translationKey: actions/newborn-care
 ---
 
 ## Opieka nad noworodkiem

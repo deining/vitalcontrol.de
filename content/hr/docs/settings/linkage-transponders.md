@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [settings]
 tags: [settings, Maksimalna starost, maksimalna starost kupljenih teladi, Dodjela ID životinje]
-translationKey: settings/link-transponder
 ---
 ## Postavite maksimalnu starost kupljenih teladi {#set-maximum-age-of-purchased-calves}
 Da biste postavili `{{<T "MaxAgeNewOnFarm" >}}` na svom uređaju, postupite na sljedeći način.

@@ -9,7 +9,6 @@ description: >
  Provjerite listu svojih suhih krava.
 categories: [Liste]
 tags: [Liste, suha krava]
-translationKey: lists/dry-cows
 ---
 ## Lista suhih krava {#dry-cows-list}
 

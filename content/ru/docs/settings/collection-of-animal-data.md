@@ -9,7 +9,6 @@ description: >
  Хранение соответствующих настроек для сбора данных о животных
 категории: [settings]
 теги: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Обзор {#overview}

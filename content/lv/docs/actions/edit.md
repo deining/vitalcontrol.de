@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Darbības]
 tags: [Darbības, dzīvnieka dati, rediģēt]
-translationKey: actions/edit
 ---
 
 ## Rediģēt dzīvnieka datus {#edit-animal-data}

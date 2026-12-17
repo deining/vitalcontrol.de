@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [settings]
 címkék: [settings, Maximum age, maximum age of purchased calves, Assignment animal ID]
-translationKey: settings/link-transponder
 ---
 ## Vásárolt borjak maximális életkorának beállítása {#set-maximum-age-of-purchased-calves}
 A `{{<T "MaxAgeNewOnFarm" >}}` beállításához a készülékén kövesse az alábbi lépéseket.

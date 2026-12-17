@@ -6,5 +6,4 @@ description: >
   Pro zařízení VitalControl existuje několik možností propojení pro efektivní výměnu dat s jinými hardwarovými a softwarovými řešeními.
 draft: false
 weight: 20
-translationKey: data-link
 ---

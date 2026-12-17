@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  透過資料還原，可以使用備份檔案將 VitalControl 裝置的全部資料還原到不同的裝置上。
-translationKey: restore
 ---
 {{% usb-drive/zh "為了將資料備份還原到您的 VitalControl 裝置上，" %}}
 

@@ -5,5 +5,4 @@ date: 2017-01-02
 description: >
   Tilbakestill innstillinger på VitalControl-enheten og/eller slett alle dyredata.
 weight: 40
-translationKey: reset
 ---

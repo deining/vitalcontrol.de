@@ -9,7 +9,6 @@ description: >
   Utilizza lo scanner di codici a barre per registrare una varietà di animali.
 categorie: [Registrazione di massa]
 etichette: [Registrazione di massa]
-translationKey: new/bulk-recording
 ---
 ## Registrazione di massa {#bulk-recording}
 

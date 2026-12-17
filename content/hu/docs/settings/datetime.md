@@ -9,7 +9,6 @@ description: >
   Itt állíthatja be a dátumot és az időt.
 kategóriák: [Beállítások]
 címkék: [Beállítások, Dátum és idő]
-translationKey: settings/datetime
 ---
 ## A dátum beállítása {#to-set-the-date}
 {{% alert title="Figyelmeztetés" color="warning" %}}

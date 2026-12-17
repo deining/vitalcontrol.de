@@ -7,7 +7,6 @@ description: >
   Sinhronizirajte životinje pohranjene na uređaju VitalControl sa životinjama registrovanim na automatskom hranilici i prenesite izmjerene vrijednosti zabilježene uređajem VitalControl na hranilicu za svrhe evaluacije i bolje vizualizacije.
 weight: 20
 categories: [Razmjena podataka, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/bs
 ---

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Urządzenie]
 tagi: [Urządzenie]
-translationKey: device/temperature-measurement
 ---
 ## Test pomiaru temperatury {#test-temperature-measurement}
 

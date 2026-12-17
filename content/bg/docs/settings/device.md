@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [settings]
 тагове: [settings, device]
-translationKey: settings/device
 ---
 ## Изключване на устройството след {#shutdown-device-after}
 За да зададете периода на неактивност до изключване на устройството, процедирайте по следния начин.

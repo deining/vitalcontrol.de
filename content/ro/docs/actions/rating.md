@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Actions]
 etichete: [Actions, Rating]
-translationKey: actions/animal-rating
 ---
 
 ## Evaluează-ți animalele {#rate-your-animals}

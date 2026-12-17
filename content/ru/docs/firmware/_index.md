@@ -6,7 +6,6 @@ draft: false
 weight: 60
 description: >
   Загрузите последнюю версию прошивки и установите ее на ваше устройство VitalControl.
-translationKey: firmware
 ---
 #### Версия VitalControl {{% version/firmware component="gui" %}}
 

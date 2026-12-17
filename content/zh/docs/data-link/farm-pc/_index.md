@@ -6,7 +6,6 @@ weight: 15
 description: >
  將動物數據和測量值從 VitalControl 設備匯出到多個 CSV 文件
 categories: [數據匯出]
-translationKey: farmPC
 ---
 按照以下步驟將數據從 VitalControl 匯出到您的電腦的存儲設備：
 

@@ -9,7 +9,6 @@ description: >
  Zde můžete zobrazit všechna zvířata, kterým ještě nebyl přiřazen transpondér, a přiřadit jim transpondér.
 kategorie: [Nové na farmě, Národní identifikace zvířat]
 štítky: [Nové na farmě, Národní identifikace zvířat]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Bez přiřazeného transpondéru {#no-transponder-assigned}
 

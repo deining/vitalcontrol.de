@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Veiksmai]
 Žymos: [Veiksmai, gyvūno-praradimas]
-translationKey: actions/animal-loss
 ---
 
 ## Gyvūno praradimas {#animal-loss}

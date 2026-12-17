@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Dry off]
 tags: [Dry off]
-translationKey: actions/dry-cows
 ---
 
 ## Висушити {#dry-off}

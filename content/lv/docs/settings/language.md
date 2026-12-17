@@ -8,7 +8,6 @@ description: >
   Iestatiet un pastāvīgi saglabājiet lietotāja saskarnes valodu savā VitalControl ierīcē.
 categories: [Iestatījumi]
 tags: [Iestatījumi, Valoda]
-translationKey: settings/language
 ---
 ## Valodas iestatīšana {#setting-your-language}
 

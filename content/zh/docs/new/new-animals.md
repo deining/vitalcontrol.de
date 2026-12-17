@@ -9,7 +9,6 @@ description: >
   如何在 VitalControl 設備上使用單一操作創建多個新動物。
 categories: [新動物]
 tags: [新動物]
-translationKey: new/animals
 ---
 ## 創建多個新動物 {#create-several-new-animals}
 

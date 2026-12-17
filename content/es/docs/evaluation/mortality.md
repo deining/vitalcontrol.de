@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorías: [Evaluación]
 etiquetas: [Evaluación, Mortalidad]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Consejo" %}}
 No puedes usar filtros de animales dentro del análisis de tasa de pérdida. Las pérdidas de terneros se muestran automáticamente.

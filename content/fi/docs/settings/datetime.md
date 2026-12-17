@@ -9,7 +9,6 @@ description: >
   Täällä voit asettaa Päivän ja ajan.
 luokat: [Asetukset]
 tagit: [Asetukset, Päivä ja aika]
-translationKey: settings/datetime
 ---
 ## Päivä asettaminen {#to-set-the-date}
 {{% alert title="Varoitus" color="warning" %}}

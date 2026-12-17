@@ -9,7 +9,6 @@ description: >
  Veikt vairākas dzīvnieku darbības secīgi
 categories: [Darbību ķēde]
 tags: [Darbību ķēde, Darbības]
-translationKey: action-chain
 ---
 ## Darbību ķēde {#chain-of-actions}
 

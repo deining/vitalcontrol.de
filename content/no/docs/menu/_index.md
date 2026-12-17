@@ -9,7 +9,6 @@ description: >
   Viser det interaktive menytreet til VitalControl-enheten.
 Categories: [Meny]
 tags: [Hovedmeny, Handlinger]
-translationKey: menu-tree
 no_list: true
 ---
 

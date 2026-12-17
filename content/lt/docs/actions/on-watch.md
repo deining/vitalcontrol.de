@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Veiksmai]
 Žymos: [Veiksmai, stebėjime]
-translationKey: actions/on-watch
 ---
 
 ## Stebėjime {#on-watch}

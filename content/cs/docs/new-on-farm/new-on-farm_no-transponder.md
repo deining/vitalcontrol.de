@@ -9,7 +9,6 @@ description: >
   Zde přiřadíte transpondér novým zvířatům bez transpondéru.
 kategorie: [Nový na farmě, transpondér]
 štítky: [Nový na farmě, transpondér]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Nový na farmě, bez transpondéru {#new-on-farm-no-transponder}
 

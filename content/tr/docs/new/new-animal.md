@@ -9,7 +9,6 @@ description: >
   VitalControl cihazını kullanarak yeni bir hayvan nasıl kaydedilir.
 Kategoriler: [Yeni hayvan]
 Etiketler: [Hayvan kaydı]
-translationKey: new/animal
 ---
 ## Yeni bir hayvan oluşturma {#create-a-new-animal}
 

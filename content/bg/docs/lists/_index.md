@@ -2,7 +2,6 @@
 title: Списъци
 linkTitle: Списъци
 description: Проверете списъците с вашите животни
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

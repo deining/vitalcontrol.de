@@ -9,7 +9,6 @@ description: >
  Eläintietojen keruuseen liittyvien asetusten tallennus
 luokat: [settings]
 tagit: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Yleiskatsaus {#overview}

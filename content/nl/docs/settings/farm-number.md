@@ -7,7 +7,6 @@ categorieën: [Instellingen]
 tags: [Instellingen, Boerderijnummer]
 description: >
   Sla uw officiële twaalfcijferige nationale boerderij-ID permanent op op het VitalControl-apparaat.
-translationKey: settings/farm-number
 ---
 {{< alert title="Let op" >}}
 Het invoeren van het boerderijnummer is momenteel alleen van belang voor Duitse boeren. Boeren van alle andere nationaliteiten hebben momenteel **geen** voordeel bij het invoeren van de boerderij-ID. Dit kan veranderen met toekomstige [firmwareversies]({{< relref "../firmware/versions/" >}}) van VitalControl.

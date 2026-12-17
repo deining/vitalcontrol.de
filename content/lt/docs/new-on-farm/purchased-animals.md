@@ -9,7 +9,6 @@ description: >
   Čia galite peržiūrėti savo dabartinius pirkimus ir eksportuoti duomenis.
 kategorijos: [Nauja ūkyje]
 Žymos: [Nauja ūkyje]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Įsigyti gyvūnai {#purchased-animals}
 

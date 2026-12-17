@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorías: [Acciones]
 etiquetas: [Acciones, Anular registro]
-translationKey: actions/unregister
 ---
 {{% alert title="Advertencia" color="warning" %}}
 ¡Tan pronto como elimines el registro de datos del animal, este ya no estará disponible para fines de evaluación! Si das de baja a un animal, pero luego quieres, por ejemplo, evaluar nuevamente el desarrollo del animal, debes conservar el registro de datos del animal.

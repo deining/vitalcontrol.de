@@ -8,7 +8,6 @@ description: >
   Tjek dine enhedsdrivere, opdater din firmware og udfør en rækkeviddetest
 kategorier: [Device]
 tags: [Device]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

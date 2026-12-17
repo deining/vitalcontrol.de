@@ -6,5 +6,4 @@ weight: 50
 draft: false
 description: >
   Tópicos relacionados à manutenção e funções que são úteis para a solução de problemas.
-translationKey: vcsynchronizer/maintenance  
 ---

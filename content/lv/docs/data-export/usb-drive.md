@@ -7,7 +7,6 @@ description: >
   Eksportējiet CSV datu failus, kas satur dzīvnieku datus un mērījumu vērtības, kas saglabātas VitalControl ierīcē, uz USB zibatmiņu.
 categories: [Datu eksports]
 tags: [CSV faili, USB zibatmiņa]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/en "In order to perform an export of your device data," %}}
 

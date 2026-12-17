@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Действия]
 теги: [Действия, потеря-животного]
-translationKey: actions/animal-loss
 ---
 
 ## Потеря животного {#animal-loss}

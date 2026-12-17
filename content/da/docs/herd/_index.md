@@ -9,7 +9,6 @@ description: >
  Se vigtige oplysninger om din besætning.
 kategorier: [Besætning]
 tags: [Besætning, Temperatur, Vægt, Bedømmelse, Dyredata]
-translationKey: herd
 ---
 ## Besætning {#herd}
 

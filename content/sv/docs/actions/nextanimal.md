@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Åtgärder]
 Taggar: [Åtgärder]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Nästa djur {#next-animal}

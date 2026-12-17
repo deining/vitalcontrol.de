@@ -2,7 +2,6 @@
 title: Συσκευή
 linkTitle: Συσκευή
 description: Ρυθμίσεις συσκευής και διαδικασίας για τη συσκευή σας VitalControl
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

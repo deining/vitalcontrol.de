@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Actions]
 tags: [Actions, Alarm]
-translationKey: actions/alarm
 ---
 
 ## Alarm {#alert}

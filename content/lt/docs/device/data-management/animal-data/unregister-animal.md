@@ -8,7 +8,6 @@ description: >
  Išregistruokite gyvūnus iš savo VitalControl.
 Kategorien: [Animaldata]
 Žymos: [Animaldata, Unregister]
-translationKey: device/unregister-animals
 ---
 ## Išregistruoti gyvūnus {#unregister-animals}
 

@@ -9,7 +9,6 @@ description: >
  在這裡，您可以查看尚未分配國家動物識別碼的所有動物，並為其分配國家動物識別碼。
 categories: [新進農場]
 tags: [新進農場]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## 尚未分配國家動物識別碼 {#no-national-animal-id-assigned}
 

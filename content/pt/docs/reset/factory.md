@@ -6,7 +6,6 @@ weight: 20
 description: >
   Restaurando os valores padrão no seu dispositivo VitalControl realizando uma redefinição de fábrica.
 categories: [Reset]
-translationKey: reset/factory
 ---
 ## Realizando uma redefinição de fábrica {#performing-a-factory-reset}
 

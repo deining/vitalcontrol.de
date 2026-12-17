@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Действия]
 тагове: [Действия, Аларма]
-translationKey: actions/alarm
 ---
 
 ## Известие {#alert}

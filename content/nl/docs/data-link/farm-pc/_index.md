@@ -6,7 +6,6 @@ weight: 15
 description: >
  Exporteer diergegevens en meetwaarden vanuit het VitalControl-apparaat naar verschillende CSV-bestanden
 categorieën: [Data export]
-translationKey: farmPC
 ---
 Ga als volgt te werk om gegevens van VitalControl naar een opslagapparaat van uw PC te exporteren:
 

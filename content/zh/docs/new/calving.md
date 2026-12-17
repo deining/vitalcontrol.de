@@ -9,7 +9,6 @@ description: >
   如何使用 VitalControl 設備登記新的分娩。
 categories: [分娩]
 tags: [分娩]
-translationKey: new/calving
 ---
 ## 登記分娩 {#register-a-calving}
 

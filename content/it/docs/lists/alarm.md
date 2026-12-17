@@ -9,7 +9,6 @@ description: >
   Controlla il tuo elenco degli allarmi.
 categorie: [Liste]
 etichette: [Liste, allarme]
-translationKey: lists/alarm
 ---
 ## Elenco degli allarmi {#alarm-list}
 

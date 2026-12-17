@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Akcije]
 tags: [Akcije, Alarm]
-translationKey: actions/alarm
 ---
 
 ## Upozorenje {#alert}

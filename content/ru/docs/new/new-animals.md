@@ -9,7 +9,6 @@ description: >
   Как создать несколько новых животных в устройстве VitalControl одним действием.
 категории: [Новые животные]
 теги: [Новые животные]
-translationKey: new/animals
 ---
 ## Создание нескольких новых животных {#create-several-new-animals}
 

@@ -7,7 +7,6 @@ description: >
   Tietojen varmuuskopioinnin avulla luodaan varmuuskopiotiedosto, joka sisältää kaikki VitalControl-laitteessa tallennetut tiedot.
 luokat: [Tietojen varmuuskopiointi]
 tagit: [varmuuskopiotiedosto, USB-muistitikku]
-translationKey: backup
 ---
 {{% usb-drive/fi "Jotta voit suorittaa laitteellesi tietojen varmuuskopioinnin," %}}
 

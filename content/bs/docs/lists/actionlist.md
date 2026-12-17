@@ -9,7 +9,6 @@ description: >
  Pogledajte svoju listu akcija.
 categories: [Liste]
 tags: [Liste, Akcija]
-translationKey: lists/action
 ---
 ## Lista akcija {#action-list}
 

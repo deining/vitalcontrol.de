@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Kako namestiti programsko opremo VCSynchronizer na vašem računalniku z operacijskim sistemom Windows
-translationKey: vcsynchronizer/installation  
 ---
 1. Prenesite [namestitveno datoteko](/download/SetupVitalControlSynchronizer.exe) za programsko opremo VC Synchronizer.
 

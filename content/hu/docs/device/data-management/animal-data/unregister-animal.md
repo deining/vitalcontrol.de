@@ -8,7 +8,6 @@ description: >
  Állatok regisztrációjának megszüntetése a VitalControl rendszerben.
 Kategorien: [Állatadatok]
 címkék: [Állatadatok, Regisztráció megszüntetése]
-translationKey: device/unregister-animals
 ---
 ## Állat regisztrációjának megszüntetése {#unregister-animals}
 

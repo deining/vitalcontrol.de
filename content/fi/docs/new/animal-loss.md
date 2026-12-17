@@ -9,7 +9,6 @@ description: >
   Kuinka rekisteröidä eläimen menetys käyttäen VitalControl-laitetta.
 luokat: [Animal-loss]
 tagit: [Animal-loss]
-translationKey: new/animal-loss
 ---
 ## Rekisteröi eläimen menetys {#record-the-loss-of-an-animal}
  

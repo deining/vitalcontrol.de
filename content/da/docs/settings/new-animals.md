@@ -9,7 +9,6 @@ description: >
   Her kan du justere flere fabriksindstillede standarder vedrørende registrering af nye dyr til kravene på din gård.
 kategorier: [settings]
 tags: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Indstil standardværdier {#set-default-values}
 ### Indstil registreret vægt(e) {#set-recorded-weights}

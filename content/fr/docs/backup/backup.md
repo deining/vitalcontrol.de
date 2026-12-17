@@ -7,7 +7,6 @@ description: >
   Au moyen d'une sauvegarde de données, un fichier de sauvegarde est créé contenant l'ensemble des données stockées sur l'appareil VitalControl.
 catégories: [Sauvegarde de données]
 étiquettes: [fichier de sauvegarde, clé USB]
-translationKey: backup
 ---
 {{% usb-drive/fr "Afin de réaliser une sauvegarde de données pour votre appareil," %}}
 

@@ -2,7 +2,6 @@
 title: Avaliação
 linkTitle: Avaliação
 description: Avalie seus dados armazenados.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

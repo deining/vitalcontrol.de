@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [settings]
 tags: [settings, device]
-translationKey: settings/device
 ---
 ## 關閉裝置時間 {#shutdown-device-after}
 要設定裝置在非活動狀態下自動關閉的時間，請按以下步驟操作。

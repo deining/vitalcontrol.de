@@ -5,7 +5,6 @@ date: 2023-07-26
 description: >
   Настройки устройства и процессов для вашего устройства VitalControl
 weight: 70
-translationKey: settings
 no_list: true
 maphilight: true
 ---

@@ -2,7 +2,6 @@
 title: Registratie van kalveren en aangekochte dieren
 linkTitle: Nieuw
 description: Hoe nieuwe dieren te registreren op het VitalControl-apparaat.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

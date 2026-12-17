@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Ações]
 tags: [Ações, Cancelar registro]
-translationKey: actions/unregister
 ---
 {{% alert title="Aviso" color="warning" %}}
 Assim que você excluir o registro de dados do animal, ele não estará mais disponível para fins de avaliação! Se você cancelar o registro de um animal, mas quiser, por exemplo, avaliar o desenvolvimento do animal novamente depois, você deve manter o registro de dados do animal!

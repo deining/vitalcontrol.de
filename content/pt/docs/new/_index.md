@@ -2,7 +2,6 @@
 title: Registro de partos e animais comprados
 linkTitle: Novo
 description: Como registrar novos animais no dispositivo VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

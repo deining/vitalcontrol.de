@@ -9,7 +9,6 @@ description: >
  Tarkista pohjalehmiesi lista.
 luokat: [Listat]
 tagit: [Listat, pohjalehmä]
-translationKey: lists/dry-cows
 ---
 ## Pohjalehmien lista {#dry-cows-list}
 

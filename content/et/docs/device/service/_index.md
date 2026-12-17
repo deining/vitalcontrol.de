@@ -8,7 +8,6 @@ description: >
   Kontrollige oma seadme draivereid, uuendage oma püsivara ja tehke ulatuse test
 kategooriad: [Seade]
 Sildid: [Seade]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

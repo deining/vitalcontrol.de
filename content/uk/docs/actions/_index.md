@@ -3,7 +3,6 @@ title: Виконання дій з твариною
 linkTitle: Дії
 description: Виконання різних дій з твариною.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

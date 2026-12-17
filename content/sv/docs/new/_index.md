@@ -2,7 +2,6 @@
 title: Registrering av kalvningar och inköpta djur
 linkTitle: Ny
 description: Hur man registrerar nya djur på VitalControl-enheten.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

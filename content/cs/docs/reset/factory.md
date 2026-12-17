@@ -6,7 +6,6 @@ weight: 20
 description: >
   Obnovení výchozích hodnot na vašem zařízení VitalControl provedením továrního resetu.
 kategorie: [Reset]
-translationKey: reset/factory
 ---
 ## Provedení továrního resetu {#performing-a-factory-reset}
 

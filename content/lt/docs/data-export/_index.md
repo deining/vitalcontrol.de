@@ -5,5 +5,4 @@ date: 2023-07-20
 weight: 30
 description: >
   Eksportuokite gyvūnų duomenis ir matavimo vertes į CSV duomenų failus naudodami VitalControl.
-translationKey: data-export
 ---

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Tegevused]
 Sildid: [Tegevused, Kustuta registrist]
-translationKey: actions/unregister
 ---
 {{% alert title="Hoiatus" color="warning" %}}
 Niipea kui kustutate looma andmekirje, ei ole see enam hindamise eesmärgil kättesaadav! Kui registreerite looma välja, kuid soovite näiteks hiljem looma arengut uuesti hinnata, peate looma andmekirje säilitama!

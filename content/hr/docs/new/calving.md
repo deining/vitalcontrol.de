@@ -9,7 +9,6 @@ description: >
   Kako registrirati novo teljenje pomoću uređaja VitalControl.
 categories: [Teljenje]
 tags: [Teljenje]
-translationKey: new/calving
 ---
 ## Registracija teljenja {#register-a-calving}
 

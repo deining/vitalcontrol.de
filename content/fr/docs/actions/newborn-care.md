@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 catégories: [Actions]
 étiquettes: [Actions, soins aux nouveau-nés]
-translationKey: actions/newborn-care
 ---
 
 ## Soins aux nouveau-nés

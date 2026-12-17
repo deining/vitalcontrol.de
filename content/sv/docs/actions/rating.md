@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Åtgärder]
 Taggar: [Åtgärder, Betyg]
-translationKey: actions/animal-rating
 ---
 
 ## Betygsätt dina djur {#rate-your-animals}

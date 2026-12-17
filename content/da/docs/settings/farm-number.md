@@ -7,7 +7,6 @@ kategorier: [Settings]
 tags: [Settings, Farm number]
 description: >
   Permanently save your official twelve digit national farm ID on VitalControl device.
-translationKey: settings/farm-number
 ---
 {{< alert title="Attention" >}}
 Indtastning af gårdnummer er i øjeblikket kun relevant for tyske landmænd. Landmænd fra alle andre nationaliteter har i øjeblikket **ikke** fordel af at indtaste gård-ID'et. Dette kan ændre sig med fremtidige [firmware versioner]({{< relref "../firmware/versions/" >}}) af VitalControl.

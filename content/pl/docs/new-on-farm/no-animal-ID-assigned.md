@@ -9,7 +9,6 @@ description: >
  Tutaj możesz zobaczyć wszystkie zwierzęta, którym nie przypisano jeszcze krajowego identyfikatora zwierzęcia i przypisać krajowy identyfikator zwierzęcia.
 kategorie: [Nowe na farmie]
 tagi: [Nowe na farmie]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Brak przypisanego krajowego identyfikatora zwierzęcia {#no-national-animal-id-assigned}
 

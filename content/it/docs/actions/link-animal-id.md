@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorie: [ID animale nazionale]
 etichette: [ID animale nazionale]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Avviso" color="warning" %}}
 Questa azione non è abilitata di default! Attivala come descritto nelle [impostazioni delle azioni](../settings/).

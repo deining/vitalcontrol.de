@@ -6,7 +6,6 @@ weight: 20
 description: >
   VitalControl cihazınızda fabrika ayarlarına dönerek varsayılan değerleri geri yükleme.
 Kategoriler: [Sıfırlama]
-translationKey: reset/factory
 ---
 ## Fabrika ayarlarına sıfırlama işlemi {#performing-a-factory-reset}
 

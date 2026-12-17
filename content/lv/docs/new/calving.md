@@ -9,7 +9,6 @@ description: >
   Kā reģistrēt jaunu telesošanu, izmantojot VitalControl ierīci.
 categories: [Telesošana]
 tags: [Telesošana]
-translationKey: new/calving
 ---
 ## Teleso reģistrācija {#register-a-calving}
 

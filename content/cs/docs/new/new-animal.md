@@ -9,7 +9,6 @@ description: >
   Jak zaregistrovat nové zvíře pomocí zařízení VitalControl.
 kategorie: [Nové zvíře]
 štítky: [Registrace zvířat]
-translationKey: new/animal
 ---
 ## Vytvoření nového zvířete {#create-a-new-animal}
 

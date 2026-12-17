@@ -1,7 +1,6 @@
 ---
 title: Meniu principal
 linkTitle: Meniu principal
-translationKey: mainmenu
 weight: 130
 no_list: true
 maphilight: true

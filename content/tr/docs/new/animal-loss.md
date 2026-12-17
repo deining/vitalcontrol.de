@@ -9,7 +9,6 @@ description: >
   VitalControl cihazını kullanarak bir hayvan kaybının nasıl kaydedileceği.
 Kategoriler: [Animal-loss]
 Etiketler: [Animal-loss]
-translationKey: new/animal-loss
 ---
 ## Bir hayvan kaybını kaydetme {#record-the-loss-of-an-animal}
 

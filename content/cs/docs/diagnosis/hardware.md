@@ -3,7 +3,6 @@ title: Kontrola hardwarových komponent vašeho zařízení VitalControl
 linkTitle: Hardware
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Zkontrolujte hardwarové komponenty vašeho zařízení VitalControl, zejména pokud máte podezření na hardwarovou závadu.
 kategorie: [Diagnostika, Hardware]

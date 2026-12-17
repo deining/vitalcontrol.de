@@ -2,7 +2,6 @@
 title: Нові на фермі
 linkTitle: Нові на фермі
 description: Керуйте своїми новими тваринами.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

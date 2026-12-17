@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorie: [Parto]
 etichette: [Parto]
-translationKey: actions/calving
 ---
 {{% alert title="Suggerimento" %}}
 Questa funzione è visualizzata solo per le mucche, ma non per i vitelli o gli agnelli.

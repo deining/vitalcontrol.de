@@ -9,7 +9,6 @@ description: >
  Patikrinkite savo stebimų sąrašą.
 kategorijos: [Sąrašai]
 Žymos: [Sąrašai, stebimi]
-translationKey: lists/on-watch
 ---
 ## Stebimų sąrašas {#on-watch-list}
 

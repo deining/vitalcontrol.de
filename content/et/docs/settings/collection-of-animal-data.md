@@ -9,7 +9,6 @@ description: >
  Loomade andmete kogumiseks vajalike seadistuste salvestamine
 kategooriad: [settings]
 Sildid: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Ülevaade {#overview}

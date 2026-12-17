@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Enhet, Dataexport]
 Taggar: [Enhet, Dataexport]
-translationKey: device/animal-data
 no_list: true
 maphilight: true
 ---

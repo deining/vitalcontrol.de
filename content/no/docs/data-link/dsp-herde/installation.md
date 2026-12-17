@@ -7,7 +7,6 @@ description: >
   Definer synkroniseringsparametrene for datautveksling mellom programvaren *Herde* og VitalControl-enheten.
 weight: 10
 categories: [DSP Herde]
-translationKey: DSPherde/installation
 ---
 Før den første [datautvekslingen](../data-exchange/), må teknologikoblingen til VitalControl-enheten opprettes og settes opp én gang.
 

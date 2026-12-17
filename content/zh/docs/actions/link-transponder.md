@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [晶片]
 tags: [晶片]
-translationKey: actions/transponder
 ---
 {{% alert title="警告" color="warning" %}}
 此操作預設未啟用！請按照[操作設定](../settings/)中的說明啟用。

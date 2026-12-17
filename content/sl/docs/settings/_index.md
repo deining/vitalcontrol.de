@@ -5,7 +5,6 @@ date: 2023-07-26
 description: >
   Nastavitve naprave in postopkov za vašo napravo VitalControl
 weight: 70
-translationKey: settings
 no_list: true
 maphilight: true
 ---

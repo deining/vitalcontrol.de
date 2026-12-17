@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorie: [Valutazione]
 etichette: [Valutazione, Valutazione]
-translationKey: evaluation/rating
 ---
 {{% alert title="Suggerimento" %}}
 Nella configurazione predefinita, tutti gli animali memorizzati su VitalControl sono inclusi nella valutazione. Utilizzando un [filtro](../../filter/) puoi restringere la valutazione a un sottoinsieme degli animali sul tuo dispositivo, ad esempio solo agli animali maschi o agli animali fino a una certa età massima.

@@ -2,7 +2,6 @@
 title: Urządzenie
 linkTitle: Urządzenie
 description: Ustawienia urządzenia i procesu dla Twojego urządzenia VitalControl
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

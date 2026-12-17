@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [iestatījumi]
 tags: [iestatījumi, ierīce]
-translationKey: settings/device
 ---
 ## Izslēgt ierīci pēc {#shutdown-device-after}
 Lai iestatītu neaktivitātes periodu līdz ierīces izslēgšanai, rīkojieties šādi.

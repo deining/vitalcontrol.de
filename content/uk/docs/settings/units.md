@@ -9,7 +9,6 @@ description: >
  Тут ви вибираєте одиниці вимірювання для температури та маси.
 categories: [settings]
 tags: [settings, units]
-translationKey: settings/units
 ---
 ## Встановлення одиниці вимірювання температури {#set-temperature-unit}
 

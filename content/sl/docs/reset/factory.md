@@ -6,7 +6,6 @@ weight: 20
 description: >
   Obnovitev privzetih vrednosti na vaši napravi VitalControl s tovarniško ponastavitvijo.
 categories: [Reset]
-translationKey: reset/factory
 ---
 ## Izvajanje tovarniške ponastavitve {#performing-a-factory-reset}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorieën: [Evaluatie]
 tags: [Evaluatie, Beoordeling]
-translationKey: evaluation/rating
 ---
 {{% alert title="Hint" %}}
 In de standaardinstelling zijn alle dieren die op de VitalControl zijn opgeslagen opgenomen in de evaluatie. Door gebruik te maken van een [filter](../../filter/) kunt u de evaluatie beperken tot een subset van de dieren op uw apparaat, bijvoorbeeld alleen tot mannelijke dieren of tot dieren tot een bepaalde maximale leeftijd.

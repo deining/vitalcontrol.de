@@ -7,7 +7,6 @@ description: >
   Synkroniser dyrene lagret på VitalControl-enheden med dyrene registreret på den automatiske foderautomat og overfør målte værdier registreret med VitalControl-enheden til foderautomaten til evalueringsformål og bedre visualisering.
 weight: 20
 categories: [Dataudveksling, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/da
 ---

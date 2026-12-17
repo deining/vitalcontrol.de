@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorieën: [Apparaat]
 tags: [Apparaat]
-translationKey: device/temperature-measurement
 ---
 ## Test temperatuurmeting {#test-temperature-measurement}
 

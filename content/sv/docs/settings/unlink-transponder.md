@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Inställningar]
 Taggar: [Inställningar, Transponder, DjurID]
-translationKey: settings/unlink-transponder
 ---
 ## Avlänka Transponder {#unlink-transponder}
 

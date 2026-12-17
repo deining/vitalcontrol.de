@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Értékelés]
 címkék: [Értékelés, Értékelés]
-translationKey: evaluation/rating
 ---
 {{% alert title="Tipp" %}}
 Alapértelmezett beállítás szerint a VitalControl-on tárolt összes állat szerepel az értékelésben. Egy [szűrő](../../filter/) használatával korlátozhatja az értékelést az eszközén lévő állatok egy részhalmazára, például csak hím állatokra vagy egy bizonyos maximális korig terjedő állatokra.

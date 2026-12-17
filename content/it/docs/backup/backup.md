@@ -7,7 +7,6 @@ description: >
   Tramite un backup dei dati, viene creato un file di backup che contiene tutti i dati memorizzati sul dispositivo VitalControl.
 categorie: [Backup dei dati]
 etichette: [file di backup, chiavetta USB]
-translationKey: backup
 ---
 {{% usb-drive/it "Per eseguire un backup dei dati del tuo dispositivo," %}}
 

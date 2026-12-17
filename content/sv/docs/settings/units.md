@@ -9,7 +9,6 @@ description: >
  Här väljer du enheter för temperatur och massa.
 Kategorier: [settings]
 Taggar: [settings, units]
-translationKey: settings/units
 ---
 ## Ställ in temperaturenhet {#set-temperature-unit}
 

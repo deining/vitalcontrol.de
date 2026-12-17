@@ -6,7 +6,6 @@ draft: false
 Kategoriler: [Teşhis, RFID Tarama]
 description: >
   RFID tarayıcınızın menzilini kontrol edin veya okuma protokolünü ve bilinmeyen transponderlarda saklanan numaraları gösterin.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

@@ -9,7 +9,6 @@ description: >
   Šeit jūs varat apskatīt savas dzimšanas un izveidot eksporta failu.
 categories: [Dzimšanas]
 tags: [Dzimšanas]
-translationKey: new-on-farm/births
 ---
 ## Dzimšanas {#births}
 

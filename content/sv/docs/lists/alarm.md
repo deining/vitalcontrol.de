@@ -9,7 +9,6 @@ description: >
   Kolla in din larmlista.
 Kategorier: [Lists]
 Taggar: [Lists, alarm]
-translationKey: lists/alarm
 ---
 ## Larm lista {#alarm-list}
 

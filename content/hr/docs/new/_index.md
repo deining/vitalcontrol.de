@@ -2,7 +2,6 @@
 title: Registracija teljenja i kupljenih životinja
 linkTitle: Novo
 description: Kako registrirati nove životinje na uređaju VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

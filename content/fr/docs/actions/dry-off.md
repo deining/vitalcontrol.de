@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 catégories: [Sécher]
 étiquettes: [Sécher]
-translationKey: actions/dry-cows
 ---
 
 ## Sécher {#dry-off}

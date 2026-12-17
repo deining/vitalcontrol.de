@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Prostřednictvím obnovení dat lze obnovit veškerá data zařízení VitalControl na jiném zařízení pomocí záložního souboru.
-translationKey: restore
 ---
 {{% usb-drive/cs "Aby bylo možné obnovit zálohu dat na zařízení VitalControl," %}}
 

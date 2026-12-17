@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Actions]
 Etiketler: [Actions]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Sonraki hayvan {#next-animal}

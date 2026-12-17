@@ -9,7 +9,6 @@ description: >
  Ovdje možete vidjeti sve životinje kojima još nije dodijeljen transponder i dodijeliti im transponder.
 categories: [Novo na farmi, Nacionalni ID životinja]
 tags: [Novo na farmi, Nacionalni ID životinja]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Nije dodijeljen transponder {#no-transponder-assigned}
 

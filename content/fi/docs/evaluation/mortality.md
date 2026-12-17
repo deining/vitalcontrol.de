@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Arviointi]
 tagit: [Arviointi, Kuolleisuus]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Vihje" %}}
 Et voi käyttää eläinsuodattimia kuolleisuusasteen analyysissä. Vasikoiden tappiot näytetään sinulle automaattisesti.

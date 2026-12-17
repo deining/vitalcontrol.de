@@ -8,7 +8,6 @@ description: >
  Odjavite životinje iz vašeg VitalControl-a.
 Kategorien: [Podaci o životinjama]
 Tags: [Podaci o životinjama, Odjava]
-translationKey: device/unregister-animals
 ---
 ## Odjavite životinje {#unregister-animals}
 

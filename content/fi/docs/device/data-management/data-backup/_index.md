@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Laite, Tiedon vienti]
 tagit: [Laite, Tiedon vienti]
-translationKey: device/save-data
 no_list: true
 maphilight: true
 ---

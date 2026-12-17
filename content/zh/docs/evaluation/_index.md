@@ -2,7 +2,6 @@
 title: 評估
 linkTitle: 評估
 description: 評估您儲存的數據。
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

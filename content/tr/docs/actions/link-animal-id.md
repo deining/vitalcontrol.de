@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Ulusal hayvan kimliği]
 Etiketler: [Ulusal hayvan kimliği]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Uyarı" color="warning" %}}
 Bu eylem varsayılan olarak etkinleştirilmemiştir! Bunu [eylem ayarları](../settings/) bölümünde açıklandığı gibi etkinleştirin.

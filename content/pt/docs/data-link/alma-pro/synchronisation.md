@@ -7,7 +7,6 @@ description: >
   Sincronize os animais armazenados no dispositivo VitalControl com os animais registrados no alimentador automático e transfira os valores medidos registrados com o dispositivo VitalControl para o alimentador para fins de avaliação e melhor visualização.
 weight: 20
 categories: [Troca de dados, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/pt
 ---

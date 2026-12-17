@@ -9,7 +9,6 @@ description: >
   Tutaj możesz dostosować kilka fabrycznie ustawionych standardów dotyczących rejestracji nowych zwierząt do wymagań Twojej farmy.
 kategorie: [settings]
 tagi: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Ustaw wartości domyślne {#set-default-values}
 ### Ustaw rejestrowaną wagę {#set-recorded-weights}

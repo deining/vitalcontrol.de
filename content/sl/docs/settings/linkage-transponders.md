@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [nastavitve]
 tags: [nastavitve, Največja starost, največja starost kupljenih telet, Dodelitev ID živali]
-translationKey: settings/link-transponder
 ---
 ## Nastavite največjo starost kupljenih telet {#set-maximum-age-of-purchased-calves}
 Za nastavitev `{{<T "MaxAgeNewOnFarm" >}}` na vaši napravi sledite naslednjim korakom.

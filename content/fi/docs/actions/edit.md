@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Toiminnat]
 tagit: [Toiminnat, eläintiedot, muokkaa]
-translationKey: actions/edit
 ---
 
 ## Muokkaa eläintietoja {#edit-animal-data}

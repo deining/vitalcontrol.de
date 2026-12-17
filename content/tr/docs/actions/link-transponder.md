@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Transponder]
 Etiketler: [Transponder]
-translationKey: actions/transponder
 ---
 {{% alert title="Warning" color="warning" %}}
 Bu eylem varsayılan olarak etkinleştirilmemiştir! Bunu [eylem ayarları](../settings/) bölümünde açıklandığı gibi etkinleştirin.

@@ -5,7 +5,6 @@ date: 2023-07-18T12:47:29+02:00
 draft: false
 weight: 60
 description: Lejupielādējiet jaunāko programmatūras versiju un instalējiet to savā VitalControl ierīcē.
-translationKey: firmware
 ---
 #### VitalControl versija {{% version/firmware component="gui" %}}
 

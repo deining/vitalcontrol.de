@@ -9,7 +9,6 @@ description: >
  Check out your dry cows list.
 categories: [Lists]
 tags: [Lists, dry cow]
-translationKey: lists/dry-cows
 ---
 ## Dry cows list {#dry-cows-list}
 

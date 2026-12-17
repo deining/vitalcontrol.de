@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Ενέργειες]
 ετικέτες: [Ενέργειες, πυρετός, θερμοκρασία]
-translationKey: actions/temperature
 ---
 
 ## Μέτρηση πυρετού {#measure-fever}

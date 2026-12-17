@@ -3,7 +3,6 @@ title: Utfør handlinger på dyret
 linkTitle: Handlinger
 description: Utfør forskjellige dyrehandlinger.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

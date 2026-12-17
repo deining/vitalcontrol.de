@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Actions]
 tags: [Actions, Unregister]
-translationKey: actions/unregister
 ---
 {{% alert title="Warning" color="warning" %}}
 Як тільки ви видалите запис даних про тварину, він більше не буде доступний для оцінки! Якщо ви відписуєте тварину, але хочете, наприклад, знову оцінити розвиток тварини, ви повинні зберегти запис даних про тварину!

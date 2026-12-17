@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Ενέργειες]
 ετικέτες: [Ενέργειες, Συναγερμός]
-translationKey: actions/alarm
 ---
 
 ## Συναγερμός {#alert}

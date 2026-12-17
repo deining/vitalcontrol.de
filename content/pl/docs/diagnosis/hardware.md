@@ -3,7 +3,6 @@ title: Sprawdzanie komponentów sprzętowych urządzenia VitalControl
 linkTitle: Sprzęt
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Sprawdź komponenty sprzętowe swojego urządzenia VitalControl, szczególnie jeśli podejrzewasz usterkę sprzętową.
 kategorie: [Diagnoza, Sprzęt]

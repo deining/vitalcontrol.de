@@ -6,5 +6,4 @@ description: >
   Υπάρχουν διάφορες επιλογές σύνδεσης για τη συσκευή VitalControl για αποτελεσματική ανταλλαγή δεδομένων με άλλες λύσεις υλικού και λογισμικού.
 draft: false
 weight: 20
-translationKey: data-link
 ---

@@ -6,7 +6,6 @@ draft: false
 kategorijos: [Diagnostika, RFID nuskaitymas]
 description: >
   Patikrinkite savo RFID skaitytuvo diapazoną arba parodykite nuskaitymo protokolą ir nežinomų transponderių saugomus numerius.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

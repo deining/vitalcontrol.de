@@ -5,5 +5,4 @@ date: 2017-01-02
 description: >
   Рестартиране на настройките на устройството VitalControl и/или изтриване на всички данни за животни.
 weight: 40
-translationKey: reset
 ---

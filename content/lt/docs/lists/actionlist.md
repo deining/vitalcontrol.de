@@ -9,7 +9,6 @@ description: >
  Patikrinkite savo veiksmų sąrašą.
 kategorijos: [Lists]
 Žymos: [Lists, Action]
-translationKey: lists/action
 ---
 ## Veiksmų sąrašas {#action-list}
 

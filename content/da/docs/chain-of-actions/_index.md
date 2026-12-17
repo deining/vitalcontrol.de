@@ -9,7 +9,6 @@ description: >
  Udfør flere dyrehandlinger efter hinanden
 kategorier: [Kæde af handlinger]
 tags: [Kæde af handlinger, Handlinger]
-translationKey: action-chain
 ---
 ## Kæde af handlinger {#chain-of-actions}
 

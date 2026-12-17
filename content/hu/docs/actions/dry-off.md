@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Szárítás]
 címkék: [Szárítás]
-translationKey: actions/dry-cows
 ---
 
 ## Szárítás {#dry-off}

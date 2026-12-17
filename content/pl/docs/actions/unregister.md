@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Działania]
 tagi: [Działania, Wyrejestrowanie]
-translationKey: actions/unregister
 ---
 {{% alert title="Ostrzeżenie" color="warning" %}}
 Gdy tylko usuniesz rekord danych zwierzęcia, nie będzie on już dostępny do celów oceny! Jeśli wyrejestrujesz zwierzę, ale chcesz na przykład ponownie ocenić rozwój zwierzęcia, musisz zachować rekord danych zwierzęcia!

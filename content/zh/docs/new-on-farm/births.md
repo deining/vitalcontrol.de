@@ -9,7 +9,6 @@ description: >
   在這裡您可以查看您的出生記錄並創建匯出檔案。
 categories: [出生]
 tags: [出生]
-translationKey: new-on-farm/births
 ---
 ## 出生 {#births}
 

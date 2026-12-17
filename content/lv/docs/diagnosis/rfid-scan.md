@@ -6,7 +6,6 @@ draft: false
 categories: [Diagnostika, RFID skenēšana]
 description: >
   Pārbaudiet sava RFID skenera diapazonu vai parādiet lasīšanas protokolu un numurus, kas saglabāti uz nezināmiem transponderiem.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

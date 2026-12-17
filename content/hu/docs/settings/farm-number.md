@@ -7,7 +7,6 @@ kategóriák: [Beállítások]
 címkék: [Beállítások, Gazdasági szám]
 description: >
   Mentse el véglegesen a hivatalos tizenkét számjegyű nemzeti gazdasági azonosítóját a VitalControl eszközön.
-translationKey: settings/farm-number
 ---
 {{< alert title="Figyelem" >}}
 A gazdasági szám megadása jelenleg csak a német gazdák számára érdekes. Más nemzetiségű gazdák jelenleg **nem** profitálnak a gazdasági azonosító megadásából. Ez a jövőbeli [firmware verziókkal]({{< relref "../firmware/versions/" >}}) a VitalControl esetében változhat.

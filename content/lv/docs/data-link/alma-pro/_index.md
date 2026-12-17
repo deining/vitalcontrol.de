@@ -7,5 +7,4 @@ description: >
   Importēt visus dzīvniekus no barotavas uz VitalControl ierīci un pārsūtīt reģistrētās temperatūras, svarus un dzīvnieku vērtējumus uz barotavu.
 weight: 20
 categories: [Alma Pro]
-translationKey: alma-pro
 ---

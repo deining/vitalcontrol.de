@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [settings]
 štítky: [settings, Maximální věk, maximální věk nakoupených telat, Přiřazení ID zvířete]
-translationKey: settings/link-transponder
 ---
 ## Nastavení maximálního věku nakoupených telat {#set-maximum-age-of-purchased-calves}
 Pro nastavení `{{<T "MaxAgeNewOnFarm" >}}` na vašem zařízení postupujte následovně.

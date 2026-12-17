@@ -8,7 +8,6 @@ description: >
   Définissez et enregistrez de manière permanente la langue de l'interface utilisateur sur votre appareil VitalControl.
 catégories: [Paramètres]
 étiquettes: [Paramètres, Langue]
-translationKey: settings/language
 ---
 ## Définir votre langue {#setting-your-language}
 

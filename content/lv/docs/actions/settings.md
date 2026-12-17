@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Darbības, Darbību ķēde]
 tags: [Darbības, Darbību ķēde]
-translationKey: actions/settings
 ---
 ## Izvēlnes vienumi {#menu-items}
 

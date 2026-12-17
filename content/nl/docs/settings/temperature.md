@@ -9,7 +9,6 @@ description: >
  Stel de temperatuurinstellingen in voor de toepassing van uw VitalControl-apparaat
 categorieën: [instellingen]
 tags: [instellingen, temperatuur, drempelwaarde, anus spotlight]
-translationKey: settings/temperature
 ---
 ## Stel de drempelwaarden en temperatuurbereiken in {#set-the-threshold--temperature-ranges}
 {{% alert title = "Hint" %}}

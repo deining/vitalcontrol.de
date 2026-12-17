@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorías: [Acciones]
 etiquetas: [Acciones, En seguimiento]
-translationKey: actions/on-watch
 ---
 
 ## En seguimiento {#on-watch}

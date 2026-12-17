@@ -8,7 +8,6 @@ description: >
  Hayvanları VitalControl'den kaydını silin.
 Kategorien: [Hayvanverisi]
 Etiketler: [Hayvanverisi, Kayıt Silme]
-translationKey: device/unregister-animals
 ---
 ## Hayvan kaydını sil {#unregister-animals}
 

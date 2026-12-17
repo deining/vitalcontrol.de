@@ -8,7 +8,6 @@ description: >
   Nastavte a trvale uložte jazyk uživatelského rozhraní na vašem zařízení VitalControl.
 kategorie: [Nastavení]
 štítky: [Nastavení, Jazyk]
-translationKey: settings/language
 ---
 ## Nastavení jazyka {#setting-your-language}
 

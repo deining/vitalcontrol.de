@@ -9,7 +9,6 @@ description: >
  Wykonaj kolejne działania na zwierzętach
 kategorie: [Łańcuch działań]
 tagi: [Łańcuch działań, Działania]
-translationKey: action-chain
 ---
 ## Łańcuch działań {#chain-of-actions}
 

@@ -7,7 +7,6 @@ description: >
   Szinkronizálja a VitalControl eszközön tárolt állatokat az automata etetőn regisztrált állatokkal, és továbbítsa a VitalControl eszközzel rögzített mért értékeket az etetőre kiértékelési célokra és jobb vizualizáció érdekében.
 weight: 20
 categories: [Adatcsere, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/hu
 ---

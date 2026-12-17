@@ -9,7 +9,6 @@ description: >
   Hoe u het verlies van een dier registreert met het VitalControl-apparaat.
 categorieën: [Animal-loss]
 tags: [Animal-loss]
-translationKey: new/animal-loss
 ---
 ## Het verlies van een dier registreren {#record-the-loss-of-an-animal}
 

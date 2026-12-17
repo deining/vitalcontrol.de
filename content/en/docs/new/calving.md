@@ -9,7 +9,6 @@ description: >
   How to register a new calving using VitalControl device.
 categories: [Calving]
 tags: [Calving]
-translationKey: new/calving
 ---
 ## Register a calving {#register-a-calving}
 

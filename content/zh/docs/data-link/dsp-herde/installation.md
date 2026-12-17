@@ -7,7 +7,6 @@ description: >
   定義軟體 *Herde* 與 VitalControl 裝置之間資料交換的同步參數。
 weight: 10
 categories: [DSP Herde]
-translationKey: DSPherde/installation
 ---
 在第一次[資料交換](../data-exchange/)之前，必須建立並設定與 VitalControl 裝置的技術連接。
 

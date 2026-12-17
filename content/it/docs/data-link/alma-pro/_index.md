@@ -7,5 +7,4 @@ description: >
   Importa tutti gli animali dall'alimentatore al dispositivo VitalControl e trasferisci le temperature registrate, i pesi e le valutazioni degli animali all'alimentatore.
 weight: 20
 categorie: [Alma Pro]
-translationKey: alma-pro
 ---

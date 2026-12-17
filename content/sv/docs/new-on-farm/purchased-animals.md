@@ -9,7 +9,6 @@ description: >
   Här kan du se dina aktuella inköp och exportera data.
 Kategorier: [Nytt på gården]
 Taggar: [Nytt på gården]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Inköpta djur {#purchased-animals}
 

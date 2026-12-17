@@ -9,7 +9,6 @@ description: >
   Ici, vous pouvez voir vos naissances et créer un fichier d'exportation.
 catégories: [Naissances]
 étiquettes: [Naissances]
-translationKey: new-on-farm/births
 ---
 ## Naissances {#births}
  

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Hindamine]
 Sildid: [Hindamine, Temperatuur]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Vihje" %}}
 Vaikimisi seadistuses on hindamisel arvestatud kõik VitalControl'is salvestatud loomad. Kasutades [filtrit](../../filter/) saate hindamist piirata seadme teatud loomade alamhulgaga, näiteks ainult isased loomad või loomad kuni teatud maksimaalse vanuseni.

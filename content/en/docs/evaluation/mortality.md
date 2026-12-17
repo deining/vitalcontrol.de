@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Evaluation]
 tags: [Evaluation, Mortality]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Hint" %}}
 You cannot use animal filters within the loss rate analysis. Calf losses are automatically displayed to you.

@@ -9,7 +9,6 @@ description: >
   Lihtsusta oma värskete lehmade kontrolli.
 kategooriad: [Nimekirjad]
 Sildid: [Nimekirjad, värske lehm]
-translationKey: lists/fresh-cows
 ---
 ### Värskete lehmade nimekiri {#fresh-cows-list}
 

@@ -9,7 +9,6 @@ description: >
  Kolla in din bevakningslista.
 Kategorier: [Listor]
 Taggar: [Listor, på bevakning]
-translationKey: lists/on-watch
 ---
 ## På bevakningslista {#on-watch-list}
 

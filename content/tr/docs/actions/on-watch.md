@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Actions]
 Etiketler: [Actions, on watch]
-translationKey: actions/on-watch
 ---
 
 ## İzleme Listesinde {#on-watch}

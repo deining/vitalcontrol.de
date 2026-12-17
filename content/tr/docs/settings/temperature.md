@@ -9,7 +9,6 @@ description: >
  Uygulamanızın VitalControl cihazı için sıcaklık ayarlarını yapın
 Kategoriler: [settings]
 Etiketler: [settings, temperature, threshold, anus spotlight]
-translationKey: settings/temperature
 ---
 ## Eşik ve sıcaklık aralıklarını ayarlayın {#set-the-threshold--temperature-ranges}
 {{% alert title = "İpucu" %}}

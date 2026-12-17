@@ -7,7 +7,6 @@ description: >
   Синхронізуйте тварин, збережених на пристрої VitalControl, з тваринами, зареєстрованими на автоматичній годівниці, та передайте виміряні значення, записані за допомогою пристрою VitalControl, на годівницю для оцінки та кращої візуалізації.
 weight: 20
 categories: [Обмін даними, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/uk
 ---

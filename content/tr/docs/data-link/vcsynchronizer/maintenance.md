@@ -6,5 +6,4 @@ weight: 50
 draft: false
 description: >
   Sorun giderme için yararlı olan bakım ile ilgili konular ve işlevler.
-translationKey: vcsynchronizer/maintenance  
 ---

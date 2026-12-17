@@ -2,7 +2,6 @@
 title: Ny på gården
 linkTitle: Ny på gården
 description: Hantera dina nya djur.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 catégories: [Actions]
 étiquettes: [Actions, Évaluation]
-translationKey: actions/animal-rating
 ---
 
 ## Évaluez vos animaux {#rate-your-animals}

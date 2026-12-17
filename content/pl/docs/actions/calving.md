@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Wycielenie]
 tagi: [Wycielenie]
-translationKey: actions/calving
 ---
 {{% alert title="Wskazówka" %}}
 Ta funkcja jest wyświetlana tylko dla krów, ale nie dla cieląt ani jagniąt.

@@ -3,7 +3,6 @@ title: Извършване на действия върху животното
 linkTitle: Действия
 description: Извършване на различни действия с животни.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

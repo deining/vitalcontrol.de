@@ -7,7 +7,6 @@ description: >
   Eksporter CSV-datafiler som inneholder dyredata og måleverdier lagret på VitalControl-enheten til en USB-flashdrive.
 categories: [Dataeksport]
 tags: [CSV-filer, USB-flashdrive]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/en "For å utføre en eksport av enhetsdataene dine," %}}
 

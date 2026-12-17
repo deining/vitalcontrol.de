@@ -9,7 +9,6 @@ description: >
  Nastavte teplotní nastavení pro aplikaci vašeho zařízení VitalControl
 kategorie: [settings]
 štítky: [settings, temperature, threshold, anus spotlight]
-translationKey: settings/temperature
 ---
 ## Nastavte prahové hodnoty a teplotní rozsahy {#set-the-threshold--temperature-ranges}
 {{% alert title = "Tip" %}}

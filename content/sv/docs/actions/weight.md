@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Åtgärder]
 Taggar: [Åtgärder, vikt]
-translationKey: actions/weight
 ---
 
 ## Registrera vikt {#record-weight}

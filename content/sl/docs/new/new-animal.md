@@ -9,7 +9,6 @@ description: >
   Kako registrirati novo žival z uporabo naprave VitalControl.
 categories: [Nova žival]
 tags: [Registracija živali]
-translationKey: new/animal
 ---
 ## Ustvarite novo žival {#create-a-new-animal}
 

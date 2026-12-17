@@ -9,7 +9,6 @@ description: >
   Tutaj ustawiasz datę i czas.
 kategorie: [Ustawienia]
 tagi: [Ustawienia, Data i Czas]
-translationKey: settings/datetime
 ---
 ## Ustawianie daty {#to-set-the-date}
 {{% alert title="Ostrzeżenie" color="warning" %}}

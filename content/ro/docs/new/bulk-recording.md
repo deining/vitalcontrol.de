@@ -9,7 +9,6 @@ description: >
   Utilizați scannerul de coduri de bare pentru a înregistra o varietate de animale.
 categorii: [Înregistrare în masă]
 etichete: [Înregistrare în masă]
-translationKey: new/bulk-recording
 ---
 ## Înregistrare în masă {#bulk-recording}
 

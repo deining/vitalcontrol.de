@@ -9,7 +9,6 @@ description: >
   Tukaj lahko vidite svoje trenutne nakupe in izvozite podatke.
 categories: [Novo na kmetiji]
 tags: [Novo na kmetiji]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Kupljene živali {#purchased-animals}
 

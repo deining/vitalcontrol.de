@@ -9,7 +9,6 @@ description: >
   Çeşitli hayvanları kaydetmek için barkod tarayıcıyı kullanın.
 Kategoriler: [Toplu kayıt]
 Etiketler: [Toplu kayıt]
-translationKey: new/bulk-recording
 ---
 ## Toplu kayıt {#bulk-recording}
 

@@ -9,7 +9,6 @@ description: >
  Vaata olulist informatsiooni oma karja kohta.
 kategooriad: [Kari]
 Sildid: [Kari, Temperatuur, Kaal, Hinnang, Looma andmed]
-translationKey: herd
 ---
 ## Kari {#herd}
 

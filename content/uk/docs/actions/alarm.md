@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Дії]
 tags: [Дії, Тривога]
-translationKey: actions/alarm
 ---
 
 ## Тривога {#alert}

@@ -9,7 +9,6 @@ description: >
   Ułatw kontrolę swoich świeżych krów.
 kategorie: [Lists]
 tagi: [Lists, fresh cow]
-translationKey: lists/fresh-cows
 ---
 ### Lista świeżych krów {#fresh-cows-list}
 

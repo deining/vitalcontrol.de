@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Poegimine]
 Sildid: [Poegimine]
-translationKey: actions/calving
 ---
 {{% alert title="Vihje" %}}
 See funktsioon kuvatakse ainult lehmadele, mitte vasikatele või talledele.

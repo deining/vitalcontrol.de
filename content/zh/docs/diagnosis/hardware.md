@@ -3,7 +3,6 @@ title: 檢查您的 VitalControl 裝置的硬體元件
 linkTitle: 硬體
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   檢查您的 VitalControl 裝置的硬體元件，特別是在您懷疑有硬體缺陷時。
 categories: [診斷, 硬體]

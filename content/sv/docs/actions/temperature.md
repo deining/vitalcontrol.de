@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Åtgärder]
 Taggar: [Åtgärder, feber, temperatur]
-translationKey: actions/temperature
 ---
 
 ## Mät feber {#measure-fever}

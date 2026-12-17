@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Afișează informațiile despre furnizor
-translationKey: device/info/about
 ---
 ## Afișează meniul "Despre" {#call-up-menu-about}
 

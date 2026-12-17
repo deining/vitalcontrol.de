@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Ocena]
 tagi: [Ocena, Temperatura]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Wskazówka" %}}
 W domyślnym ustawieniu wszystkie zwierzęta zapisane w VitalControl są uwzględnione w ocenie. Korzystając z [filtra](../../filter/) możesz ograniczyć ocenę do podzbioru zwierząt na swoim urządzeniu, np. tylko do samców lub do zwierząt do określonego maksymalnego wieku.

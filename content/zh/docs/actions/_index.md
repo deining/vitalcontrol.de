@@ -3,7 +3,6 @@ title: 執行動物操作
 linkTitle: 操作
 description: 執行不同的動物操作。
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

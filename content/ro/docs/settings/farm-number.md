@@ -7,7 +7,6 @@ categorii: [Setări]
 etichete: [Setări, Număr fermă]
 description: >
   Salvați permanent ID-ul național oficial de fermă de douăsprezece cifre pe dispozitivul VitalControl.
-translationKey: settings/farm-number
 ---
 {{< alert title="Atenție" >}}
 Introducerea numărului de fermă este în prezent de interes doar pentru fermierii germani. Fermierii de alte naționalități în prezent nu beneficiază de introducerea ID-ului de fermă. Acest lucru se poate schimba cu viitoarele [versiuni de firmware]({{< relref "../firmware/versions/" >}}) ale VitalControl.

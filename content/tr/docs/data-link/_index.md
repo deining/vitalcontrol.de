@@ -6,5 +6,4 @@ description: >
   VitalControl cihazı için diğer donanım ve yazılım çözümleriyle verimli veri alışverişi için çeşitli bağlantı seçenekleri mevcuttur.
 draft: false
 weight: 20
-translationKey: data-link
 ---

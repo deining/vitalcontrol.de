@@ -8,7 +8,6 @@ description: >
   Ελέγξτε τους οδηγούς της συσκευής σας, ενημερώστε το firmware σας και εκτελέστε έναν έλεγχο εμβέλειας
 κατηγορίες: [Συσκευή]
 ετικέτες: [Συσκευή]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

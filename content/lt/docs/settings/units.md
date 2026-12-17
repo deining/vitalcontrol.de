@@ -9,7 +9,6 @@ description: >
  Čia galite pasirinkti temperatūros ir masės vienetus.
 kategorijos: [settings]
 Žymos: [settings, units]
-translationKey: settings/units
 ---
 ## Nustatyti temperatūros vienetą {#set-temperature-unit}
 

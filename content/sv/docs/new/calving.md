@@ -9,7 +9,6 @@ description: >
   Hur man registrerar en ny kalvning med hjälp av VitalControl-enheten.
 Kategorier: [Kalvning]
 Taggar: [Kalvning]
-translationKey: new/calving
 ---
 ## Registrera en kalvning {#register-a-calving}
 

@@ -8,7 +8,6 @@ description: >
 slug: synchronisation
 weight: 20
 Kategorien: [Datenaustausch, VitalControl, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/de
 ---

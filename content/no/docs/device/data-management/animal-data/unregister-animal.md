@@ -8,7 +8,6 @@ description: >
  Avregistrer dyr fra din VitalControl.
 Kategorien: [Dyredata]
 Tags: [Dyredata, Avregistrer]
-translationKey: device/unregister-animals
 ---
 ## Avregistrer dyr {#unregister-animals}
 

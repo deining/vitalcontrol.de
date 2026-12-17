@@ -2,7 +2,6 @@
 title: 裝置
 linkTitle: 裝置
 description: 您的 VitalControl 裝置的裝置和流程設定
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

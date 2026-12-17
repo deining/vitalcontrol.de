@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Az adatmentés visszaállításával a VitalControl eszköz teljes adatait vissza lehet állítani egy másik eszközre egy biztonsági mentési fájl segítségével.
-translationKey: restore
 ---
 {{% usb-drive/hu "Ahhoz, hogy visszaállítsa az adatmentést a VitalControl eszközére," %}}
 

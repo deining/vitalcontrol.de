@@ -9,7 +9,6 @@ description: >
  Gegevensopslag voor relevante instellingen voor het verzamelen van dierengegevens
 categorieën: [instellingen]
 tags: [instellingen, gegevensacquisitie]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Overzicht {#overview}

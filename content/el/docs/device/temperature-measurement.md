@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Device]
 ετικέτες: [Device]
-translationKey: device/temperature-measurement
 ---
 ## Δοκιμή μέτρησης θερμοκρασίας {#test-temperature-measurement}
 

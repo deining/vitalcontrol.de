@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 catégories: [Actions]
 étiquettes: [Actions, fièvre, température]
-translationKey: actions/temperature
 ---
 
 ## Mesurer la fièvre {#measure-fever}

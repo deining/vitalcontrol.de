@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Actions]
 etichete: [Actions, animal-loss]
-translationKey: actions/animal-loss
 ---
 
 ## Pierdere animal {#animal-loss}

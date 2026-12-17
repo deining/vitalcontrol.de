@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Kalvning]
 Taggar: [Kalvning]
-translationKey: actions/calving
 ---
 {{% alert title="Tips" %}}
 Denna funktion visas endast för kor, men inte för kalvar eller lamm.

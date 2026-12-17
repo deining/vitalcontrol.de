@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Handlinger]
 tags: [Handlinger, dyretap]
-translationKey: actions/animal-loss
 ---
 
 ## Dyretap {#animal-loss}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Evaluation]
 tags: [Evaluation, Mortality]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Підказка" %}}
 Ви не можете використовувати фільтри тварин у аналізі рівня втрат. Втрати телят автоматично відображаються вам.

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Lähetin]
 tagit: [Lähetin]
-translationKey: actions/transponder
 ---
 {{% alert title="Varoitus" color="warning" %}}
 Tämä Toiminnat ei ole oletusarvoisesti käytössä! Aktivoi tämä kuten on kuvattu [Toiminnatasetuksissa](../settings/).

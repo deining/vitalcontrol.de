@@ -6,5 +6,4 @@ weight: 50
 draft: false
 description: >
   與維護相關的主題和功能，有助於故障排除。
-translationKey: vcsynchronizer/maintenance  
 ---

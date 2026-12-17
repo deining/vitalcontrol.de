@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorie: [settings]
 etichette: [settings, device]
-translationKey: settings/device
 ---
 ## Spegnimento del dispositivo dopo {#shutdown-device-after}
 Per impostare il periodo di inattività fino allo spegnimento del dispositivo, procedi come segue.

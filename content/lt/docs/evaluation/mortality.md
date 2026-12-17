@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Įvertinimas]
 Žymos: [Įvertinimas, Mirtingumas]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Patarimas" %}}
 Negalite naudoti gyvūnų filtrų nuostolių rodiklio analizėje. Veršelių nuostoliai automatiškai rodomi jums.

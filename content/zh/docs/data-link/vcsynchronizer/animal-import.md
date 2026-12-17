@@ -5,7 +5,6 @@ weight: 30
 date: 2017-01-05
 toc_hide: true
 hide_summary: true
-translationKey: import-db-nais
 description: >
  將您的畜群動物從國家動物資料庫匯入到VitalControl。
 ---

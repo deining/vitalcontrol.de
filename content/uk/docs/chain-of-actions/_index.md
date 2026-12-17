@@ -9,7 +9,6 @@ description: >
  Виконання кількох дій з тваринами послідовно
 categories: [Ланцюг дій]
 tags: [Ланцюг дій, Дії]
-translationKey: action-chain
 ---
 ## Ланцюг дій {#chain-of-actions}
 

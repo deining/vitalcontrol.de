@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Toiminnot]
 tagit: [Toiminnot]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Seuraava eläin {#next-animal}

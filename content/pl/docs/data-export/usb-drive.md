@@ -7,7 +7,6 @@ description: >
   Eksportuj pliki danych CSV zawierające dane zwierząt i wartości pomiarowe przechowywane na urządzeniu VitalControl na pendrive USB.
 kategorie: [Eksport danych]
 tagi: [Pliki CSV, Pendrive USB]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/en "Aby wykonać eksport danych z urządzenia," %}}
 

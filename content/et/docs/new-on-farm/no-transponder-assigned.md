@@ -9,7 +9,6 @@ description: >
  Siin saate vaadata kõiki loomi, kellele ei ole veel määratud transponderit, ja määrata neile transponder.
 kategooriad: [Uus farmis, Riiklik looma ID]
 Sildid: [Uus farmis, Riiklik looma ID]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Transponder määramata {#no-transponder-assigned}
 

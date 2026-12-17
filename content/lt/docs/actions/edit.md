@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Veiksmai]
 Žymos: [Veiksmai, gyvūno duomenys, redaguoti]
-translationKey: actions/edit
 ---
 
 ## Redaguoti gyvūno duomenis {#edit-animal-data}

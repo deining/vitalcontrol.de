@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Device]
 etichete: [Device]
-translationKey: device/flashlight
 ---
 ## Activați și dezactivați lumina {#activate-and-deactivate-light}
 

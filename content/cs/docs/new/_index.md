@@ -2,7 +2,6 @@
 title: Registrace telení a zakoupených zvířat
 linkTitle: Nový
 description: Jak registrovat nová zvířata na zařízení VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

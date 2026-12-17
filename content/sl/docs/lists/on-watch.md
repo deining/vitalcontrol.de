@@ -9,7 +9,6 @@ description: >
  Preverite svoj seznam opazovanja.
 categories: [Seznami]
 tags: [Seznami, na opazovanju]
-translationKey: lists/on-watch
 ---
 ## Na seznamu opazovanja {#on-watch-list}
 

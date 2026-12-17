@@ -9,7 +9,6 @@ description: >
   Használja a vonalkódolvasót különféle állatok rögzítéséhez.
 kategóriák: [Tömeges rögzítés]
 címkék: [Tömeges rögzítés]
-translationKey: new/bulk-recording
 ---
 ## Tömeges rögzítés {#bulk-recording}
 

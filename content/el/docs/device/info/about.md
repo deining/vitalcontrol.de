@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Κλήση πληροφοριών προμηθευτή
-translationKey: device/info/about
 ---
 ## Κλήση μενού "Σχετικά" {#call-up-menu-about}
 

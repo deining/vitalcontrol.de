@@ -9,7 +9,6 @@ description: >
  Siin saate valida temperatuuri ja massi ühikud.
 kategooriad: [settings]
 Sildid: [settings, units]
-translationKey: settings/units
 ---
 ## Määra temperatuuri ühik {#set-temperature-unit}
 

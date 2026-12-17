@@ -9,7 +9,6 @@ description: >
  Visa viktig information om din hjord.
 Kategorier: [Herd]
 Taggar: [Herd, Temperatur, Vikt, Betyg, Djurdata]
-translationKey: herd
 ---
 ## Herd {#herd}
 

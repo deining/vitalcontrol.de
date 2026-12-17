@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Evaluering]
 tags: [Evaluering, Dødelighet]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Hint" %}}
 Du kan ikke bruke dyrefiltre innenfor tapsrateanalysen. Kalvetap vises automatisk for deg.

@@ -9,7 +9,6 @@ description: >
   Čia priskiriate transponderį naujiems gyvūnams be transponderio.
 kategorijos: [Naujas ūkyje, transponderis]
 Žymos: [Naujas ūkyje, transponderis]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Naujas ūkyje, be transponderio {#new-on-farm-no-transponder}
 

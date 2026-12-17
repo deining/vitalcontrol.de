@@ -5,7 +5,6 @@ date: 2023-07-19
 description: >
   Aplikacija za sinhronizacijo podatkov med VitalControl in aplikacijami tretjih oseb.
 weight: 10
-translationKey: vcsynchronizer
 ---
 #### VCSynchronizer različica {{% version/vcsynchronizer component="vcsynchronizer" %}}, {{% version/vcsynchronizer component="vcsynchronizer" info="date" %}}
 

@@ -5,7 +5,6 @@ date: 2023-07-18T12:47:29+02:00
 draft: false
 weight: 60
 description: Laadi alla uusim püsivara versioon ja paigalda see oma VitalControl seadmele.
-translationKey: firmware
 ---
 #### VitalControl versioon {{% version/firmware component="gui" %}}
 

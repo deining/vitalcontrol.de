@@ -9,7 +9,6 @@ description: >
   Naudokite brūkšninių kodų skaitytuvą, kad užregistruotumėte įvairius gyvūnus.
 kategorijos: [Masinė registracija]
 Žymos: [Masinė registracija]
-translationKey: new/bulk-recording
 ---
 ## Masinė registracija {#bulk-recording}
 

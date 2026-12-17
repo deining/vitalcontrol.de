@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Értékelés]
 címkék: [Értékelés, Hőmérséklet]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Tipp" %}}
 Alapértelmezett beállítás szerint az összes állat, amely a VitalControl-on van tárolva, szerepel az értékelésben. Egy [szűrő](../../filter/) használatával korlátozhatja az értékelést az eszközén lévő állatok egy részére, például csak a hím állatokra vagy egy bizonyos maximális korig lévő állatokra.

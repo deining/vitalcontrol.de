@@ -9,7 +9,6 @@ description: >
   Facilitate the control of your fresh cows.
 categories: [Lists]
 tags: [Lists, fresh cow]
-translationKey: lists/fresh-cows
 ---
 ### Fresh cows list {#fresh-cows-list}
 

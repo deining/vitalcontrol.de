@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Cihaz, Veri dışa aktarma]
 Etiketler: [Cihaz, Veri dışa aktarma]
-translationKey: device/data-management
 no_list: true
 maphilight: true
 ---

@@ -9,7 +9,6 @@ description: >
   Her kan du se dine nuværende køb og eksportere dataene.
 kategorier: [Ny på gården]
 tags: [Ny på gården]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Købte dyr {#purchased-animals}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [settings]
 tags: [settings, device]
-translationKey: settings/device
 ---
 ## Вимкнення пристрою після {#shutdown-device-after}
 Щоб встановити період неактивності до вимкнення пристрою, виконайте наступні дії.

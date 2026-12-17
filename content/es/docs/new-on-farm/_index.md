@@ -2,7 +2,6 @@
 title: Nuevo en la granja
 linkTitle: Nuevo en la granja
 description: Gestiona tus nuevos animales.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

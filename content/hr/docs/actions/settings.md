@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Akcije, Lanac akcija]
 tags: [Akcije, Lanac akcija]
-translationKey: actions/settings
 ---
 ## Stavke izbornika {#menu-items}
 

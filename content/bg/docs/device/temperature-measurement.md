@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Устройство]
 тагове: [Устройство]
-translationKey: device/temperature-measurement
 ---
 ## Тестване на измерването на температурата {#test-temperature-measurement}
 

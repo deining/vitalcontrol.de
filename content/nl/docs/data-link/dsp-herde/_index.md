@@ -7,5 +7,4 @@ description: >
   Registreer temperaturen, gewichten en gezondheidsgegevens eenvoudig met het VitalControl-apparaat en importeer de opgenomen gegevens in de *Herde* software.
 weight: 30
 categorieën: [DSP Herde]
-translationKey: DSPherde
 ---

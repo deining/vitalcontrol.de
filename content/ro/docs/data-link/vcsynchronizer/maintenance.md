@@ -6,5 +6,4 @@ weight: 50
 draft: false
 description: >
   Subiecte legate de întreținere și funcții care sunt utile pentru depanare.
-translationKey: vcsynchronizer/maintenance  
 ---

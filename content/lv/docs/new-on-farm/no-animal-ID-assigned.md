@@ -9,7 +9,6 @@ description: >
  Šeit jūs varat apskatīt visus dzīvniekus, kuriem vēl nav piešķirts nacionālais dzīvnieka ID, un piešķirt nacionālo dzīvnieka ID.
 categories: [Jauns fermā]
 tags: [Jauns fermā]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Nav piešķirts nacionālais dzīvnieka ID {#no-national-animal-id-assigned}
 

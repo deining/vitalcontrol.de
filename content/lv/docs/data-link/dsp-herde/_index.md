@@ -7,5 +7,4 @@ description: >
   Viegli reģistrējiet temperatūras, svarus un veselības datus ar VitalControl ierīci un importējiet reģistrētos datus *Herde* programmatūrā.
 weight: 30
 categories: [DSP Herde]
-translationKey: DSPherde
 ---

@@ -9,7 +9,6 @@ description: >
   Zeigt den klickbaren Menübaum des VitalControl-Geräts an.
 Kategorien: [Menü]
 Tags: [Hauptmenü, Aktionen]
-translationKey: menu-tree
 no_list: true
 ---
 Die nachfolgende interaktive Grafik zeigt den Menübaum des VitalControl-Geräts an:

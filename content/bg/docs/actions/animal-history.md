@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Действия]
 тагове: [Действия, История на животните]
-translationKey: actions/animalshistory
 ---
 
 ## История на животните {#animal-history}

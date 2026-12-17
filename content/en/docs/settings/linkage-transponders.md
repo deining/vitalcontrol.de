@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [settings]
 tags: [settings, Maximum age, maximum age of purchased calves, Assignment animal ID]
-translationKey: settings/link-transponder
 ---
 ## Set maximum age of purchased calves {#set-maximum-age-of-purchased-calves}
 To set the `{{<T "MaxAgeNewOnFarm" >}}` on your device proceed as follows.

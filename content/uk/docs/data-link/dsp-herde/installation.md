@@ -7,7 +7,6 @@ description: >
   Визначте параметри синхронізації для обміну даними між програмним забезпеченням *Herde* та пристроєм VitalControl.
 weight: 10
 categories: [DSP Herde]
-translationKey: DSPherde/installation
 ---
 Перед першим [обміном даними](../data-exchange/), необхідно створити та налаштувати технологічне з'єднання з пристроєм VitalControl.
 

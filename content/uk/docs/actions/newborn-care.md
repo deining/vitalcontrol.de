@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 categories: [Actions]
 tags: [Actions, newborn care]
-translationKey: actions/newborn-care
 ---
 
 ## Догляд за новонародженими

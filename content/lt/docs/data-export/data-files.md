@@ -8,7 +8,6 @@ description: >
 kategorijos: [Duomenų eksportas]
 Žymos: [eksporto failai, temperatūros, svoriai, įvertinimai]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Bendroji informacija {#general-information}
 

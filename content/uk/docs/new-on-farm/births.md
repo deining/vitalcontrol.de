@@ -9,7 +9,6 @@ description: >
   Тут ви можете переглянути свої народження та створити експортний файл.
 categories: [Народження]
 tags: [Народження]
-translationKey: new-on-farm/births
 ---
 ## Народження {#births}
 
