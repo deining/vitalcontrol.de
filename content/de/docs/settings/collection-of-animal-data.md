@@ -161,7 +161,7 @@ Um den Modus der Tierbewertung auf Ihrem Gerät festzulegen gehen Sie wie folgt 
 ## Kontrollperiode Frischmelker {#control-period-of-fresh-cows}
 
 {{% alert title="Erläuterung" %}}
-Beim Management von Frischmelkern ist es gute fachliche Praxis, mehrere Tage nach der Geburt täglich eine Tierkontrolle incl. Temperaturmessung durchzuführen. Die Dauer dieser Kontrollperiode variiert betriebsindividuell erheblich. Deswegen kann in den Einstellungen des VitalControls die Länge der Kontrollperiode auf einen Wert zwischen 3 und 14 Tagen festgelegt werden. Der hier eingestellte Wert für den Zeitraum der Frischmelkerkontolle bestimmt die Anzahl der Säulen des Säulendiagramms, welches in der [Frischmelkerliste](../listen/frischmelker/) individuell für jedes Tier angezeigt wird.
+Beim Management von Frischmelkern ist es gute fachliche Praxis, mehrere Tage nach der Geburt täglich eine Tierkontrolle incl. Temperaturmessung durchzuführen. Die Dauer dieser Kontrollperiode variiert betriebsindividuell erheblich. Deswegen kann in den Einstellungen des VitalControls die Länge der Kontrollperiode auf einen Wert zwischen 3 und 14 Tagen festgelegt werden. Der hier eingestellte Wert für den Zeitraum der Frischmelkerkontolle bestimmt die Anzahl der Säulen des Säulendiagramms, welches in der [Frischmelkerliste](../lists/freshcows.md) individuell für jedes Tier angezeigt wird.
 {{% /alert %}}
 
 Um die Länge der Kontrollperiode für die Frischmelker auf Ihrem Gerät festzulegen gehen Sie wie folgt vor:
