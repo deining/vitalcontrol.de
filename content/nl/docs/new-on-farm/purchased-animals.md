@@ -9,7 +9,6 @@ description: >
   Hier kunt u uw huidige aankopen bekijken en de gegevens exporteren.
 categorieën: [Nieuw op de boerderij]
 tags: [Nieuw op de boerderij]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Gekocht dier {#purchased-animals}
 

@@ -9,7 +9,6 @@ description: >
   Hogyan regisztráljunk egy új ellést a VitalControl eszközzel.
 kategóriák: [Ellés]
 címkék: [Ellés]
-translationKey: new/calving
 ---
 ## Ellés regisztrálása {#register-a-calving}
 

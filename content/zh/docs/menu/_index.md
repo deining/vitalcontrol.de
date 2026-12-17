@@ -9,7 +9,6 @@ description: >
   顯示 VitalControl 裝置的互動式選單樹。
 Categories: [選單]
 tags: [主選單, 操作]
-translationKey: menu-tree
 no_list: true
 ---
 

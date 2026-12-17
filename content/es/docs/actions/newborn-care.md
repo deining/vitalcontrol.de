@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 categorías: [Acciones]
 etiquetas: [Acciones, cuidado del recién nacido]
-translationKey: actions/newborn-care
 ---
 
 ## Cuidado del recién nacido

@@ -2,7 +2,6 @@
 title: Nieuw op bedrijf
 linkTitle: Nieuw op bedrijf
 description: Beheer uw nieuwe dieren.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

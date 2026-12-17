@@ -9,7 +9,6 @@ description: >
  Fontos információk megtekintése a nyájáról.
 kategóriák: [Nyáj]
 címkék: [Nyáj, Hőmérséklet, Súly, Értékelés, Állat adatok]
-translationKey: herd
 ---
 ## Nyáj {#herd}
 

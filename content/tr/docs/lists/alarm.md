@@ -9,7 +9,6 @@ description: >
   Alarm listenizi kontrol edin.
 Kategoriler: [Lists]
 Etiketler: [Lists, alarm]
-translationKey: lists/alarm
 ---
 ## Alarm listesi {#alarm-list}
 

@@ -9,7 +9,6 @@ description: >
   Provjerite svoj popis alarma.
 categories: [Popisi]
 tags: [Popisi, alarm]
-translationKey: lists/alarm
 ---
 ## Popis alarma {#alarm-list}
 

@@ -9,7 +9,6 @@ description: >
  Atitinkamų nustatymų saugojimas gyvūnų duomenų rinkimui
 kategorijos: [settings]
 Žymos: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Apžvalga {#overview}

@@ -9,7 +9,6 @@ description: >
   VitalControl cihazının etkileşimli menü ağacını gösterir.
 Kategoriler: [Menu]
 Etiketler: [Ana menü, Eylemler]
-translationKey: menu-tree
 no_list: true
 ---
 

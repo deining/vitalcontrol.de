@@ -2,7 +2,6 @@
 title: Evaluare
 linkTitle: Evaluare
 description: Evaluează datele tale stocate.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

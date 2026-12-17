@@ -6,7 +6,6 @@ draft: false
 weight: 60
 description: >
   Téléchargez la dernière version du micrologiciel et installez-la sur votre appareil VitalControl.
-translationKey: firmware
 ---
 #### Version VitalControl {{% version/firmware component="gui" %}}
 

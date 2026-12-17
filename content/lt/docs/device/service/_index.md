@@ -8,7 +8,6 @@ description: >
   Patikrinkite savo įrenginio tvarkykles, atnaujinkite programinę įrangą ir atlikite diapazono testą
 kategorijos: [Įrenginys]
 Žymos: [Įrenginys]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

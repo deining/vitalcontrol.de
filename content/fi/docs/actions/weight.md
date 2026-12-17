@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Toiminnot]
 tagit: [Toiminnot, paino]
-translationKey: actions/weight
 ---
 
 ## Paina paino {#record-weight}

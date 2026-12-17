@@ -9,7 +9,6 @@ description: >
  Тук избирате мерни единици за температура и маса.
 категории: [settings]
 тагове: [settings, units]
-translationKey: settings/units
 ---
 ## Задаване на мерна единица за температура {#set-temperature-unit}
 

@@ -6,7 +6,6 @@ draft: false
 categories: [Diagnóstico, Leitura RFID]
 description: >
   Verifique o alcance do seu leitor RFID ou exiba o protocolo de leitura e os números armazenados em transponders desconhecidos.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

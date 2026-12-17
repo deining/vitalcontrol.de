@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Evaluare]
 etichete: [Evaluare, greutate]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="Sfat" %}}

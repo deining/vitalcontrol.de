@@ -9,7 +9,6 @@ description: >
   Kā reģistrēt dzīvnieka zaudējumu, izmantojot VitalControl ierīci.
 categories: [Dzīvnieka zaudējums]
 tags: [Dzīvnieka zaudējums]
-translationKey: new/animal-loss
 ---
 ## Reģistrēt dzīvnieka zaudējumu {#record-the-loss-of-an-animal}
 

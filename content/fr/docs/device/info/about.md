@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Appeler les informations du fournisseur
-translationKey: device/info/about
 ---
 ## Appeler le menu "À propos" {#call-up-menu-about}
 

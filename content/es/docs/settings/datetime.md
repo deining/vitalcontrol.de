@@ -9,7 +9,6 @@ description: >
   Aquí, configuras la fecha y la hora.
 categorías: [Configuraciones]
 etiquetas: [Configuraciones, Fecha y Hora]
-translationKey: settings/datetime
 ---
 ## Para configurar la fecha {#to-set-the-date}
 {{% alert title="Advertencia" color="warning" %}}

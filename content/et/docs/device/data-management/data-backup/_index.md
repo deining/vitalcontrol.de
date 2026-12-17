@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Seade, Andmete eksport]
 Sildid: [Seade, Andmete eksport]
-translationKey: device/save-data
 no_list: true
 maphilight: true
 ---

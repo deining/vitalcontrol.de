@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Device]
 Etiketler: [Device]
-translationKey: device/flashlight
 ---
 ## Işığı etkinleştirme ve devre dışı bırakma {#activate-and-deactivate-light}
 

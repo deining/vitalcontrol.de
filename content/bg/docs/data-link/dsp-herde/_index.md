@@ -7,5 +7,4 @@ description: >
   Записвайте температури, тегла и здравни данни лесно с устройството VitalControl и импортирайте записаните данни в софтуера *Herde*.
 weight: 30
 категории: [DSP Herde]
-translationKey: DSPherde
 ---

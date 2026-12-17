@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Toiminnat]
 tagit: [Toiminnat, Luokitus]
-translationKey: actions/animal-rating
 ---
 
 ## Arvioi eläimesi {#rate-your-animals}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Evaluering]
 tags: [Evaluering, vekt]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="Hint" %}}

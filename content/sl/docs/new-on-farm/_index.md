@@ -2,7 +2,6 @@
 title: Novo na kmetiji
 linkTitle: Novo na kmetiji
 description: Upravljajte svoje nove živali.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

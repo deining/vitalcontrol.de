@@ -6,7 +6,6 @@ weight: 15
 description: >
  Exportar dados de animais e valores de medições do dispositivo VitalControl para vários arquivos CSV
 categories: [Exportação de dados]
-translationKey: farmPC
 ---
 Proceda da seguinte forma para exportar dados do VitalControl para um dispositivo de armazenamento em massa do seu PC:
 

@@ -3,7 +3,6 @@ title: Jūsu VitalControl ierīces aparatūras komponentu pārbaude
 linkTitle: Aparatūra
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Pārbaudiet jūsu VitalControl ierīces aparatūras komponentus, īpaši, ja jums ir aizdomas par aparatūras defektu.
 categories: [Diagnoze, Aparatūra]

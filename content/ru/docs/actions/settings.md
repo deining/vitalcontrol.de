@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Действия, Цепочка действий]
 теги: [Действия, Цепочка действий]
-translationKey: actions/settings
 ---
 ## Пункты меню {#menu-items}
 

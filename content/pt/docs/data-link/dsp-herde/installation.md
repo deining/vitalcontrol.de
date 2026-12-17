@@ -7,7 +7,6 @@ description: >
   Defina os parâmetros de sincronização para a troca de dados entre o software *Herde* e o dispositivo VitalControl.
 weight: 10
 categories: [DSP Herde]
-translationKey: DSPherde/installation
 ---
 Antes da primeira [troca de dados](../data-exchange/), o acoplamento da tecnologia ao dispositivo VitalControl deve ser criado e configurado uma vez.
 

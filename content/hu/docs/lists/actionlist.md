@@ -9,7 +9,6 @@ description: >
  Nézze meg az akciólistáját.
 kategóriák: [Lists]
 címkék: [Lists, Action]
-translationKey: lists/action
 ---
 ## Akciólista {#action-list}
 

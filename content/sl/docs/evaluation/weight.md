@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Ocena]
 tags: [Ocena, teža]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="Namig" %}}

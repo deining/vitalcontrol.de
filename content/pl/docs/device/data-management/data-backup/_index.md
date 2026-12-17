@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Urządzenie, Eksport danych]
 tagi: [Urządzenie, Eksport danych]
-translationKey: device/save-data
 no_list: true
 maphilight: true
 ---

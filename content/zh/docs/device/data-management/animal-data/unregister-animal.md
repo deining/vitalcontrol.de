@@ -8,7 +8,6 @@ description: >
  從您的 VitalControl 中取消註冊動物。
 Kategorien: [動物數據]
 Tags: [動物數據, 取消註冊]
-translationKey: device/unregister-animals
 ---
 ## 取消註冊動物 {#unregister-animals}
 

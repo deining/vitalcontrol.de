@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Laite]
 tagit: [Laite]
-translationKey: device/flashlight
 ---
 ## Valon aktivointi ja deaktivointi {#activate-and-deactivate-light}
 

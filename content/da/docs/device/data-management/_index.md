@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Enhed, Dataeksport]
 tags: [Enhed, Dataeksport]
-translationKey: device/data-management
 no_list: true
 maphilight: true
 ---

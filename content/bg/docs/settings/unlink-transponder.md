@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Settings]
 тагове: [Settings, Transponder, AnimalID]
-translationKey: settings/unlink-transponder
 ---
 ## Откачане на транспондер {#unlink-transponder}
  

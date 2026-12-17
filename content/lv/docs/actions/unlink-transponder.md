@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Transponder]
 tags: [Transponder]
-translationKey: actions/transponder-unlink
 ---
 {{% alert title="Brīdinājums" color="warning" %}}
 Šī darbība nav iespējota pēc noklusējuma! Aktivizējiet to, kā aprakstīts [darbības iestatījumā](../settings/).

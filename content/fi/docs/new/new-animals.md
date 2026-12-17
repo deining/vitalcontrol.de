@@ -9,7 +9,6 @@ description: >
   Kuinka luoda useita uudet eläimet VitalControl-laitteella yhdellä toimenpiteellä.
 luokat: [Uudet eläimet]
 tagit: [Uudet eläimet]
-translationKey: new/animals
 ---
 ## Luo useita uudet eläimet {#create-several-new-animals}
 

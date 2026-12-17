@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [評估]
 tags: [評估, 溫度]
-translationKey: evaluation/temperature
 ---
 {{% alert title="提示" %}}
 在預設設定中，所有儲存在 VitalControl 上的動物都會被納入評估。通過使用[篩選器](../../filter/)，您可以將評估限制在設備上的部分動物，例如僅限於雄性動物或某一最大年齡以下的動物。

@@ -9,7 +9,6 @@ description: >
  Apskatiet savu uzraudzības sarakstu.
 categories: [Saraksti]
 tags: [Saraksti, uzraudzībā]
-translationKey: lists/on-watch
 ---
 ## Uzraudzības sarakstā {#on-watch-list}
 

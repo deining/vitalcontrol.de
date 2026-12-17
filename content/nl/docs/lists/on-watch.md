@@ -9,7 +9,6 @@ description: >
  Bekijk uw lijst met geobserveerde dieren.
 categorieën: [Lijsten]
 tags: [Lijsten, geobserveerd]
-translationKey: lists/on-watch
 ---
 ## Lijst van geobserveerde dieren {#on-watch-list}
 

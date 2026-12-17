@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Nacionālais dzīvnieka ID]
 tags: [Nacionālais dzīvnieka ID]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Brīdinājums" color="warning" %}}
 Šī darbība pēc noklusējuma nav iespējota! Aktivizējiet to, kā aprakstīts [darbības iestatījumos](../settings/).

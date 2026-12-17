@@ -9,7 +9,6 @@ description: >
   Aqui você atribui um transponder a novos animais sem transponder.
 categories: [Novo na fazenda, transponder]
 tags: [Novo na fazenda, transponder]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Novo na fazenda, sem transponder {#new-on-farm-no-transponder}
 

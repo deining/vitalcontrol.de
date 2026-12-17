@@ -9,7 +9,6 @@ description: >
   Täältä voit tarkastella nykyisiä ostoksiasi ja viedä tiedot.
 luokat: [Uutta tilalla]
 tagit: [Uutta tilalla]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Osetettuja eläimiä {#purchased-animals}
 

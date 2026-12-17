@@ -2,7 +2,6 @@
 title: Înregistrarea fătărilor și a animalelor achiziționate
 linkTitle: Nou
 description: Cum să înregistrezi animale noi pe dispozitivul VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

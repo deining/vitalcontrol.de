@@ -9,7 +9,6 @@ description: >
  Oglejte si pomembne informacije o svoji čredi.
 categories: [Čreda]
 tags: [Čreda, Temperatura, Teža, Ocena, Podatki o živalih]
-translationKey: herd
 ---
 ## Čreda {#herd}
 

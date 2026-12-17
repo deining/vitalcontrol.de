@@ -9,7 +9,6 @@ description: >
  Se vigtige oplysninger relateret til individuelle dyr.
 kategorier: [Dyr]
 tags: [Dyr, Temperatur, Højde, Dyredata]
-translationKey: animal/animal
 ---
 ## Dyr {#animal}
 

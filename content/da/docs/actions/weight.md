@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Handlinger]
 tags: [Handlinger, vægt]
-translationKey: actions/weight
 ---
 
 ## Registrer vægt {#record-weight}

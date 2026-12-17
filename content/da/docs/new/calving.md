@@ -9,7 +9,6 @@ description: >
   Hvordan man registrerer en ny kælvning ved hjælp af VitalControl-enheden.
 kategorier: [Kælvning]
 tags: [Kælvning]
-translationKey: new/calving
 ---
 ## Registrer en kælvning {#register-a-calving}
 

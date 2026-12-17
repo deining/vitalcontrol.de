@@ -6,7 +6,6 @@ draft: false
 categories: [診斷, RFID 掃描]
 description: >
   檢查您的 RFID 掃描器的範圍，或顯示讀取協議和未知應答器上儲存的數字。
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

@@ -2,7 +2,6 @@
 title: Evaluacija
 linkTitle: Evaluacija
 description: Procijenite svoje pohranjene podatke.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

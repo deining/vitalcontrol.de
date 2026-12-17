@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Naprava]
 tags: [Naprava]
-translationKey: device/flashlight
 ---
 ## Aktivirajte in deaktivirajte luč {#activate-and-deactivate-light}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Actions]
 címkék: [Actions, Unregister]
-translationKey: actions/unregister
 ---
 {{% alert title="Figyelem" color="warning" %}}
 Amint törli az állat adatlapját, az többé nem áll rendelkezésre értékelési célokra! Ha töröl egy állatot, de például később újra értékelni szeretné az állat fejlődését, meg kell őriznie az állat adatlapját!

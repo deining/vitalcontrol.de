@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 catégories: [settings]
 étiquettes: [settings, Âge maximum, âge maximum des veaux achetés, Attribution ID animal]
-translationKey: settings/link-transponder
 ---
 ## Définir l'âge maximum des veaux achetés {#set-maximum-age-of-purchased-calves}
 Pour régler l'`{{<T "MaxAgeNewOnFarm" >}}` sur votre appareil, procédez comme suit.

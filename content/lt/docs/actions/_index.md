@@ -3,7 +3,6 @@ title: Atlikti veiksmus su gyvūnu
 linkTitle: Veiksmai
 description: Atlikite įvairius gyvūnų veiksmus.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Συσκευή, Εξαγωγή δεδομένων]
 ετικέτες: [Συσκευή, Εξαγωγή δεδομένων]
-translationKey: device/data-management
 no_list: true
 maphilight: true
 ---

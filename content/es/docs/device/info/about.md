@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Consultar información del proveedor
-translationKey: device/info/about
 ---
 ## Consultar menú "Acerca de" {#call-up-menu-about}
 

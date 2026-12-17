@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [動作]
 tags: [動作]
-translationKey: actions/next-animal
 draft: true
 ---
 ## 下一個動物 {#next-animal}

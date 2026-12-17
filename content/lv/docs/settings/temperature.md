@@ -9,7 +9,6 @@ description: >
  Iestatiet temperatūras iestatījumus savas VitalControl ierīces lietošanai
 categories: [iestatījumi]
 tags: [iestatījumi, temperatūra, slieksnis, anusa apgaismojums]
-translationKey: settings/temperature
 ---
 ## Iestatiet slieksni un temperatūras diapazonus {#set-the-threshold--temperature-ranges}
 {{% alert title = "Padoms" %}}

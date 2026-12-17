@@ -8,7 +8,6 @@ description: >
   設定並永久儲存您的 VitalControl 裝置的使用者介面語言。
 categories: [設定]
 tags: [設定, 語言]
-translationKey: settings/language
 ---
 ## 設定您的語言 {#setting-your-language}
 

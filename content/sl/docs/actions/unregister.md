@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Dejanja]
 tags: [Dejanja, Odjava]
-translationKey: actions/unregister
 ---
 {{% alert title="Opozorilo" color="warning" %}}
 Takoj ko izbrišete podatkovni zapis o živali, ta ni več na voljo za namene ocenjevanja! Če odjavite žival, vendar želite na primer kasneje ponovno oceniti razvoj živali, morate obdržati podatkovni zapis o živali!

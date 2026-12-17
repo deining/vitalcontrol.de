@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [settings]
 tags: [settings, device]
-translationKey: settings/device
 ---
 ## Shutdown device after {#shutdown-device-after}
 To set the period of non-activity until the device is switched off, proceed as follows.

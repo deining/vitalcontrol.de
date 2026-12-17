@@ -3,7 +3,6 @@ title: Verifica dei componenti hardware del tuo dispositivo VitalControl
 linkTitle: Hardware
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Verifica i componenti hardware del tuo dispositivo VitalControl, soprattutto se sospetti un difetto hardware.
 categorie: [Diagnosi, Hardware]

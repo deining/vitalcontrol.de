@@ -8,7 +8,6 @@ description: >
   Ici, vous réglez la date et l'heure.
 catégories: [Paramètres]
 étiquettes: [Paramètres, Date & Heure]
-translationKey: settings/datetime
 ---
 ## Pour régler la date {#to-set-the-date}
 {{% alert title="Attention" color="warning" %}}

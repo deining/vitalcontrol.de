@@ -2,7 +2,6 @@
 title: Uređaj
 linkTitle: Uređaj
 description: Postavke uređaja i procesa za vaš VitalControl uređaj
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Actions]
 tags: [Actions, weight]
-translationKey: actions/weight
 ---
 
 ## Записати вагу {#record-weight}

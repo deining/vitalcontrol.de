@@ -9,7 +9,6 @@ description: >
  Tekintse meg az egyes állatokkal kapcsolatos fontos információkat.
 kategóriák: [Állat]
 címkék: [Állat, Hőmérséklet, Magasság, Állat adatok]
-translationKey: animal/animal
 ---
 ## Állat {#animal}
 

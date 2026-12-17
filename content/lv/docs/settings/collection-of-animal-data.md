@@ -9,7 +9,6 @@ description: >
  Dzīvnieku datu vākšanas atbilstošo iestatījumu glabāšana
 categories: [iestatījumi]
 tags: [iestatījumi, datu iegūšana]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Pārskats {#overview}

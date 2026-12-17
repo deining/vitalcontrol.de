@@ -9,7 +9,6 @@ description: >
   Εδώ, ρυθμίζετε την ημερομηνία και την ώρα.
 κατηγορίες: [Ρυθμίσεις]
 ετικέτες: [Ρυθμίσεις, Ημερομηνία & Ώρα]
-translationKey: settings/datetime
 ---
 ## Για να ρυθμίσετε την ημερομηνία {#to-set-the-date}
 {{% alert title="Προειδοποίηση" color="warning" %}}

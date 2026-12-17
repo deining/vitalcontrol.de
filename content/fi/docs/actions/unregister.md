@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Toiminnat]
 tagit: [Toiminnat, Rekisteröimätön]
-translationKey: actions/unregister
 ---
 {{% alert title="Varoitus" color="warning" %}}
 Kun poistat eläimen tietueen, sitä ei voi enää käyttää arviointitarkoituksiin! Jos poistat eläimen rekisteröinnin, mutta haluat esimerkiksi arvioida eläimen kehitystä myöhemmin uudelleen, sinun on säilytettävä eläimen tietue!

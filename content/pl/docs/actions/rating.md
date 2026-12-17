@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Actions]
 tagi: [Actions, Rating]
-translationKey: actions/animal-rating
 ---
 
 ## Oceń swoje zwierzęta {#rate-your-animals}

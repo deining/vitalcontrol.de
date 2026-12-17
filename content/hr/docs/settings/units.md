@@ -9,7 +9,6 @@ description: >
  Ovdje odabirete jedinice za temperaturu i masu.
 categories: [settings]
 tags: [settings, units]
-translationKey: settings/units
 ---
 ## Postavljanje jedinice temperature {#set-temperature-unit}
 

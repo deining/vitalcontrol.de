@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akce]
 štítky: [Akce, Hodnocení]
-translationKey: actions/animal-rating
 ---
 
 ## Ohodnoťte svá zvířata {#rate-your-animals}

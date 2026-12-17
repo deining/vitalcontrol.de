@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Hent leverandørinformasjon
-translationKey: device/info/about
 ---
 ## Hent menyen "Om" {#call-up-menu-about}
 

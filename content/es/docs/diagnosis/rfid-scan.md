@@ -6,7 +6,6 @@ draft: false
 categorías: [Diagnóstico, Escaneo RFID]
 description: >
   Verifica el alcance de tu escáner RFID o muestra el protocolo de lectura y los números almacenados en transpondedores desconocidos.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

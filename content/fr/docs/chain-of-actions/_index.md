@@ -9,7 +9,6 @@ description: >
  Effectuer plusieurs actions animales consécutivement
 catégories: [Chaîne d'actions]
 étiquettes: [Chaîne d'actions, Actions]
-translationKey: action-chain
 ---
 ## Chaîne d'actions {#chain-of-actions}
 

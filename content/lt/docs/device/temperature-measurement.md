@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Device]
 Žymos: [Device]
-translationKey: device/temperature-measurement
 ---
 ## Patikrinkite temperatūros matavimą {#test-temperature-measurement}
 

@@ -5,5 +5,4 @@ date: 2023-07-20
 weight: 10
 description: >
   Δημιουργήστε αντίγραφο ασφαλείας ολόκληρου του σετ δεδομένων της συσκευής VitalControl και επαναφέρετε το σε άλλη συσκευή.
-translationKey: section-backup
 ---

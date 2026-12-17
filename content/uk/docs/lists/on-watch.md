@@ -9,7 +9,6 @@ description: >
  Перегляньте свій список спостереження.
 categories: [Списки]
 tags: [Списки, спостереження]
-translationKey: lists/on-watch
 ---
 ## У списку спостереження {#on-watch-list}
 

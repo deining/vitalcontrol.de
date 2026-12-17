@@ -9,7 +9,6 @@ description: >
  Consulta tu lista de vigilancia.
 categorías: [Listas]
 etiquetas: [Listas, en vigilancia]
-translationKey: lists/on-watch
 ---
 ## En lista de vigilancia {#on-watch-list}
 

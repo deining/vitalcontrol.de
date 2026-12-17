@@ -9,7 +9,6 @@ description: >
  Utfør flere dyrehandlinger etter hverandre
 categories: [Kjede av handlinger]
 tags: [Kjede av handlinger, Handlinger]
-translationKey: action-chain
 ---
 ## Kjede av handlinger {#chain-of-actions}
 

@@ -8,7 +8,6 @@ description: >
   Verificați driverele dispozitivului, actualizați firmware-ul și efectuați un test de rază
 categorii: [Device]
 etichete: [Device]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

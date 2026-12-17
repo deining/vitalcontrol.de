@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Device, Data export]
 tags: [Device, Data export]
-translationKey: device/animal-data
 no_list: true
 maphilight: true
 ---

@@ -7,7 +7,6 @@ description: >
   VitalControl cihazında depolanan hayvan verilerini ve ölçüm değerlerini içeren CSV veri dosyalarını bir USB flash sürücüye aktarın.
 Kategoriler: [Veri aktarımı]
 Etiketler: [CSV dosyaları, USB flash sürücü]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/en "Cihaz verilerinizi aktarmak için," %}}
 

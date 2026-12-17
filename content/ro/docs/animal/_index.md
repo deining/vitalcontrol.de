@@ -9,7 +9,6 @@ description: >
  Vizualizați informații importante legate de animale individuale.
 categorii: [Animal]
 etichete: [Animal, Temperature, Height, Animal data]
-translationKey: animal/animal
 ---
 ## Animal {#animal}
 

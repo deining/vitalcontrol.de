@@ -7,7 +7,6 @@ description: >
   Ekspordi CSV andmefailid, mis sisaldavad loomade andmeid ja mõõtmistulemusi, mis on salvestatud VitalControl seadmesse, USB mälupulgale.
 kategooriad: [Andmete eksport]
 Sildid: [CSV failid, USB mälupulk]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/et "Selleks, et teostada oma seadme andmete eksporti," %}}
 

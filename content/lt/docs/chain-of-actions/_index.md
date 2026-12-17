@@ -9,7 +9,6 @@ description: >
  Atlikite kelis gyvūnų veiksmus iš eilės
 kategorijos: [Veiksmų grandinė]
 Žymos: [Veiksmų grandinė, Veiksmai]
-translationKey: action-chain
 ---
 ## Veiksmų grandinė {#chain-of-actions}
 

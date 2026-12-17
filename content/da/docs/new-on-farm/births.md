@@ -9,7 +9,6 @@ description: >
   Her kan du se dine fødsler og oprette en eksportfil.
 kategorier: [Fødsler]
 tags: [Fødsler]
-translationKey: new-on-farm/births
 ---
 ## Fødsler {#births}
 

@@ -3,7 +3,6 @@ title: Sjekke maskinvarekomponentene på din VitalControl-enhet
 linkTitle: Maskinvare
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Sjekk maskinvarekomponentene på din VitalControl-enhet, spesielt hvis du mistenker en maskinvarefeil.
 categories: [Diagnose, Maskinvare]

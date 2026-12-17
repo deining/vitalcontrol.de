@@ -9,7 +9,6 @@ description: >
  Tjek din liste over goldkøer.
 kategorier: [Lister]
 tags: [Lister, goldko]
-translationKey: lists/dry-cows
 ---
 ## Liste over goldkøer {#dry-cows-list}
 

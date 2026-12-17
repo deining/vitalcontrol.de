@@ -2,7 +2,6 @@
 title: Arviointi
 linkTitle: Arviointi
 description: Arvioi tallennettua tietoasi.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

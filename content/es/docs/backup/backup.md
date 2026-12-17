@@ -7,7 +7,6 @@ description: >
   Mediante una copia de seguridad de datos, se crea un archivo de respaldo que contiene todos los datos almacenados en el dispositivo VitalControl.
 categorías: [Copia de seguridad de datos]
 etiquetas: [archivo de respaldo, unidad flash USB]
-translationKey: backup
 ---
 {{% usb-drive/es "Para realizar una copia de seguridad de datos para su dispositivo," %}}
 

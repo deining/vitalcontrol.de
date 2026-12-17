@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Transpondér]
 štítky: [Transpondér]
-translationKey: actions/transponder-unlink
 ---
 {{% alert title="Varování" color="warning" %}}
 Tato akce není ve výchozím nastavení povolena! Aktivujte ji, jak je popsáno v [nastavení akce](../settings/).

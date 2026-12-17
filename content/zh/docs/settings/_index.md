@@ -5,7 +5,6 @@ date: 2023-07-26
 description: >
   您的 VitalControl 裝置的設備和過程設定
 weight: 70
-translationKey: settings
 no_list: true
 maphilight: true
 ---

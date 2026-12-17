@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 categorii: [Acțiuni]
 etichete: [Acțiuni, îngrijirea nou-născutului]
-translationKey: actions/newborn-care
 ---
 
 ## Îngrijirea nou-născutului

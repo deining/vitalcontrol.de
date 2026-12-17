@@ -9,7 +9,6 @@ description: >
   Kaip užregistruoti gyvūno praradimą naudojant VitalControl įrenginį.
 kategorijos: [Animal-loss]
 Žymos: [Animal-loss]
-translationKey: new/animal-loss
 ---
 ## Užregistruoti gyvūno praradimą {#record-the-loss-of-an-animal}
 

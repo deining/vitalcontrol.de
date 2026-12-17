@@ -9,7 +9,6 @@ description: >
   Zde můžete přizpůsobit několik továrně nastavených standardů týkajících se registrace nových zvířat požadavkům vaší farmy.
 kategorie: [settings]
 štítky: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Nastavení výchozích hodnot {#set-default-values}
 ### Nastavení zaznamenané hmotnosti {#set-recorded-weights}

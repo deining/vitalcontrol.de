@@ -8,7 +8,6 @@ description: >
 kategorier: [Dataeksport]
 tags: [eksportfiler, temperaturer, vægte, vurderinger]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Generel information {#general-information}
 

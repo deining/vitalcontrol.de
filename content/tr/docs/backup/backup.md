@@ -7,7 +7,6 @@ description: >
   Bir veri yedeklemesi yoluyla, VitalControl cihazında depolanan tüm verileri içeren bir yedekleme dosyası oluşturulur.
 Kategoriler: [Veri yedekleme]
 Etiketler: [yedekleme dosyası, USB flash sürücü]
-translationKey: backup
 ---
 {{% usb-drive/en "Cihazınız için veri yedeklemesi yapmak üzere," %}}
 

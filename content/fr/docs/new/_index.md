@@ -2,7 +2,6 @@
 title: Enregistrement des vêlages et des animaux achetés
 linkTitle: Nouveau
 description: Comment enregistrer de nouveaux animaux sur l'appareil VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

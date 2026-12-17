@@ -8,7 +8,6 @@ description: >
  Loomade eemaldamine teie VitalControlist.
 Kategorien: [Animaldata]
 Sildid: [Animaldata, Unregister]
-translationKey: device/unregister-animals
 ---
 ## Looma registrist kustutamine {#unregister-animals}
 

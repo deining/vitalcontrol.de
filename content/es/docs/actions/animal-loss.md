@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorías: [Acciones]
 etiquetas: [Acciones, pérdida-animal]
-translationKey: actions/animal-loss
 ---
 
 ## Pérdida de animal {#animal-loss}

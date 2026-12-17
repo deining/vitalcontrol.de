@@ -8,7 +8,6 @@ description: >
  Deregister animals from your VitalControl.
 Kategorien: [Animal data]
 Tags: [Animal data, Unregister]
-translationKey: device/unregister-animals
 ---
 ## Unregister animals {#unregister-animals}
 

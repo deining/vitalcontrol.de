@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Nastavení]
 štítky: [Nastavení, Transpondér, ID zvířete]
-translationKey: settings/unlink-transponder
 ---
 ## Odpojit transpondér {#unlink-transponder}
 

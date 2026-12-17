@@ -9,7 +9,6 @@ description: >
  Zde můžete zobrazit všechna zvířata, kterým dosud nebylo přiřazeno národní ID zvířete, a přiřadit jim národní ID zvířete.
 kategorie: [Nové na farmě]
 štítky: [Nové na farmě]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Není přiřazeno národní ID zvířete {#no-national-animal-id-assigned}
 

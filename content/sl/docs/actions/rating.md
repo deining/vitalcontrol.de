@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Dejanja]
 tags: [Dejanja, Ocena]
-translationKey: actions/animal-rating
 ---
 
 ## Ocenite svoje živali {#rate-your-animals}

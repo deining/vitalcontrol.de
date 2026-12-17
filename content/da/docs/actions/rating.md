@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Handlinger]
 tags: [Handlinger, Bedømmelse]
-translationKey: actions/animal-rating
 ---
 
 ## Bedøm dine dyr {#rate-your-animals}

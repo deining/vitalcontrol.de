@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorías: [Secar]
 etiquetas: [Secar]
-translationKey: actions/dry-cows
 ---
 
 ## Secar {#dry-off}

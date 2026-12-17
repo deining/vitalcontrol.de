@@ -9,7 +9,6 @@ description: >
   Tässä voit liittää tunnistimen uusille eläimille, joilla ei vielä ole tunnistinta.
 luokat: [Uusi tilalla, tunnistin]
 tagit: [Uusi tilalla, tunnistin]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Uusi tilalla, ei transponderia {#new-on-farm-no-transponder}
 

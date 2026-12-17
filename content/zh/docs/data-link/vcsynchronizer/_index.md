@@ -5,7 +5,6 @@ date: 2023-07-19
 description: >
   用於在 VitalControl 和第三方應用程式之間同步資料的應用程式。
 weight: 10
-translationKey: vcsynchronizer
 ---
 #### VCSynchronizer 版本 0.9.10
 

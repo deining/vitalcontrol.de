@@ -6,7 +6,6 @@ draft: false
 categorie: [Diagnosi, Scansione RFID]
 description: >
   Controlla la portata del tuo scanner RFID o mostra il protocollo di lettura e i numeri memorizzati su transponder sconosciuti.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

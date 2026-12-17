@@ -9,7 +9,6 @@ description: >
  Oglejte si svoj seznam dejanj.
 categories: [Seznami]
 tags: [Seznami, Dejanje]
-translationKey: lists/action
 ---
 ## Seznam dejanj {#action-list}
 

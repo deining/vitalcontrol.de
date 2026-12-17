@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Įrenginys, Duomenų eksportas]
 Žymos: [Įrenginys, Duomenų eksportas]
-translationKey: device/data-management
 no_list: true
 maphilight: true
 ---

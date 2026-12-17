@@ -2,7 +2,6 @@
 title: Liste
 linkTitle: Liste
 description: Controlla le liste dei tuoi animali
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

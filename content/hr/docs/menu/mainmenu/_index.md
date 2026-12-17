@@ -1,7 +1,6 @@
 ---
 title: Glavni izbornik
 linkTitle: Glavni izbornik
-translationKey: mainmenu
 weight: 130
 no_list: true
 maphilight: true

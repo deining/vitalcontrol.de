@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [iestatījumi]
 tags: [iestatījumi, Maksimālais vecums, iegādāto teļu maksimālais vecums, Dzīvnieka ID piešķiršana]
-translationKey: settings/link-transponder
 ---
 ## Iestatīt iegādāto teļu maksimālo vecumu {#set-maximum-age-of-purchased-calves}
 Lai iestatītu `{{<T "MaxAgeNewOnFarm" >}}` savā ierīcē, rīkojieties šādi.

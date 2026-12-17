@@ -9,7 +9,6 @@ description: >
   Käytä viivakoodinlukijaa erilaisten eläinten rekisteröimiseen.
 luokat: [Uoukkotallennus]
 tagit: [Uoukkotallennus]
-translationKey: new/Uoukkotallennus
 ---
 ## Uoukkotallennus {#bulk-recording}
 

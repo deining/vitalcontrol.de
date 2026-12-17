@@ -9,7 +9,6 @@ description: >
  查看您的動作清單。
 categories: [清單]
 tags: [清單, 動作]
-translationKey: lists/action
 ---
 ## 動作清單 {#action-list}
 

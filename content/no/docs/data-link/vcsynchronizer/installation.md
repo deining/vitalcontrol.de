@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Hvordan installere VCSynchronizer-programvare på din Windows-PC
-translationKey: vcsynchronizer/installation  
 ---
 1. Last ned [installasjonsfilen](/download/SetupVitalControlSynchronizer.exe) for VC Synchronizer-programvaren.
 

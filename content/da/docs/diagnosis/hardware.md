@@ -3,7 +3,6 @@ title: Kontrol af hardwarekomponenterne på din VitalControl-enhed
 linkTitle: Hardware
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Kontroller hardwarekomponenterne på din VitalControl-enhed, især hvis du mistænker en hardwarefejl.
 kategorier: [Diagnose, Hardware]

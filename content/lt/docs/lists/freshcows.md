@@ -9,7 +9,6 @@ description: >
   Palengvinkite savo šviežių karvių kontrolę.
 kategorijos: [Sąrašai]
 Žymos: [Sąrašai, šviežia karvė]
-translationKey: lists/fresh-cows
 ---
 ### Šviežių karvių sąrašas {#fresh-cows-list}
 

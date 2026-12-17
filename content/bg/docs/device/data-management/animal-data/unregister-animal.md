@@ -8,7 +8,6 @@ description: >
  Отписване на животни от вашето VitalControl.
 Kategorien: [Animaldata]
 тагове: [Animaldata, Unregister]
-translationKey: device/unregister-animals
 ---
 ## Отписване на животни {#unregister-animals}
 

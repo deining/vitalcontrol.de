@@ -9,7 +9,6 @@ description: >
   Šeit jūs varat apskatīt savus pašreizējos pirkumus un eksportēt datus.
 categories: [Jaunumi fermā]
 tags: [Jaunumi fermā]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Iegādātie dzīvnieki {#purchased-animals}
 

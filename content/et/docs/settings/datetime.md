@@ -9,7 +9,6 @@ description: >
   Siin saate seadistada kuupäeva ja kellaaja.
 kategooriad: [Seaded]
 Sildid: [Seaded, Kuupäev ja kellaaeg]
-translationKey: settings/datetime
 ---
 ## Kuupäeva seadistamiseks {#to-set-the-date}
 {{% alert title="Hoiatus" color="warning" %}}

@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Leveranciersinformatie oproepen
-translationKey: device/info/about
 ---
 ## Menu "Over" oproepen {#call-up-menu-about}
 

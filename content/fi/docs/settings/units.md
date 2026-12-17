@@ -9,7 +9,6 @@ description: >
  Tässä voit valita lämpötilan ja massan yksiköt.
 luokat: [asetukset]
 tagit: [asetukset, yksiköt]
-translationKey: settings/units
 ---
 ## Aseta Lämpötilayksik {#set-temperature-unit}
 

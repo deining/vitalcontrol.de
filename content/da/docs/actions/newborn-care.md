@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 kategorier: [Handlinger]
 tags: [Handlinger, nyfødtpleje]
-translationKey: actions/newborn-care
 ---
 
 ## Nyfødtpleje

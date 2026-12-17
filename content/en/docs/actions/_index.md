@@ -3,7 +3,6 @@ title: Perform actions on the animal
 linkTitle: Actions
 description: Perform different animal actions.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

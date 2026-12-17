@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [動作]
 tags: [動作, 評分]
-translationKey: actions/animal-rating
 ---
 
 ## 評估您的動物 {#rate-your-animals}

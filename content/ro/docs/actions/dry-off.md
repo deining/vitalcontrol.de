@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Uscare]
 etichete: [Uscare]
-translationKey: actions/dry-cows
 ---
 
 ## Uscare {#dry-off}

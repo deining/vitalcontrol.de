@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Actions]
 tags: [Actions, Unregister]
-translationKey: actions/unregister
 ---
 {{% alert title="警告" color="warning" %}}
 一旦您刪除動物數據記錄，它將不再可用於評估目的！如果您取消註冊動物，但之後想再次評估動物的發展，您必須保留動物數據記錄！

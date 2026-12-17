@@ -2,7 +2,6 @@
 title: Vyhodnocení
 linkTitle: Vyhodnocení
 description: Vyhodnoťte svá uložená data.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

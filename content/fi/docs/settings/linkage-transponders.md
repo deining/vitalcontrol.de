@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [asetukset]
 tagit: [asetukset, ostetut vasiktat enimmäisikä, ostetut vasiktat enimmäisikä, Eäimen numeron antaminen]
-translationKey: settings/link-transponder
 ---
 ## Aseta ostetut vasiktat enimmäisikä {#set-maximum-age-of-purchased-calves}
 Asettaaksesi `{{<T "MaxAgeNewOnFarm" >}}` laitteellasi, toimi seuraavasti.

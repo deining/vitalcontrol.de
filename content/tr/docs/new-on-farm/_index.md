@@ -2,7 +2,6 @@
 title: Çiftlikte Yeni
 linkTitle: Çiftlikte Yeni
 description: Yeni hayvanlarınızı yönetin.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

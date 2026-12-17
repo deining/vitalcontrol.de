@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Виклик інформації про постачальника
-translationKey: device/info/about
 ---
 ## Виклик меню "Про програму" {#call-up-menu-about}
 

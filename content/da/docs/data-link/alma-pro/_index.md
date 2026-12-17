@@ -7,5 +7,4 @@ description: >
   Importer alle dyr fra fodermaskinen til VitalControl-enheden og overfør registrerede temperaturer, vægte og dyrebedømmelser til fodermaskinen.
 weight: 20
 kategorier: [Alma Pro]
-translationKey: alma-pro
 ---

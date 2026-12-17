@@ -9,7 +9,6 @@ description: >
  Pogledajte popis svojih suhih krava.
 categories: [Popisi]
 tags: [Popisi, suha krava]
-translationKey: lists/dry-cows
 ---
 ## Popis suhih krava {#dry-cows-list}
 

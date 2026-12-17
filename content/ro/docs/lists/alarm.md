@@ -9,7 +9,6 @@ description: >
   Verifică lista ta de alarme.
 categorii: [Lists]
 etichete: [Lists, alarm]
-translationKey: lists/alarm
 ---
 ## Lista de alarme {#alarm-list}
 

@@ -7,7 +7,6 @@ description: >
   Exporter des fichiers de données CSV contenant des données animales et des valeurs de mesure stockées sur l'appareil VitalControl vers une clé USB.
 catégories: [Exportation de données]
 étiquettes: [Fichiers CSV, Clé USB]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/fr "Afin de réaliser une exportation des données de votre appareil," %}}
 

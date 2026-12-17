@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Telenje]
 tags: [Telenje]
-translationKey: actions/calving
 ---
 {{% alert title="Savjet" %}}
 Ova funkcija je prikazana samo za krave, ali ne i za telad ili janjad.

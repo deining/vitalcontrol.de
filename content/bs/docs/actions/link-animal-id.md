@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Nacionalni ID životinje]
 tags: [Nacionalni ID životinje]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Upozorenje" color="warning" %}}
 Ova akcija nije omogućena po defaultu! Aktivirajte je kako je opisano u [postavkama akcije](../settings/).

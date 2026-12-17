@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorías: [Acciones]
 etiquetas: [Acciones, Historial del animales]
-translationKey: actions/animalshistory
 ---
 
 ## Historial del animales {#animal-history}

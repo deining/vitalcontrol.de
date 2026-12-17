@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Izmantojot datu atjaunošanu, visa VitalControl ierīces datu kopija var tikt atjaunota citā ierīcē, izmantojot rezerves kopijas failu.
-translationKey: restore
 ---
 {{% usb-drive/lv "Lai atjaunotu datu rezerves kopiju uz jūsu VitalControl ierīci," %}}
 

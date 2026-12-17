@@ -9,7 +9,6 @@ description: >
   Tukaj dodelite transponder novim živalim brez transponderja.
 categories: [Novo na kmetiji, transponder]
 tags: [Novo na kmetiji, transponder]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Novo na kmetiji, brez transponderja {#new-on-farm-no-transponder}
 

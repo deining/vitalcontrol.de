@@ -9,7 +9,6 @@ description: >
   Kuidas registreerida looma kadumist VitalControl seadmega.
 kategooriad: [Animal-loss]
 Sildid: [Animal-loss]
-translationKey: new/animal-loss
 ---
 ## Looma kadumise registreerimine {#record-the-loss-of-an-animal}
 

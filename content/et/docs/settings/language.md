@@ -8,7 +8,6 @@ description: >
   Määra ja salvesta püsivalt oma VitalControl seadme kasutajaliidese keel.
 kategooriad: [Seaded]
 Sildid: [Seaded, Keel]
-translationKey: settings/language
 ---
 ## Keele seadistamine {#setting-your-language}
  

@@ -8,7 +8,6 @@ description: >
   Kontrollera dina enhetsdrivrutiner, uppdatera din firmware och utför ett räckviddstest
 Kategorier: [Device]
 Taggar: [Device]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

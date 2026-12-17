@@ -9,7 +9,6 @@ description: >
   Her indstiller du dato og tid.
 kategorier: [Indstillinger]
 tags: [Indstillinger, Dato & Tid]
-translationKey: settings/datetime
 ---
 ## For at indstille datoen {#to-set-the-date}
 {{% alert title="Advarsel" color="warning" %}}

@@ -7,7 +7,6 @@ description: >
   Ved hjelp av en sikkerhetskopi av data opprettes en sikkerhetskopifil som inneholder alle dataene lagret på VitalControl-enheten.
 categories: [Data backup]
 tags: [backup file, USB flash drive]
-translationKey: backup
 ---
 {{% usb-drive/en "For å utføre en sikkerhetskopi av data for enheten din," %}}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Ocenjevanje]
 tags: [Ocenjevanje, Ocena]
-translationKey: evaluation/rating
 ---
 {{% alert title="Namig" %}}
 V privzeti nastavitvi so v ocenjevanje vključene vse živali, shranjene na VitalControl. Z uporabo [filtra](../../filter/) lahko omejite ocenjevanje na podmnožico živali na vaši napravi, npr. samo na moške živali ali na živali do določene največje starosti.

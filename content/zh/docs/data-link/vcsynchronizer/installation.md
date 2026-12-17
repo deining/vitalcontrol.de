@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   如何在您的 Windows 電腦上安裝 VCSynchronizer 軟體
-translationKey: vcsynchronizer/installation  
 ---
 1. 下載 VC Synchronizer 軟體的[安裝檔案](/download/SetupVitalControlSynchronizer.exe)。
 

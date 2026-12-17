@@ -9,7 +9,6 @@ description: >
  Verifică lista ta de acțiuni.
 categorii: [Lists]
 etichete: [Lists, Action]
-translationKey: lists/action
 ---
 ## Listă de acțiuni {#action-list}
 

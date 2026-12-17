@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Avaliação]
 tags: [Avaliação, Mortalidade]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Dica" %}}
 Você não pode usar filtros de animais na análise da taxa de perda. As perdas de bezerros são exibidas automaticamente para você.

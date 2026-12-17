@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Toiminnat, Toiminnatjen ketju]
 tagit: [Toiminnat, Toiminnatjen ketju]
-translationKey: actions/settings
 ---
 ## Valikkokohdat {#menu-items}
 

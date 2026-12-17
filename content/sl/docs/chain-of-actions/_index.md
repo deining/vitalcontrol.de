@@ -9,7 +9,6 @@ description: >
  Izvajanje več živalskih dejanj zaporedoma
 categories: [Chain of actions]
 tags: [Chain of actions, Actions]
-translationKey: action-chain
 ---
 ## Veriga dejanj {#chain-of-actions}
 

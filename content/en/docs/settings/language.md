@@ -8,7 +8,6 @@ description: >
   Set and permanently store the language of the user interface on your VitalControl device.
 categories: [Settings]
 tags: [Settings, Language]
-translationKey: settings/language
 ---
 ## Setting your language {#setting-your-language}
 

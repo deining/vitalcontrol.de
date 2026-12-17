@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Dejanja, Veriga dejanj]
 tags: [Dejanja, Veriga dejanj]
-translationKey: actions/settings
 ---
 ## Elementi menija {#menu-items}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Değerlendirme]
 Etiketler: [Değerlendirme, Puanlama]
-translationKey: evaluation/rating
 ---
 {{% alert title="İpucu" %}}
 Varsayılan ayarda, VitalControl'de saklanan tüm hayvanlar değerlendirmeye dahil edilir. Bir [filtre](../../filter/) kullanarak, cihazınızdaki hayvanların bir alt kümesine, örneğin sadece erkek hayvanlara veya belirli bir maksimum yaşa kadar olan hayvanlara değerlendirmeyi sınırlayabilirsiniz.

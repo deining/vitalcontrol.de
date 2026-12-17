@@ -9,7 +9,6 @@ description: >
   Underlätta kontrollen av dina nykalvade kor.
 Kategorier: [Lists]
 Taggar: [Lists, fresh cow]
-translationKey: lists/fresh-cows
 ---
 ### Lista över nykalvade kor {#fresh-cows-list}
 

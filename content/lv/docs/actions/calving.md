@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Teļošana]
 tags: [Teļošana]
-translationKey: actions/calving
 ---
 {{% alert title="Padoms" %}}
 Šī funkcija tiek parādīta tikai govīm, bet ne teļiem vai jēriem.

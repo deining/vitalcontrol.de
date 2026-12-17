@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Iestatījumi]
 Tags: [Iestatījumi, Transponders, DzīvniekaID]
-translationKey: settings/unlink-transponder
 ---
 ## Atvienot Transponderu {#unlink-transponder}
 

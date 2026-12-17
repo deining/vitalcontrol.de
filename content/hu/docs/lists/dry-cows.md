@@ -9,7 +9,6 @@ description: >
  Nézze meg a száraz tehenek listáját.
 kategóriák: [Lists]
 címkék: [Lists, dry cow]
-translationKey: lists/dry-cows
 ---
 ## Száraz tehenek listája {#dry-cows-list}
 

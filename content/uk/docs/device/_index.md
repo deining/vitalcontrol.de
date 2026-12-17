@@ -2,7 +2,6 @@
 title: Пристрій
 linkTitle: Пристрій
 description: Налаштування пристрою та процесу для вашого пристрою VitalControl
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Fătare]
 etichete: [Fătare]
-translationKey: actions/calving
 ---
 {{% alert title="Sugestie" %}}
 Această funcție este afișată doar pentru vaci, nu și pentru viței sau miei.

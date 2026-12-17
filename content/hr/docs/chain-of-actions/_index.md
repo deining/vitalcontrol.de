@@ -9,7 +9,6 @@ description: >
  Izvršite više akcija za životinje uzastopno
 categories: [Lanac akcija]
 tags: [Lanac akcija, Akcije]
-translationKey: action-chain
 ---
 ## Lanac akcija {#chain-of-actions}
 

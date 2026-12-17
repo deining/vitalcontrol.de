@@ -2,7 +2,6 @@
 title: Nuovo in fattoria
 linkTitle: Nuovo in fattoria
 description: Gestisci i tuoi nuovi animali.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

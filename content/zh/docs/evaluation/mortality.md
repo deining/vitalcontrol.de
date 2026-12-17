@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [評估]
 tags: [評估, 死亡率]
-translationKey: evaluation/mortality
 ---
 {{% alert title="提示" %}}
 您無法在損失率分析中使用動物篩選器。小牛損失會自動顯示給您。

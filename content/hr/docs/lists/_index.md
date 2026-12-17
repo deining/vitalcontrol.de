@@ -2,7 +2,6 @@
 title: Popisi
 linkTitle: Popisi
 description: Provjerite popise svojih životinja
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

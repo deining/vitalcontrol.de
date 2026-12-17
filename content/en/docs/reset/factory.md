@@ -6,7 +6,6 @@ weight: 20
 description: >
   Restoring default values on your VitalControl device by performing a factory reset.
 categories: [Reset]
-translationKey: reset/factory
 ---
 ## Performing a factory reset {#performing-a-factory-reset}
 

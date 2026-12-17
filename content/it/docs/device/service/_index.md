@@ -8,7 +8,6 @@ description: >
   Controlla i driver del tuo dispositivo, aggiorna il firmware ed esegui un test di portata
 categorie: [Device]
 etichette: [Device]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

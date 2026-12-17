@@ -2,7 +2,6 @@
 title: Registracija telitev in kupljenih živali
 linkTitle: Novo
 description: Kako registrirati nove živali na napravi VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

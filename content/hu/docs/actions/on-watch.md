@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Actions]
 címkék: [Actions, on watch]
-translationKey: actions/on-watch
 ---
 
 ## Megfigyelés alatt {#on-watch}

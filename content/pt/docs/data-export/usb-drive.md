@@ -7,7 +7,6 @@ description: >
   Exportar arquivos de dados CSV contendo dados de animais e valores de medição armazenados no dispositivo VitalControl para um pen drive USB.
 categories: [Exportação de dados]
 tags: [Arquivos CSV, Pen drive USB]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/en "In order to perform an export of your device data," %}}
 

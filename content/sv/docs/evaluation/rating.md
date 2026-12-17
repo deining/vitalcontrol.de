@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Utvärdering]
 Taggar: [Utvärdering, Betyg]
-translationKey: evaluation/rating
 ---
 {{% alert title="Tips" %}}
 I standardinställningen ingår alla djur som lagrats på VitalControl i utvärderingen. Genom att använda ett [filter](../../filter/) kan du begränsa utvärderingen till en delmängd av djuren på din enhet, t.ex. endast till hanar eller till djur upp till en viss maxålder.

@@ -9,7 +9,6 @@ description: >
   Montre l'arborescence interactive des menus de l'appareil VitalControl.
 catégories: [Menu]
 étiquettes: [Menu principal, Actions]
-translationKey: menu-tree
 no_list: true
 ---
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Akcije]
 tags: [Akcije, na posmatranju]
-translationKey: actions/on-watch
 ---
 
 ## Na posmatranju {#on-watch}

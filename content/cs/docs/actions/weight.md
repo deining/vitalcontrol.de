@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Actions]
 štítky: [Actions, weight]
-translationKey: actions/weight
 ---
 
 ## Zaznamenat hmotnost {#record-weight}

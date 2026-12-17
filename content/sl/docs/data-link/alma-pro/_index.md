@@ -7,5 +7,4 @@ description: >
   Uvoz vseh živali iz hranilnika v napravo VitalControl in prenos zabeleženih temperatur, tež, in ocen živali v hranilnik.
 weight: 20
 categories: [Alma Pro]
-translationKey: alma-pro
 ---

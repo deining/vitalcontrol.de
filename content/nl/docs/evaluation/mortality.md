@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorieën: [Evaluatie]
 tags: [Evaluatie, Sterfte]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Hint" %}}
 U kunt geen dierfilters gebruiken binnen de analyse van het verliespercentage. Kalfverliezen worden automatisch aan u getoond.

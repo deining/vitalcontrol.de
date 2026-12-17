@@ -8,7 +8,6 @@ description: >
   Provjerite upravljačke programe uređaja, ažurirajte svoj firmware i izvršite test dometa
 categories: [Uređaj]
 tags: [Uređaj]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

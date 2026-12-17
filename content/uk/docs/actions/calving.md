@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Отелення]
 tags: [Отелення]
-translationKey: actions/calving
 ---
 {{% alert title="Підказка" %}}
 Ця функція відображається тільки для корів, але не для телят або ягнят.

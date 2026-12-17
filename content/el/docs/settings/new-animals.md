@@ -9,7 +9,6 @@ description: >
   Εδώ μπορείτε να προσαρμόσετε διάφορες προκαθορισμένες ρυθμίσεις σχετικά με την εγγραφή νέων ζώων στις απαιτήσεις της φάρμας σας.
 κατηγορίες: [settings]
 ετικέτες: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Ορισμός προεπιλεγμένων τιμών {#set-default-values}
 ### Ορισμός καταγεγραμμένου βάρους {#set-recorded-weights}

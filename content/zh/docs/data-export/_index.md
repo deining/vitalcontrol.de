@@ -5,5 +5,4 @@ date: 2023-07-20
 weight: 30
 description: >
   將 VitalControl 上的動物數據和測量值匯出為 CSV 數據檔案。
-translationKey: data-export
 ---

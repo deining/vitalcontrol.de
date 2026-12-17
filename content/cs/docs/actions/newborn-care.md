@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akce]
 štítky: [Akce, péče o novorozence]
-translationKey: actions/newborn-care
 ---
 
 ## Péče o novorozence

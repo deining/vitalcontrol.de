@@ -9,7 +9,6 @@ description: >
  Conservazione delle impostazioni rilevanti per la raccolta dei dati sugli animali
 categorie: [settings]
 etichette: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Panoramica {#overview}

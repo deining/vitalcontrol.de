@@ -9,7 +9,6 @@ description: >
  Visa viktig information relaterad till enskilda djur.
 Kategorier: [Djur]
 Taggar: [Djur, Temperatur, Höjd, Djurdatan]
-translationKey: animal/animal
 ---
 ## Djur {#animal}
 

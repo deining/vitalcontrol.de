@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Handlinger]
 tags: [Handlinger]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Næste dyr {#next-animal}

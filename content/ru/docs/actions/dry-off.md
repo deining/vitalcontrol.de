@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Высушивание]
 теги: [Высушивание]
-translationKey: actions/dry-cows
 ---
 
 ## Высушить {#dry-off}

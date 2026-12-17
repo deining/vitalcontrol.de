@@ -9,7 +9,6 @@ description: >
  Vizualizați informații importante despre turma dvs.
 categorii: [Herd]
 etichete: [Herd, Temperature, Weight, Rating, Animal data]
-translationKey: herd
 ---
 ## Turmă {#herd}
 

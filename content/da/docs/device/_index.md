@@ -2,7 +2,6 @@
 title: Enhed
 linkTitle: Enhed
 description: Enheds- og procesindstillinger for din VitalControl-enhed
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

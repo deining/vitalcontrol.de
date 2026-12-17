@@ -2,7 +2,6 @@
 title: Appareil
 linkTitle: Appareil
 description: Paramètres de l'appareil et du processus pour votre appareil VitalControl
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

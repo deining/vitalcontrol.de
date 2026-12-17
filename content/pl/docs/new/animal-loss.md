@@ -9,7 +9,6 @@ description: >
   Jak zarejestrować utratę zwierzęcia za pomocą urządzenia VitalControl.
 kategorie: [Animal-loss]
 tagi: [Animal-loss]
-translationKey: new/animal-loss
 ---
 ## Zarejestruj utratę zwierzęcia {#record-the-loss-of-an-animal}
 

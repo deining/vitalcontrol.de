@@ -7,7 +7,6 @@ description: >
   Sinhronizējiet dzīvniekus, kas saglabāti VitalControl ierīcē, ar dzīvniekiem, kas reģistrēti automātiskajā barotavā, un pārsūtiet mērījumu vērtības, kas ierakstītas ar VitalControl ierīci, uz barotavu novērtēšanas nolūkos un labākai vizualizācijai.
 weight: 20
 categories: [Datu apmaiņa, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/lv
 ---

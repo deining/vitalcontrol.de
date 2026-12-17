@@ -6,7 +6,6 @@ draft: false
 kategorie: [Diagnostika, RFID Sken]
 description: >
   Zkontrolujte dosah vašeho RFID skeneru nebo zobrazte čtecí protokol a čísla uložená na neznámých transpondérech.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

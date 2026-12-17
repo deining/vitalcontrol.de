@@ -2,7 +2,6 @@
 title: Įrenginys
 linkTitle: Įrenginys
 description: Įrenginio ir proceso nustatymai jūsų VitalControl įrenginiui
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

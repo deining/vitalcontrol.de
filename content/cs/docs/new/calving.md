@@ -9,7 +9,6 @@ description: >
   Jak zaregistrovat nové telení pomocí zařízení VitalControl.
 kategorie: [Telení]
 štítky: [Telení]
-translationKey: new/calving
 ---
 ## Registrace telení {#register-a-calving}
 

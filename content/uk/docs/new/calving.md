@@ -9,7 +9,6 @@ description: >
   Як зареєструвати нове отелення за допомогою пристрою VitalControl.
 categories: [Отелення]
 tags: [Отелення]
-translationKey: new/calving
 ---
 ## Реєстрація отелення {#register-a-calving}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorie: [Azioni]
 etichette: [Azioni, peso]
-translationKey: actions/weight
 ---
 
 ## Registra peso {#record-weight}

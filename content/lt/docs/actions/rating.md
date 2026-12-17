@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Veiksmai]
 Žymos: [Veiksmai, Įvertinimas]
-translationKey: actions/animal-rating
 ---
 
 ## Įvertinkite savo gyvūnus {#rate-your-animals}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Osusz]
 tagi: [Osusz]
-translationKey: actions/dry-cows
 ---
 
 ## Osusz {#dry-off}

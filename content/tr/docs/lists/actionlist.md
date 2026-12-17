@@ -9,7 +9,6 @@ description: >
  Eylem listenizi kontrol edin.
 Kategoriler: [Listeler]
 Etiketler: [Listeler, Eylem]
-translationKey: lists/action
 ---
 ## Eylem listesi {#action-list}
 

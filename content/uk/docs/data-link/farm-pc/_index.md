@@ -6,7 +6,6 @@ weight: 15
 description: >
  Експорт даних про тварин та значень вимірювань з пристрою VitalControl у кілька файлів CSV
 categories: [Експорт даних]
-translationKey: farmPC
 ---
 Виконайте наступні дії для експорту даних з VitalControl на пристрій зберігання даних вашого ПК:
 

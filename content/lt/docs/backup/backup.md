@@ -7,7 +7,6 @@ description: >
   Duomenų atsarginės kopijos pagalba sukuriamas atsarginės kopijos failas, kuriame yra visi duomenys, saugomi VitalControl įrenginyje.
 kategorijos: [Duomenų atsarginė kopija]
 Žymos: [atsarginės kopijos failas, USB atmintinė]
-translationKey: backup
 ---
 {{% usb-drive/lt "Norėdami atlikti įrenginio duomenų atsarginę kopiją," %}}
 

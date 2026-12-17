@@ -1,7 +1,6 @@
 ---
 title: Hlavní menu
 linkTitle: Hlavní menu
-translationKey: mainmenu
 weight: 130
 no_list: true
 maphilight: true

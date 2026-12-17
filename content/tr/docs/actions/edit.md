@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Actions]
 Etiketler: [Actions, hayvan verileri, düzenle]
-translationKey: actions/edit
 ---
 
 ## Hayvan verilerini düzenle {#edit-animal-data}

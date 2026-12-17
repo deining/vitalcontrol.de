@@ -7,7 +7,6 @@ description: >
 date: 2023-07-26
 categorías: [Filtro]
 etiquetas: [Filtro]
-translationKey: filter
 ---
 ## Aplicando filtros {#applying-filters}
 

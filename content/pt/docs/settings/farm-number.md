@@ -7,7 +7,6 @@ categories: [Configurações]
 tags: [Configurações, Número da fazenda]
 description: >
   Salve permanentemente seu ID nacional oficial de fazenda de doze dígitos no dispositivo VitalControl.
-translationKey: settings/farm-number
 ---
 {{< alert title="Atenção" >}}
 Inserir o número da fazenda é atualmente de interesse apenas para agricultores alemães. Agricultores de todas as outras nacionalidades atualmente **não** se beneficiam ao inserir o ID da fazenda. Isso pode mudar com futuras [versões de firmware]({{< relref "../firmware/versions/" >}}) do VitalControl.

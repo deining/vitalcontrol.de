@@ -7,7 +7,6 @@ description: >
   Exportați fișierele de date CSV care conțin date despre animale și valori de măsurare stocate pe dispozitivul VitalControl pe un stick USB.
 categorii: [Exportul datelor]
 etichete: [Fișiere CSV, Stick USB]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/en "Pentru a efectua un export al datelor dispozitivului," %}}
 

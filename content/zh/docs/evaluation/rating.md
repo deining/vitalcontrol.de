@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [評估]
 tags: [評估, 評分]
-translationKey: evaluation/rating
 ---
 {{% alert title="提示" %}}
 在預設設定中，儲存在 VitalControl 上的所有動物都包含在評估中。通過使用[篩選器](../../filter/)，您可以將評估限制在設備上的部分動物，例如僅限於雄性動物或某個最大年齡以下的動物。

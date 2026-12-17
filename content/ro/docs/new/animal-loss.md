@@ -9,7 +9,6 @@ description: >
   Cum să înregistrezi pierderea unui animal folosind dispozitivul VitalControl.
 categorii: [Animal-loss]
 etichete: [Animal-loss]
-translationKey: new/animal-loss
 ---
 ## Înregistrează pierderea unui animal {#record-the-loss-of-an-animal}
 

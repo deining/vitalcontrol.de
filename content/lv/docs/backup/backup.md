@@ -7,7 +7,6 @@ description: >
   Izmantojot datu rezerves kopiju, tiek izveidots rezerves fails, kas satur visus datus, kas saglabāti VitalControl ierīcē.
 categories: [Datu rezerves kopija]
 tags: [rezerves fails, USB zibatmiņa]
-translationKey: backup
 ---
 {{% usb-drive/lv "Lai veiktu ierīces datu rezerves kopiju," %}}
 

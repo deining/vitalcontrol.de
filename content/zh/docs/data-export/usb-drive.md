@@ -7,7 +7,6 @@ description: >
   將包含動物資料和測量值的 CSV 資料檔案從 VitalControl 裝置匯出至 USB 隨身碟。
 categories: [資料匯出]
 tags: [CSV 檔案, USB 隨身碟]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/zh "若要匯出您的裝置資料、" %}}
 

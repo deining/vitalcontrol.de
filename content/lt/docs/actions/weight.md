@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Veiksmai]
 Žymos: [Veiksmai, svoris]
-translationKey: actions/weight
 ---
 
 ## Užregistruoti svorį {#record-weight}

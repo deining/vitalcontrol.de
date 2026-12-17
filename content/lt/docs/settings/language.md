@@ -8,7 +8,6 @@ description: >
   Nustatykite ir nuolat išsaugokite vartotojo sąsajos kalbą savo VitalControl įrenginyje.
 kategorijos: [Nustatymai]
 Žymos: [Nustatymai, Kalba]
-translationKey: settings/language
 ---
 ## Kalbos nustatymas {#setting-your-language}
 

@@ -6,7 +6,6 @@ draft: false
 categories: [Diagnosis, RFID Scan]
 description: >
   Check the range of your RFID scanner or show the reading protocol and the numbers stored on unknown transponders.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

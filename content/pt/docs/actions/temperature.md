@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Categories: [Ações]
 tags: [Ações, febre, temperatura]
-translationKey: actions/temperature
 ---
 
 ## Medir febre {#measure-fever}

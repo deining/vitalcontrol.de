@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Toiminnot]
 tagit: [Toiminnot, Eläin historia]
-translationKey: actions/animalshistory
 ---
 
 ## Eläin historia {#animal-history}

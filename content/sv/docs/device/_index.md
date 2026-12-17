@@ -2,7 +2,6 @@
 title: Enhet
 linkTitle: Enhet
 description: Enhets- och processinställningar för din VitalControl-enhet
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

@@ -9,7 +9,6 @@ description: >
  Visualizza informazioni importanti sulla tua mandria.
 categorie: [Mandria]
 etichette: [Mandria, Temperatura, Peso, Valutazione, Dati degli animali]
-translationKey: herd
 ---
 ## Mandria {#herd}
 

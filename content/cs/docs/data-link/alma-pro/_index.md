@@ -7,5 +7,4 @@ description: >
   Importujte všechna zvířata z krmítka do zařízení VitalControl a přeneste zaznamenané teploty, hmotnosti a hodnocení zvířat do krmítka.
 weight: 20
 kategorie: [Alma Pro]
-translationKey: alma-pro
 ---

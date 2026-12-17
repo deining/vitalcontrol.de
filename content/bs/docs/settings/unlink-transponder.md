@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Postavke]
 Tags: [Postavke, Transponder, IDŽivotinje]
-translationKey: settings/unlink-transponder
 ---
 ## Odspoji Transponder {#unlink-transponder}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorie: [Evaluation]
 etichette: [Evaluation, Mortality]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Suggerimento" %}}
 Non puoi utilizzare filtri animali nell'analisi del tasso di perdita. Le perdite di vitelli ti vengono automaticamente visualizzate.

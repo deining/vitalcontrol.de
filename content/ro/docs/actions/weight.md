@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Acțiuni]
 etichete: [Acțiuni, greutate]
-translationKey: actions/weight
 ---
 
 ## Înregistrare greutate {#record-weight}

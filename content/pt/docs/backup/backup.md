@@ -7,7 +7,6 @@ description: >
   Por meio de um backup de dados, é criado um arquivo de backup que contém todos os dados armazenados no dispositivo VitalControl.
 categories: [Backup de dados]
 tags: [arquivo de backup, pen drive USB]
-translationKey: backup
 ---
 {{% usb-drive/en "Para realizar um backup de dados do seu dispositivo," %}}
 

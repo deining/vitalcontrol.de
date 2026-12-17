@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Πώς να εγκαταστήσετε το λογισμικό VCSynchronizer στον υπολογιστή σας με Windows
-translationKey: vcsynchronizer/installation  
 ---
 1. Κατεβάστε το [αρχείο εγκατάστασης](/download/SetupVitalControlSynchronizer.exe) για το λογισμικό VC Synchronizer.
 

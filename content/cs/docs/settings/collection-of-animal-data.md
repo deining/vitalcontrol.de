@@ -9,7 +9,6 @@ description: >
  Ukládání relevantních nastavení pro sběr dat o zvířatech
 kategorie: [nastavení]
 štítky: [nastavení, získávání dat]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Přehled {#overview}

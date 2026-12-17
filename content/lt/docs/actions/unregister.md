@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Actions]
 Žymos: [Actions, Unregister]
-translationKey: actions/unregister
 ---
 {{% alert title="Įspėjimas" color="warning" %}}
 Kai tik ištrinsite gyvūno duomenų įrašą, jis nebebus prieinamas vertinimo tikslais! Jei išregistruojate gyvūną, bet norite, pavyzdžiui, vėliau vėl įvertinti gyvūno vystymąsi, turite išsaugoti gyvūno duomenų įrašą!

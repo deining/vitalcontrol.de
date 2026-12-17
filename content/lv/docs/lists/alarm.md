@@ -9,7 +9,6 @@ description: >
   Apskatiet savu trauksmes sarakstu.
 categories: [Saraksti]
 tags: [Saraksti, trauksme]
-translationKey: lists/alarm
 ---
 ## Trauksmes saraksts {#alarm-list}
 

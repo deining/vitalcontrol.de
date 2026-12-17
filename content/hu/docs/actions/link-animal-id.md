@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Országos állat azonosító]
 címkék: [Országos állat azonosító]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Figyelmeztetés" color="warning" %}}
 Ez a művelet alapértelmezés szerint nincs engedélyezve! Aktiválja ezt a [művelet beállítások](../settings/) leírása szerint.

@@ -9,7 +9,6 @@ description: >
  Mitme loomategevuse järjestikune sooritamine
 kategooriad: [Tegevuste ahel]
 sildid: [Tegevuste ahel, Tegevused]
-translationKey: action-chain
 ---
 ## Tegevuste ahel {#chain-of-actions}
 

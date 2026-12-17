@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Συσκευή, Εξαγωγή Δεδομένων]
 ετικέτες: [Συσκευή, Εξαγωγή Δεδομένων]
-translationKey: device/save-data
 no_list: true
 maphilight: true
 ---

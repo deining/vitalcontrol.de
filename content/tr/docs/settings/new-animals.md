@@ -9,7 +9,6 @@ description: >
   Burada, çiftliğinizin gereksinimlerine göre yeni hayvanların kaydına ilişkin fabrika ayarlarını ayarlayabilirsiniz.
 Kategoriler: [settings]
 Etiketler: [settings, Varsayılan değerler]
-translationKey: settings/new-animals
 ---
 ## Varsayılan değerleri ayarla {#set-default-values}
 ### Kaydedilen ağırlığı ayarla {#set-recorded-weights}

@@ -8,7 +8,6 @@ description: >
 kategóriák: [Adat exportálás]
 címkék: [export fájlok, hőmérsékletek, súlyok, értékelések]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Általános információk {#general-information}
 

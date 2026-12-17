@@ -9,7 +9,6 @@ description: >
  Itt megtekintheti az összes olyan állatot, amelyhez még nem rendeltek nemzeti állatazonosítót, és hozzárendelhet egy nemzeti állatazonosítót.
 kategóriák: [Új a farmon]
 címkék: [Új a farmon]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Nincs nemzeti állatazonosító hozzárendelve {#no-national-animal-id-assigned}
 

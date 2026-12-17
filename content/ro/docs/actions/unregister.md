@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Acțiuni]
 etichete: [Acțiuni, Dezregistrare]
-translationKey: actions/unregister
 ---
 {{% alert title="Avertisment" color="warning" %}}
 De îndată ce ștergeți înregistrarea datelor animalului, aceasta nu mai este disponibilă pentru evaluare! Dacă dezactivați un animal, dar doriți, de exemplu, să evaluați din nou dezvoltarea animalului ulterior, trebuie să păstrați înregistrarea datelor animalului!

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Değerlendirme]
 Etiketler: [Değerlendirme, Sıcaklık]
-translationKey: evaluation/temperature
 ---
 {{% alert title="İpucu" %}}
 Varsayılan ayarda, VitalControl'de depolanan tüm hayvanlar değerlendirmeye dahildir. Bir [filtre](../../filter/) kullanarak, değerlendirmeyi cihazınızdaki hayvanların bir alt kümesine, örneğin sadece erkek hayvanlara veya belirli bir maksimum yaşa kadar olan hayvanlara sınırlayabilirsiniz.

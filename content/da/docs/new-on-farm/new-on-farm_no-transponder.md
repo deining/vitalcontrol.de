@@ -9,7 +9,6 @@ description: >
   Her tildeler du en transponder til nye dyr uden en transponder.
 kategorier: [Ny på gården, transponder]
 tags: [Ny på gården, transponder]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Ny på gården, ingen transponder {#new-on-farm-no-transponder}
 

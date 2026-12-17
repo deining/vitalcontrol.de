@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Acțiuni, Lanț de Acțiuni]
 etichete: [Acțiuni, Lanț de acțiuni]
-translationKey: actions/settings
 ---
 ## Elemente de meniu {#menu-items}
 

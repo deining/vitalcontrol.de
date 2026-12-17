@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Nosusināt]
 tags: [Nosusināt]
-translationKey: actions/dry-cows
 ---
 
 ## Nosusināt {#dry-off}

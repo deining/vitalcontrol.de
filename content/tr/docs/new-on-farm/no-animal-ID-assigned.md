@@ -9,7 +9,6 @@ description: >
  Burada henüz ulusal hayvan kimliği atanmamış tüm hayvanları görebilir ve ulusal hayvan kimliği atayabilirsiniz.
 Kategoriler: [Çiftlikte Yeni]
 Etiketler: [Çiftlikte Yeni]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Ulusal hayvan kimliği atanmadı {#no-national-animal-id-assigned}
 

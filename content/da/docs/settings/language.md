@@ -8,7 +8,6 @@ description: >
   Indstil og gem permanent sproget for brugergrænsefladen på din VitalControl-enhed.
 kategorier: [Indstillinger]
 tags: [Indstillinger, Sprog]
-translationKey: settings/language
 ---
 ## Indstilling af dit sprog {#setting-your-language}
 

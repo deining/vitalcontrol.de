@@ -8,7 +8,6 @@ description: >
 categories: [Izvoz podataka]
 tags: [izvozne datoteke, temperature, težine, ocjene]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Opće informacije {#general-information}
 

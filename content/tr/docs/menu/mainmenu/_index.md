@@ -1,7 +1,6 @@
 ---
 title: Ana menü
 linkTitle: Ana menü
-translationKey: mainmenu
 weight: 130
 no_list: true
 maphilight: true

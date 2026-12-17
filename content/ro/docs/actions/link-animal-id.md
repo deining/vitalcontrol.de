@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [National animal ID]
 etichete: [National animal ID]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Warning" color="warning" %}}
 Această acțiune nu este activată implicit! Activați aceasta așa cum este descris în [setările acțiunii](../settings/).

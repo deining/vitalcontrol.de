@@ -6,7 +6,6 @@ draft: false
 kategooriad: [Diagnostika, RFID skaneerimine]
 description: >
   Kontrollige oma RFID-skanneri ulatust või näidake tundmatute transponderite lugemisprotokolli ja salvestatud numbreid.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

@@ -9,7 +9,6 @@ description: >
  Vaata olulist informatsiooni üksikute loomade kohta.
 kategooriad: [Loom]
 Sildid: [Loom, Temperatuur, Kõrgus, Looma andmed]
-translationKey: animal/animal
 ---
 ## Loom {#animal}
 

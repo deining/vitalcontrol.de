@@ -6,7 +6,6 @@ draft: false
 kategorie: [Diagnosis, RFID Scan]
 description: >
   Sprawdź zasięg swojego skanera RFID lub wyświetl protokół odczytu i numery zapisane na nieznanych transponderach.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

@@ -8,7 +8,6 @@ description: >
 κατηγορίες: [Εξαγωγή δεδομένων]
 ετικέτες: [εξαγόμενα αρχεία, θερμοκρασίες, βάρη, αξιολογήσεις]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Γενικές πληροφορίες {#general-information}
 

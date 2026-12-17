@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Dejanja]
 tags: [Dejanja, Zgodovina živali]
-translationKey: actions/animalshistory
 ---
 
 ## Zgodovina živali {#animal-history}

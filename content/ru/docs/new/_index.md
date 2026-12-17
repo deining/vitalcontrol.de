@@ -2,7 +2,6 @@
 title: Регистрация отелов и приобретенных животных
 linkTitle: Новое
 description: Как зарегистрировать новых животных на устройстве VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

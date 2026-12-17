@@ -8,7 +8,6 @@ description: >
   Stel de taal van de gebruikersinterface op uw VitalControl-apparaat in en sla deze permanent op.
 categorieën: [Instellingen]
 tags: [Instellingen, Taal]
-translationKey: settings/language
 ---
 ## Uw taal instellen {#setting-your-language}
 

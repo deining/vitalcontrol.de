@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [settings]
 tagi: [settings, Maksymalny wiek, maksymalny wiek zakupionych cieląt, Przypisanie ID zwierzęcia]
-translationKey: settings/link-transponder
 ---
 ## Ustaw maksymalny wiek zakupionych cieląt {#set-maximum-age-of-purchased-calves}
 Aby ustawić `{{<T "MaxAgeNewOnFarm" >}}` na swoim urządzeniu, postępuj w następujący sposób.

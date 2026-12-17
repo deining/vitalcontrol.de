@@ -7,7 +7,6 @@ description: >
   Εξαγωγή αρχείων δεδομένων CSV που περιέχουν δεδομένα ζώων και τιμές μετρήσεων αποθηκευμένα στη συσκευή VitalControl σε USB flash drive.
 κατηγορίες: [Εξαγωγή δεδομένων]
 ετικέτες: [Αρχεία CSV, USB flash drive]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/el "Για να πραγματοποιήσετε εξαγωγή των δεδομένων της συσκευής σας," %}}
 

@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Vyvolání informací o dodavateli
-translationKey: device/info/about
 ---
 ## Vyvolání menu "O aplikaci" {#call-up-menu-about}
  

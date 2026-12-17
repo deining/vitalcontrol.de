@@ -6,7 +6,6 @@ draft: false
 luokat: [Diagnostiikka, RFID-skannaus]
 description: >
   Tarkista RFID-skannerisi kantama tai näytä lukuprotokolla ja tuntemattomien transponderien tallennetut numerot.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

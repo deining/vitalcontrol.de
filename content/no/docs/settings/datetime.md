@@ -9,7 +9,6 @@ description: >
   Her setter du dato og klokkeslett.
 categories: [Innstillinger]
 tags: [Innstillinger, Dato & Tid]
-translationKey: settings/datetime
 ---
 ## For å sette datoen {#to-set-the-date}
 {{% alert title="Advarsel" color="warning" %}}

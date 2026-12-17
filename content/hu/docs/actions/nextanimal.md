@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Akciók]
 címkék: [Akciók]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Következő állat {#next-animal}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Kuivatamine]
 Sildid: [Kuivatamine]
-translationKey: actions/dry-cows
 ---
 
 ## Kuivatamine {#dry-off}

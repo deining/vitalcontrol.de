@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Ενέργειες]
 ετικέτες: [Ενέργειες, animal-loss]
-translationKey: actions/animal-loss
 ---
 
 ## Απώλεια ζώου {#animal-loss}

@@ -9,7 +9,6 @@ description: >
   Näyttää VitalControl-laitteen interaktiivisen valikkopuun.
 luokat: [Menu]
 tagit: [Päävalikko, Toiminnot]
-translationKey: menu-tree
 no_list: true
 ---
 

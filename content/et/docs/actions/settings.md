@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Tegevused, Tegevuste jada]
 Sildid: [Tegevused, Tegevuste jada]
-translationKey: actions/settings
 ---
 ## Menüüelemendid {#menu-items}
 

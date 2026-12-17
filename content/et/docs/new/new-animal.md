@@ -9,7 +9,6 @@ description: >
   Kuidas registreerida uut looma kasutades VitalControl seadet.
 kategooriad: [Uus loom]
 Sildid: [Loomade registreerimine]
-translationKey: new/animal
 ---
 ## Loo uus loom {#create-a-new-animal}
 

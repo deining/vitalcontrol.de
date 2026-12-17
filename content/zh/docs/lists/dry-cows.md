@@ -9,7 +9,6 @@ description: >
  查看您的乾奶牛清單。
 categories: [清單]
 tags: [清單, 乾奶牛]
-translationKey: lists/dry-cows
 ---
 ## 乾奶牛清單 {#dry-cows-list}
 

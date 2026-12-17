@@ -9,7 +9,6 @@ description: >
  Vaata oma põhikarja loendit.
 kategooriad: [Loendid]
 Sildid: [Loendid, põhikari]
-translationKey: lists/dry-cows
 ---
 ## Põhikarja loend {#dry-cows-list}
 

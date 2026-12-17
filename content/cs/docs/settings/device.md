@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [settings]
 štítky: [settings, device]
-translationKey: settings/device
 ---
 ## Vypnutí zařízení po {#shutdown-device-after}
 Chcete-li nastavit dobu nečinnosti, po které se zařízení vypne, postupujte následovně.

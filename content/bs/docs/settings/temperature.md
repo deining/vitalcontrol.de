@@ -9,7 +9,6 @@ description: >
  Postavite postavke temperature za primjenu vašeg VitalControl uređaja
 categories: [settings]
 tags: [settings, temperature, threshold, anus spotlight]
-translationKey: settings/temperature
 ---
 ## Postavite pragove i temperaturne opsege {#set-the-threshold--temperature-ranges}
 {{% alert title = "Savjet" %}}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Transponder]
 Taggar: [Transponder]
-translationKey: actions/transponder-unlink
 ---
 {{% alert title="Varning" color="warning" %}}
 Denna åtgärd är inte aktiverad som standard! Aktivera detta som beskrivs i [åtgärdsinställning](../settings/).

@@ -9,7 +9,6 @@ description: >
   Użyj skanera kodów kreskowych, aby zarejestrować różne zwierzęta.
 kategorie: [Rejestracja masowa]
 tagi: [Rejestracja masowa]
-translationKey: new/bulk-recording
 ---
 ## Rejestracja masowa {#bulk-recording}
 

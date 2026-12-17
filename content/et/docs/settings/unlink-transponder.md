@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Settings]
 Sildid: [Settings, Transponder, AnimalID]
-translationKey: settings/unlink-transponder
 ---
 ## Eemalda transponder {#unlink-transponder}
 

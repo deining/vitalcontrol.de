@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Kā instalēt VCSynchronizer programmatūru uz jūsu Windows datora
-translationKey: vcsynchronizer/installation  
 ---
 1. Lejupielādējiet [instalācijas failu](/download/SetupVitalControlSynchronizer.exe) VC Synchronizer programmatūrai.
 

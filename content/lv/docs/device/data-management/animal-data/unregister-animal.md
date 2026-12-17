@@ -8,7 +8,6 @@ description: >
  Dzīvnieku reģistrācijas atcelšana no jūsu VitalControl.
 Kategorien: [Dzīvnieku dati]
 Tags: [Dzīvnieku dati, Reģistrācijas atcelšana]
-translationKey: device/unregister-animals
 ---
 ## Dzīvnieka reģistrācijas atcelšana {#unregister-animals}
 

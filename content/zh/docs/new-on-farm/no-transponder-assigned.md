@@ -9,7 +9,6 @@ description: >
  在這裡，您可以查看尚未分配晶片的所有動物，並為它們分配晶片。
 categories: [新到農場, 國家動物識別碼]
 tags: [新到農場, 國家動物識別碼]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## 未分配晶片 {#no-transponder-assigned}
 

@@ -6,7 +6,6 @@ draft: false
 weight: 60
 description: >
   Lataa uusin laiteohjelmiston versio ja asenna se VitalControl-laitteeseesi.
-translationKey: firmware
 ---
 #### VitalControl versio {{% version/firmware component="gui" %}}
 

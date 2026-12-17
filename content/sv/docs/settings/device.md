@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [settings]
 Taggar: [settings, device]
-translationKey: settings/device
 ---
 ## Stäng av enheten efter {#shutdown-device-after}
 För att ställa in perioden av inaktivitet tills enheten stängs av, gör följande.

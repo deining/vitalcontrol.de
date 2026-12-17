@@ -9,7 +9,6 @@ description: >
   Aici, setați data și ora.
 categorii: [Setări]
 etichete: [Setări, Data & Ora]
-translationKey: settings/datetime
 ---
 ## Pentru a seta data {#to-set-the-date}
 {{% alert title="Avertisment" color="warning" %}}

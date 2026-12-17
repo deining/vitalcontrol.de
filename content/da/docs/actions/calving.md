@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Kælvning]
 tags: [Kælvning]
-translationKey: actions/calving
 ---
 {{% alert title="Hint" %}}
 Denne funktion vises kun for køer, men ikke for kalve eller lam.

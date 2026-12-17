@@ -2,7 +2,6 @@
 title: Registrering af kælvninger og købte dyr
 linkTitle: Ny
 description: Sådan registrerer du nye dyr på VitalControl-enheden.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

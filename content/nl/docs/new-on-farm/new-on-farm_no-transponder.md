@@ -9,7 +9,6 @@ description: >
   Hier wijs je een transponder toe aan nieuwe dieren zonder transponder.
 categorieën: [Nieuw op bedrijf, transponder]
 tags: [Nieuw op bedrijf, transponder]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Nieuw op bedrijf, geen transponder {#new-on-farm-no-transponder}
 

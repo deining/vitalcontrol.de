@@ -9,7 +9,6 @@ description: >
  Here you select units for temperature and mass.
 categories: [settings]
 tags: [settings, units]
-translationKey: settings/units
 ---
 ## Set temperature unit {#set-temperature-unit}
 

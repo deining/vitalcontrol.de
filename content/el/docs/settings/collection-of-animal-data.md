@@ -9,7 +9,6 @@ description: >
  Αποθήκευση σχετικών ρυθμίσεων για τη συλλογή δεδομένων ζώων
 κατηγορίες: [settings]
 ετικέτες: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Επισκόπηση {#overview}

@@ -8,7 +8,6 @@ description: >
   Ustaw i trwale zapisz język interfejsu użytkownika na swoim urządzeniu VitalControl.
 kategorie: [Ustawienia]
 tagi: [Ustawienia, Język]
-translationKey: settings/language
 ---
 ## Ustawianie języka {#setting-your-language}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Utvärdering]
 Taggar: [Utvärdering, vikt]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="Tips" %}}

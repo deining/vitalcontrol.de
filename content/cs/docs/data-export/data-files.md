@@ -8,7 +8,6 @@ description: >
 kategorie: [Export dat]
 štítky: [exportní soubory, teploty, hmotnosti, hodnocení]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Obecné informace {#general-information}
 

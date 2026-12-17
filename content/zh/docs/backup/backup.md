@@ -7,7 +7,6 @@ description: >
   通過資料備份，會創建一個備份檔案，其中包含存儲在 VitalControl 設備上的所有資料。
 categories: [資料備份]
 tags: [備份檔案, USB 隨身碟]
-translationKey: backup
 ---
 {{% usb-drive/zh "為了對您的設備進行資料備份，" %}}
 

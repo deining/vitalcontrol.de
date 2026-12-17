@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Ações]
 tags: [Ações, em observação]
-translationKey: actions/on-watch
 ---
 
 ## Em observação {#on-watch}
@@ -41,7 +40,6 @@ Se esta ação não estiver disponível, provavelmente a ação foi desativada! 
 
 ```markdown
 ---
-translationKey: "GettingStarted"
 slug: "/getting-started"
 ---
 

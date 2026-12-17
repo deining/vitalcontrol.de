@@ -6,7 +6,6 @@ weight: 15
 description: >
  VitalControl cihazından hayvan verilerini ve ölçüm değerlerini çeşitli CSV dosyalarına aktarın
 Kategoriler: [Veri aktarımı]
-translationKey: farmPC
 ---
 VitalControl'dan bilgisayarınızın bir kütle depolama cihazına veri aktarmak için aşağıdaki adımları izleyin:
 

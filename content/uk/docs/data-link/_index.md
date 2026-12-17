@@ -6,5 +6,4 @@ description: >
   Існує кілька варіантів підключення пристрою VitalControl для ефективного обміну даними з іншими апаратними та програмними рішеннями.
 draft: false
 weight: 20
-translationKey: data-link
 ---

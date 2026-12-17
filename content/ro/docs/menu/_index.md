@@ -9,7 +9,6 @@ description: >
   Afișează arborele de meniu interactiv al dispozitivului VitalControl.
 categorii: [Meniu]
 etichete: [Meniu principal, Acțiuni]
-translationKey: menu-tree
 no_list: true
 ---
 

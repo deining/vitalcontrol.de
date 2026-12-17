@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [asetukset]
 tagit: [asetukset, laite]
-translationKey: settings/device
 ---
 ## Sammuta laite tämän jälkeen {#shutdown-device-after}
 Asettaaksesi ajanjakson, jonka jälkeen laite kytkeytyy pois päältä toimettomuuden jälkeen, toimi seuraavasti.

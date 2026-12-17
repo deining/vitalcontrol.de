@@ -2,7 +2,6 @@
 title: Novo na farmi
 linkTitle: Novo na farmi
 description: Upravljajte svojim novim životinjama.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

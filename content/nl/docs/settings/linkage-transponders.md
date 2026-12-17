@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorieën: [instellingen]
 tags: [instellingen, Maximale leeftijd, maximale leeftijd gekochte kalveren, Toewijzing dier-ID]
-translationKey: settings/link-transponder
 ---
 ## Stel Maximale leeftijd moederdier op nieuw bedrijf in {#set-maximum-age-of-purchased-calves}
 Om de `Maximale leeftijd moederdier op nieuw bedrijf` in te stellen op uw apparaat, ga als volgt te werk.

@@ -7,5 +7,4 @@ description: >
   Salvesta temperatuure, kaalusid ja terviseandmeid hõlpsalt VitalControl seadmega ning impordi salvestatud andmed *Herde* tarkvarasse.
 weight: 30
 kategooriad: [DSP Herde]
-translationKey: DSPherde
 ---

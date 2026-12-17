@@ -9,7 +9,6 @@ description: >
  Δείτε τη λίστα δράσεων σας.
 κατηγορίες: [Λίστες]
 ετικέτες: [Λίστες, Δράση]
-translationKey: lists/action
 ---
 ## Λίστα Δράσεων {#action-list}
 

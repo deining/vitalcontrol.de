@@ -7,7 +7,6 @@ description: >
   Izvoz CSV datoteka koje sadrže podatke o životinjama i vrijednosti mjerenja pohranjenih na uređaju VitalControl na USB flash disk.
 categories: [Izvoz podataka]
 tags: [CSV datoteke, USB flash disk]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/en "Da biste izvršili izvoz podataka sa svog uređaja," %}}
 

@@ -6,5 +6,4 @@ description: >
   Съществуват няколко възможности за свързване на устройството VitalControl за ефективен обмен на данни с други хардуерни и софтуерни решения.
 draft: false
 weight: 20
-translationKey: data-link
 ---

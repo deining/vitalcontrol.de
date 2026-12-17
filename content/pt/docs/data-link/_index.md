@@ -6,5 +6,4 @@ description: >
   Existem várias opções de acoplamento para o dispositivo VitalControl para troca eficiente de dados com outras soluções de hardware e software.
 draft: false
 weight: 20
-translationKey: data-link
 ---

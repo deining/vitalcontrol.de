@@ -8,7 +8,6 @@ description: >
 categories: [Exportação de dados]
 tags: [arquivos de exportação, temperaturas, pesos, avaliações]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Informações gerais {#general-information}
 

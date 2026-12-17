@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Eszköz]
 címkék: [Eszköz]
-translationKey: device/temperature-measurement
 ---
 ## Hőmérséklet mérés tesztelése {#test-temperature-measurement}
 

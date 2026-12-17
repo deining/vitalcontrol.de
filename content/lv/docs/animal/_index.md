@@ -9,7 +9,6 @@ description: >
  Skatīt svarīgu informāciju, kas saistīta ar atsevišķiem dzīvniekiem.
 Categories: [Dzīvnieks]
 tags: [Dzīvnieks, Temperatūra, Augstums, Dzīvnieku dati]
-translationKey: animal/animal
 ---
 ## Dzīvnieks {#animal}
 

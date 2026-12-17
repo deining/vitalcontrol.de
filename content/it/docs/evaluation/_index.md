@@ -2,7 +2,6 @@
 title: Valutazione
 linkTitle: Valutazione
 description: Valuta i tuoi dati memorizzati.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

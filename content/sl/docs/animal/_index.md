@@ -9,7 +9,6 @@ description: >
  Oglejte si pomembne informacije, povezane s posameznimi živalmi.
 Categories: [Žival]
 tags: [Žival, Temperatura, Višina, Podatki o živalih]
-translationKey: animal/animal
 ---
 ## Žival {#animal}
 

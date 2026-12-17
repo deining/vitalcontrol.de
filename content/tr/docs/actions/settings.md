@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Eylemler, Eylem Zinciri]
 Etiketler: [Eylemler, Eylem zinciri]
-translationKey: actions/settings
 ---
 ## Menü öğeleri {#menu-items}
 

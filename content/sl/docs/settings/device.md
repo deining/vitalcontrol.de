@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [nastavitve]
 tags: [nastavitve, naprava]
-translationKey: settings/device
 ---
 ## Izklop naprave po {#shutdown-device-after}
 Za nastavitev obdobja neaktivnosti, po katerem se naprava izklopi, sledite naslednjim korakom.

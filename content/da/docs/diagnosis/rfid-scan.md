@@ -6,7 +6,6 @@ draft: false
 kategorier: [Diagnosis, RFID Scan]
 description: >
   Tjek rækkevidden af din RFID-scanner eller vis læseprotokollen og numrene gemt på ukendte transpondere.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

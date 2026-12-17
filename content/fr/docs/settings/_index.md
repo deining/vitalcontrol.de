@@ -5,7 +5,6 @@ date: 2023-07-26
 description: >
   Paramètres de l'appareil et du processus pour votre appareil VitalControl
 weight: 70
-translationKey: settings
 no_list: true
 maphilight: true
 ---

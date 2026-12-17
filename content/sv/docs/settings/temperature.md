@@ -9,7 +9,6 @@ description: >
  Ställ in temperaturinställningarna för din VitalControl-enhet
 Kategorier: [settings]
 Taggar: [settings, temperature, threshold, anus spotlight]
-translationKey: settings/temperature
 ---
 ## Ställ in tröskel- och temperaturområden {#set-the-threshold--temperature-ranges}
 {{% alert title = "Hint" %}}

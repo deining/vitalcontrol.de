@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Akcije]
 tags: [Akcije, Ocjenjivanje]
-translationKey: actions/animal-rating
 ---
 
 ## Ocijenite svoje životinje {#rate-your-animals}

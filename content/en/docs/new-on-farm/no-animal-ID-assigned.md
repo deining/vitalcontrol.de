@@ -9,7 +9,6 @@ description: >
  Here you can view all animals that have not yet been assigned an national animal ID and assign an national animal ID.
 categories: [New on farm]
 tags: [New on farm]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## No national animal ID assigned {#no-national-animal-id-assigned}
 

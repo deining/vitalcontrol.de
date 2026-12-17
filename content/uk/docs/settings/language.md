@@ -8,7 +8,6 @@ description: >
   Встановіть та збережіть мову інтерфейсу користувача на вашому пристрої VitalControl.
 categories: [Налаштування]
 tags: [Налаштування, Мова]
-translationKey: settings/language
 ---
 ## Встановлення мови {#setting-your-language}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Procjena]
 tags: [Procjena, Smrtnost]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Savjet" %}}
 Ne možete koristiti filtre za životinje unutar analize stope gubitka. Gubici teladi automatski se prikazuju.

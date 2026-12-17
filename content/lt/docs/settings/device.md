@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [settings]
 Žymos: [settings, device]
-translationKey: settings/device
 ---
 ## Išjungti įrenginį po {#shutdown-device-after}
 Norėdami nustatyti neaktyvumo laikotarpį, po kurio įrenginys bus išjungtas, atlikite šiuos veiksmus.

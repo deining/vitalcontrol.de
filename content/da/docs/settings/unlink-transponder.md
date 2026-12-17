@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Indstillinger]
 Tags: [Indstillinger, Transponder, DyreID]
-translationKey: settings/unlink-transponder
 ---
 ## Fjern Transponder {#unlink-transponder}
 

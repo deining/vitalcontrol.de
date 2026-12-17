@@ -8,7 +8,6 @@ description: >
   Sjekk enhetsdriverne dine, oppdater fastvaren din og utfør en rekkeviddetest
 categories: [Device]
 tags: [Device]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Actions]
 Žymos: [Actions]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Kitas gyvūnas {#next-animal}

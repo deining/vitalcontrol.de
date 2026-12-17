@@ -7,7 +7,6 @@ description: >
   VitalControl cihazında depolanan hayvanları otomatik yemlikte kayıtlı hayvanlarla senkronize edin ve VitalControl cihazıyla kaydedilen ölçüm değerlerini değerlendirme amaçlı ve daha iyi görselleştirme için yemliğe aktarın.
 weight: 20
 categories: [Veri değişimi, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/tr
 ---

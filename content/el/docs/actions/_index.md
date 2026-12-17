@@ -3,7 +3,6 @@ title: Εκτέλεση ενεργειών στο ζώο
 linkTitle: Ενέργειες
 description: Εκτελέστε διάφορες ενέργειες στα ζώα.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

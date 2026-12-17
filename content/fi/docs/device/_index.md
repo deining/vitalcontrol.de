@@ -2,7 +2,6 @@
 title: Laite
 linkTitle: Laite
 description: Laitteen ja prosessin asetukset VitalControl-laitteellesi
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

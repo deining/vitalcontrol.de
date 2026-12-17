@@ -9,7 +9,6 @@ description: >
   Tutustu hälytyslistaasi.
 luokat: [Listat]
 tagit: [Listat, hälytys]
-translationKey: lists/alarm
 ---
 ## Hälytyslista {#alarm-list}
 

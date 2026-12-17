@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Transponder]
 tags: [Transponder]
-translationKey: actions/transponder
 ---
 {{% alert title="Warning" color="warning" %}}
 This action is not enabled by default! Activate this as described in [action settings](../settings/).

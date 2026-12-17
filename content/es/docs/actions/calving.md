@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorías: [Parto]
 etiquetas: [Parto]
-translationKey: actions/calving
 ---
 {{% alert title="Consejo" %}}
 Esta función solo se muestra para vacas, pero no para terneros ni corderos.

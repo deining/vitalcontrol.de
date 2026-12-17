@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Novērtēšana]
 tags: [Novērtēšana, Temperatūra]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Padoms" %}}
 Pēc noklusējuma iestatījuma, visi dzīvnieki, kas saglabāti VitalControl, tiek iekļauti novērtējumā. Izmantojot [filtru](../../filter/), jūs varat ierobežot novērtējumu uz ierīcē esošo dzīvnieku apakškopu, piemēram, tikai uz vīriešu dzimuma dzīvniekiem vai uz dzīvniekiem līdz noteiktam maksimālajam vecumam.

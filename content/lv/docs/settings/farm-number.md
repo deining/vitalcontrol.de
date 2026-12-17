@@ -7,7 +7,6 @@ categories: [Iestatījumi]
 tags: [Iestatījumi, Saimniecības numurs]
 description: >
   Pastāvīgi saglabājiet savu oficiālo divpadsmit ciparu nacionālo saimniecības ID uz VitalControl ierīces.
-translationKey: settings/farm-number
 ---
 {{< alert title="Uzmanību" >}}
 Saimniecības numura ievadīšana pašlaik ir aktuāla tikai Vācijas lauksaimniekiem. Lauksaimnieki no citām valstīm pašlaik **ne** gūst labumu no saimniecības ID ievadīšanas. Tas var mainīties ar nākotnes [programmatūras versijām]({{< relref "../firmware/versions/" >}}) VitalControl ierīcē.

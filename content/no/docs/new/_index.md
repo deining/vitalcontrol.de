@@ -2,7 +2,6 @@
 title: Registrering av kalvinger og kjøpte dyr
 linkTitle: Ny
 description: Hvordan registrere nye dyr på VitalControl-enheten.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

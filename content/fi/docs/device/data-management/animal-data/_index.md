@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Laite, Tietojen vienti]
 tagit: [Laite, Tietojen vienti]
-translationKey: device/animal-data
 no_list: true
 maphilight: true
 ---

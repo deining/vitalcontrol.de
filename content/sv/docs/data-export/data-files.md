@@ -8,7 +8,6 @@ description: >
 Kategorier: [Dataexport]
 Taggar: [exportfiler, temperaturer, vikter, betyg]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Allmän information {#general-information}
 

@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Via en dataåterställning kan hela datan från en VitalControl-enhet återställas på en annan enhet med hjälp av en säkerhetskopieringsfil.
-translationKey: restore
 ---
 {{% usb-drive/en "För att återställa en datakopia till din VitalControl-enhet," %}}
 

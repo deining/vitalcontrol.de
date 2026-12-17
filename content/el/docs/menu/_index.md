@@ -9,7 +9,6 @@ description: >
   Εμφανίζει το διαδραστικό δέντρο μενού της συσκευής VitalControl.
 κατηγορίες: [Μενού]
 ετικέτες: [Κύριο μενού, Ενέργειες]
-translationKey: menu-tree
 no_list: true
 ---
 

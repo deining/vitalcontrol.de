@@ -9,7 +9,6 @@ description: >
  Sürünüz hakkında önemli bilgileri görüntüleyin.
 Kategoriler: [Sürü]
 Etiketler: [Sürü, Sıcaklık, Ağırlık, Derecelendirme, Hayvan verileri]
-translationKey: herd
 ---
 ## Sürü {#herd}
 

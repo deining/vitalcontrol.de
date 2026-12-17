@@ -7,7 +7,6 @@ description: >
   Synchronizujte zvířata uložená na zařízení VitalControl se zvířaty registrovanými na automatickém krmítku a přeneste naměřené hodnoty zaznamenané zařízením VitalControl do krmítka pro účely vyhodnocení a lepší vizualizace.
 weight: 20
 categories: [Výměna dat, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/cs
 ---

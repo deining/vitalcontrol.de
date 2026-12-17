@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Ocena]
 tagi: [Ocena, Ocena]
-translationKey: evaluation/rating
 ---
 {{% alert title="Wskazówka" %}}
 W domyślnym ustawieniu wszystkie zwierzęta przechowywane na VitalControl są uwzględnione w ocenie. Korzystając z [filtra](../../filter/) możesz ograniczyć ocenę do podzbioru zwierząt na swoim urządzeniu, np. tylko do samców lub do zwierząt do określonego maksymalnego wieku.

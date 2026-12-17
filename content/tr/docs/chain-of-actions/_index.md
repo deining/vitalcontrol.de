@@ -9,7 +9,6 @@ description: >
  Birden fazla hayvan eylemini ardışık olarak gerçekleştirin
 Kategoriler: [Eylem Zinciri]
 Etiketler: [Eylem Zinciri, Eylemler]
-translationKey: action-chain
 ---
 ## Eylem Zinciri {#chain-of-actions}
 

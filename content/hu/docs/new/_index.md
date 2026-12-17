@@ -2,7 +2,6 @@
 title: Ellések és vásárolt állatok regisztrációja
 linkTitle: Új
 description: Hogyan regisztráljunk új állatokat a VitalControl eszközön.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

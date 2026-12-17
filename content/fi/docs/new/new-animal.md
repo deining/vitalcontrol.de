@@ -9,7 +9,6 @@ description: >
   Kuinka rekisteröidä uusi eläin käyttäen VitalControl-laitetta.
 luokat: [Uusi eläin]
 tagit: [Rekisteröi eläimiä]
-translationKey: new/animal
 ---
 ## Luo uusi eläin {#create-a-new-animal}
 

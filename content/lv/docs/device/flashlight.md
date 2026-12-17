@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Ierīce]
 tags: [Ierīce]
-translationKey: device/flashlight
 ---
 ## Aktivizēt un deaktivizēt gaismu {#activate-and-deactivate-light}
 

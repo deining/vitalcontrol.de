@@ -9,7 +9,6 @@ description: >
   A VitalControl eszköz interaktív menüfáját mutatja.
 kategóriák: [Menü]
 címkék: [Főmenü, Műveletek]
-translationKey: menu-tree
 no_list: true
 ---
 

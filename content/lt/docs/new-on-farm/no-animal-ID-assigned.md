@@ -9,7 +9,6 @@ description: >
  Čia galite peržiūrėti visus gyvūnus, kuriems dar nebuvo priskirtas nacionalinis gyvūno ID, ir priskirti nacionalinį gyvūno ID.
 kategorijos: [Naujas ūkyje]
 Žymos: [Naujas ūkyje]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Nėra priskirto nacionalinio gyvūno ID {#no-national-animal-id-assigned}
 

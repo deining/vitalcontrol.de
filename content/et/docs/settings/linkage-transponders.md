@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [settings]
 Sildid: [settings, Maximum age, maximum age of purchased calves, Assignment animal ID]
-translationKey: settings/link-transponder
 ---
 ## Määra ostetud vasikate maksimaalne vanus {#set-maximum-age-of-purchased-calves}
 Oma seadmel `{{<T "MaxAgeNewOnFarm" >}}` määramiseks toimi järgnevalt.

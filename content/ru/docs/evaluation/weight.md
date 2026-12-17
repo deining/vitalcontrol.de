@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Оценка]
 теги: [Оценка, вес]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="Подсказка" %}}

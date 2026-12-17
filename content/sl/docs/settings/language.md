@@ -8,7 +8,6 @@ description: >
   Nastavite in trajno shranite jezik uporabniškega vmesnika na vaši napravi VitalControl.
 categories: [Nastavitve]
 tags: [Nastavitve, Jezik]
-translationKey: settings/language
 ---
 ## Nastavitev jezika {#setting-your-language}
 

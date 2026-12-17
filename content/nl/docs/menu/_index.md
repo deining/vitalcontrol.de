@@ -9,7 +9,6 @@ description: >
   Toont de interactieve menuboom van het VitalControl-apparaat.
 categorieën: [Menu]
 tags: [Hoofdmenu, Acties]
-translationKey: menu-tree
 no_list: true
 ---
 

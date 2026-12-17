@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [settings]
 теги: [settings, Максимальный возраст, максимальный возраст купленных телят, Присвоение ID животного]
-translationKey: settings/link-transponder
 ---
 ## Установка максимального возраста купленных телят {#set-maximum-age-of-purchased-calves}
 Чтобы установить `{{<T "MaxAgeNewOnFarm" >}}` на вашем устройстве, выполните следующие шаги.

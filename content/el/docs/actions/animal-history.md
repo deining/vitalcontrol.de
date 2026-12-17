@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Ενέργειες]
 ετικέτες: [Ενέργειες, Ιστορικό Ζώου]
-translationKey: actions/animalshistory
 ---
 
 ## Ιστορικό Ζώου {#animal-history}

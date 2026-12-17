@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [settings]
 Taggar: [settings, Maximal ålder, maximal ålder för inköpta kalvar, Tilldelning djur-ID]
-translationKey: settings/link-transponder
 ---
 ## Ställ in maximal ålder för inköpta kalvar {#set-maximum-age-of-purchased-calves}
 För att ställa in `{{<T "MaxAgeNewOnFarm" >}}` på din enhet, gör följande.

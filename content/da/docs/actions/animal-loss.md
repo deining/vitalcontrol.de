@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Actions]
 tags: [Actions, animal-loss]
-translationKey: actions/animal-loss
 ---
 
 ## Dyretab {#animal-loss}

@@ -2,7 +2,6 @@
 title: 農場新動物
 linkTitle: 農場新動物
 description: 管理您的新動物。
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

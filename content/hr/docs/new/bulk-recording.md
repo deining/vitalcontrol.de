@@ -9,7 +9,6 @@ description: >
   Koristite skener barkoda za bilježenje raznih životinja.
 categories: [Masovno bilježenje]
 tags: [Masovno bilježenje]
-translationKey: new/bulk-recording
 ---
 ## Masovno bilježenje {#bulk-recording}
 

@@ -9,7 +9,6 @@ description: >
  Здесь вы выбираете единицы измерения для температуры и массы.
 категории: [settings]
 теги: [settings, units]
-translationKey: settings/units
 ---
 ## Установка единицы измерения температуры {#set-temperature-unit}
 

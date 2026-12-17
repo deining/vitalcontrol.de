@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Telitev]
 tags: [Telitev]
-translationKey: actions/calving
 ---
 {{% alert title="Namig" %}}
 Ta funkcija je prikazana samo za krave, ne pa za teleta ali jagnjeta.

@@ -6,5 +6,4 @@ weight: 50
 draft: false
 description: >
   Underhållsrelaterade ämnen och funktioner som är hjälpsamma för felsökning.
-translationKey: vcsynchronizer/maintenance  
 ---

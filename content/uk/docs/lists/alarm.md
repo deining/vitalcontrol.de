@@ -9,7 +9,6 @@ description: >
   Перегляньте свій список тривог.
 categories: [Списки]
 tags: [Списки, тривога]
-translationKey: lists/alarm
 ---
 ## Список тривог {#alarm-list}
 

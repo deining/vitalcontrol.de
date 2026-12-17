@@ -6,7 +6,6 @@ weight: 20
 description: >
   Przywracanie wartości domyślnych na urządzeniu VitalControl poprzez wykonanie resetu fabrycznego.
 kategorie: [Reset]
-translationKey: reset/factory
 ---
 ## Wykonywanie resetu fabrycznego {#performing-a-factory-reset}
 

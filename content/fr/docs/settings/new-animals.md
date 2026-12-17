@@ -9,7 +9,6 @@ description: >
   Ici, vous pouvez ajuster plusieurs normes préétablies concernant l'enregistrement de nouveaux animaux aux exigences de votre ferme.
 catégories: [paramètres]
 étiquettes: [paramètres, Valeurs par défaut]
-translationKey: settings/new-animals
 ---
 ## Définir les valeurs par défaut {#set-default-values}
 ### Définir le(s) poids enregistré(s) {#set-recorded-weights}

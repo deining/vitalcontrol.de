@@ -3,7 +3,6 @@ title: Verificarea componentelor hardware ale dispozitivului dvs. VitalControl
 linkTitle: Hardware
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Verificați componentele hardware ale dispozitivului dvs. VitalControl, mai ales dacă suspectați un defect hardware.
 categorii: [Diagnosis, Hardware]

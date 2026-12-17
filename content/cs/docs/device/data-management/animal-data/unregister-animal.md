@@ -8,7 +8,6 @@ description: >
  Odregistrujte zvířata z vašeho VitalControl.
 Kategorien: [Animaldata]
 štítky: [Animaldata, Unregister]
-translationKey: device/unregister-animals
 ---
 ## Odregistrovat zvířata {#unregister-animals}
  

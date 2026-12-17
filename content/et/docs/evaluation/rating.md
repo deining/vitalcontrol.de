@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Hindamine]
 Sildid: [Hindamine, Reiting]
-translationKey: evaluation/rating
 ---
 {{% alert title="Vihje" %}}
 Vaikimisi seadistuses on kõik VitalControl'is salvestatud loomad hindamisel arvesse võetud. Kasutades [filtrit](../../filter/) saate hindamist piirata seadme teatud loomade alamhulgaga, näiteks ainult isaste loomade või teatud maksimaalse vanuseni loomadega.

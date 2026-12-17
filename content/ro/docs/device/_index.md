@@ -2,7 +2,6 @@
 title: Device
 linkTitle: Device
 description: Setări de dispozitiv și proces pentru dispozitivul tău VitalControl
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

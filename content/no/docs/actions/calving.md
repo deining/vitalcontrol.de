@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Kalving]
 tags: [Kalving]
-translationKey: actions/calving
 ---
 {{% alert title="Hint" %}}
 Denne funksjonen vises kun for kyr, men ikke for kalver eller lam.

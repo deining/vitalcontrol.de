@@ -9,7 +9,6 @@ description: >
  Aici selectați unități pentru temperatură și masă.
 categorii: [settings]
 etichete: [settings, units]
-translationKey: settings/units
 ---
 ## Setează unitatea de temperatură {#set-temperature-unit}
 

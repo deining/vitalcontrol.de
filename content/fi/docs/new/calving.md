@@ -9,7 +9,6 @@ description: >
   Kuinka rekisteröidä uusi poikiminen käyttäen VitalControl-laitetta.
 luokat: [Calving]
 tagit: [Calving]
-translationKey: new/calving
 ---
 ## Rekisteröi poikiminen {#register-a-calving}
 

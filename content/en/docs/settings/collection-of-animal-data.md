@@ -9,7 +9,6 @@ description: >
  Storing relevant settings for animal data collection
 categories: [settings]
 tags: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Overview {#overview}

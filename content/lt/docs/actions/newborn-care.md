@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Veiksmai]
 Žymos: [Veiksmai, naujagimio priežiūra]
-translationKey: actions/newborn-care
 ---
 
 ## Naujagimio priežiūra

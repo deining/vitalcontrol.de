@@ -9,7 +9,6 @@ description: >
  Armazenando configurações relevantes para a coleta de dados de animais
 categories: [settings]
 tags: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Visão geral {#overview}

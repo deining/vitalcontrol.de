@@ -6,5 +6,4 @@ description: >
   Számos csatlakozási lehetőség létezik a VitalControl eszköz számára, hogy hatékony adatcserét biztosítson más hardver- és szoftvermegoldásokkal.
 draft: false
 weight: 20
-translationKey: data-link
 ---

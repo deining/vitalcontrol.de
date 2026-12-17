@@ -9,7 +9,6 @@ description: >
  儲存動物數據收集的相關設置
 categories: [settings]
 tags: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## 概述 {#overview}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [settings]
 Etiketler: [settings, device]
-translationKey: settings/device
 ---
 ## Cihazı kapatma süresi {#shutdown-device-after}
 Cihazın kapatılmadan önceki hareketsizlik süresini ayarlamak için aşağıdaki adımları izleyin.

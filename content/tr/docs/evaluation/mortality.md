@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Değerlendirme]
 Etiketler: [Değerlendirme, Ölüm Oranı]
-translationKey: evaluation/mortality
 ---
 {{% alert title="İpucu" %}}
 Kayıp oranı analizinde hayvan filtrelerini kullanamazsınız. Buzağı kayıpları otomatik olarak size gösterilir.

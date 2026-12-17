@@ -7,7 +7,6 @@ description: >
 date: 2023-07-26
 kategorier: [Filter]
 tags: [Filter]
-translationKey: filter
 ---
 ## Anvendelse af filtre {#applying-filters}
 

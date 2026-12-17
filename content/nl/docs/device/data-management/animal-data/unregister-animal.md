@@ -8,7 +8,6 @@ description: >
  Dieren afmelden van uw VitalControl.
 Kategorien: [Animaldata]
 Tags: [Animaldata, Unregister]
-translationKey: device/unregister-animals
 ---
 ## Dieren afmelden {#unregister-animals}
  

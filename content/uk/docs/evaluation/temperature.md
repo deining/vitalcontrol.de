@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Evaluation]
 tags: [Evaluation, Temperature]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Підказка" %}}
 У налаштуваннях за замовчуванням всі тварини, збережені на VitalControl, включені в оцінку. Використовуючи [фільтр](../../filter/), ви можете обмежити оцінку до підмножини тварин на вашому пристрої, наприклад, тільки до самців або до тварин до певного максимального віку.

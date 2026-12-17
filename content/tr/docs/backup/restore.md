@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Bir veri geri yükleme ile, bir VitalControl cihazının tüm verileri, bir yedekleme dosyası kullanılarak başka bir cihazda geri yüklenebilir.
-translationKey: restore
 ---
 {{% usb-drive/en "VitalControl cihazınıza veri yedeklemesini geri yüklemek için," %}}
 

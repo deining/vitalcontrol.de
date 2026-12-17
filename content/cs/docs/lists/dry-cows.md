@@ -9,7 +9,6 @@ description: >
  Podívejte se na seznam vašich suchých krav.
 kategorie: [Seznamy]
 štítky: [Seznamy, suchá kráva]
-translationKey: lists/dry-cows
 ---
 ## Seznam suchých krav {#dry-cows-list}
 

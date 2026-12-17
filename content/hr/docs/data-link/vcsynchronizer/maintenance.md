@@ -6,5 +6,4 @@ weight: 50
 draft: false
 description: >
   Teme vezane za održavanje i funkcije koje su korisne za rješavanje problema.
-translationKey: vcsynchronizer/maintenance  
 ---

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Akcije]
 tags: [Akcije, gubitak-životinje]
-translationKey: actions/animal-loss
 ---
 
 ## Gubitak životinje {#animal-loss}

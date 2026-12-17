@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Evaluacija]
 tags: [Evaluacija, Temperatura]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Savjet" %}}
 U zadanim postavkama, sve životinje pohranjene na VitalControl su uključene u evaluaciju. Korištenjem [filtera](../../filter/) možete ograničiti evaluaciju na podskup životinja na vašem uređaju, npr. samo na muške životinje ili na životinje do određene maksimalne starosti.

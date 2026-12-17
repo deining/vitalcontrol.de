@@ -9,7 +9,6 @@ description: >
  Aqui você pode ver todos os animais que ainda não foram atribuídos um ID nacional de animal e atribuir um ID nacional de animal.
 categories: [Novo na fazenda]
 tags: [Novo na fazenda]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Nenhum ID nacional de animal atribuído {#no-national-animal-id-assigned}
 

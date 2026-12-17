@@ -9,7 +9,6 @@ description: >
  Consulta tu lista de acciones.
 categorías: [Listas]
 etiquetas: [Listas, Acción]
-translationKey: lists/action
 ---
 ## Lista de acciones {#action-list}
 

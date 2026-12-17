@@ -9,7 +9,6 @@ description: >
  Hayvan veri toplama için ilgili ayarların saklanması
 Kategoriler: [settings]
 Etiketler: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Genel Bakış {#overview}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Απογαλακτισμός]
 ετικέτες: [Απογαλακτισμός]
-translationKey: actions/dry-cows
 ---
 
 ## Απογαλακτισμός {#dry-off}

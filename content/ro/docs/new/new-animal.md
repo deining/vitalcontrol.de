@@ -9,7 +9,6 @@ description: >
   Cum să înregistrezi un nou animal folosind dispozitivul VitalControl.
 categorii: [Animal nou]
 etichete: [Înregistrare animale]
-translationKey: new/animal
 ---
 ## Crearea unui nou animal {#create-a-new-animal}
 

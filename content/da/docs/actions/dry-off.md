@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Tør af]
 tags: [Tør af]
-translationKey: actions/dry-cows
 ---
 
 ## Tør af {#dry-off}

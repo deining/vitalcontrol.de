@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Device]
 címkék: [Device]
-translationKey: device/flashlight
 ---
 ## Fény aktiválása és deaktiválása {#activate-and-deactivate-light}
 

@@ -9,7 +9,6 @@ description: >
  Her kan du se alle dyr, der endnu ikke er blevet tildelt en national dyre-ID og tildele en national dyre-ID.
 kategorier: [Ny på gården]
 tags: [Ny på gården]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Ingen national dyre-ID tildelt {#no-national-animal-id-assigned}
 

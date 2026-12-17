@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Parto]
 tags: [Parto]
-translationKey: actions/calving
 ---
 {{% alert title="Dica" %}}
 Esta função é exibida apenas para vacas, mas não para bezerros ou cordeiros.

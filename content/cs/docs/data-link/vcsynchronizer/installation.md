@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Jak nainstalovat software VCSynchronizer na váš počítač s Windows
-translationKey: vcsynchronizer/installation  
 ---
 1. Stáhněte si [instalační soubor](/download/SetupVitalControlSynchronizer.exe) pro software VC Synchronizer.
 

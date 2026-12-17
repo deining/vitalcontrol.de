@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [乾奶]
 tags: [乾奶]
-translationKey: actions/dry-cows
 ---
 
 ## 乾奶 {#dry-off}

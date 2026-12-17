@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Transponder]
 štítky: [Transponder]
-translationKey: actions/transponder
 ---
 {{% alert title="Varování" color="warning" %}}
 Tato akce není ve výchozím nastavení povolena! Aktivujte ji, jak je popsáno v [nastavení akce](../settings/).

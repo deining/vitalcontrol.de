@@ -9,7 +9,6 @@ description: >
   How to register a new animal using the VitalControl device.
 categories: [New animal]
 tags: [Register animals]
-translationKey: new/animal
 ---
 ## Create a new animal {#create-a-new-animal}
 

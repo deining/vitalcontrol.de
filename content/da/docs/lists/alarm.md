@@ -9,7 +9,6 @@ description: >
   Tjek din alarm liste.
 kategorier: [Lister]
 tags: [Lister, alarm]
-translationKey: lists/alarm
 ---
 ## Alarm liste {#alarm-list}
 

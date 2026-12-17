@@ -6,7 +6,6 @@ draft: false
 weight: 30
 type: docs
 slug: abgang
-translationKey: massenmeldung/abgang
 description: >
   Nutzen Sie die folgende Anleitung, um im HI-Tier Portal Tiere von ihrem Betrieb abzumelden.
 ---

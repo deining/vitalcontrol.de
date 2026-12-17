@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Kaip įdiegti VCSynchronizer programinę įrangą jūsų Windows kompiuteryje
-translationKey: vcsynchronizer/installation  
 ---
 1. Atsisiųskite [diegimo failą](/download/SetupVitalControlSynchronizer.exe) VC Synchronizer programinei įrangai.
 

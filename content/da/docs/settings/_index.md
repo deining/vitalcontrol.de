@@ -5,7 +5,6 @@ date: 2023-07-26
 description: >
   Enheds- og procesindstillinger for din VitalControl-enhed
 weight: 70
-translationKey: settings
 no_list: true
 maphilight: true
 ---

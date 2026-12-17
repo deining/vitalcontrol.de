@@ -9,7 +9,6 @@ description: >
   如何使用 VitalControl 設備登記動物損失。
 categories: [動物損失]
 tags: [動物損失]
-translationKey: new/animal-loss
 ---
 ## 記錄動物損失 {#record-the-loss-of-an-animal}
 

@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   VCSynchronizer yazılımını Windows PC'nize nasıl kurabilirsiniz
-translationKey: vcsynchronizer/installation  
 ---
 1. VC Synchronizer yazılımı için [kurulum dosyasını](/download/SetupVitalControlSynchronizer.exe) indirin.
 

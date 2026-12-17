@@ -7,7 +7,6 @@ description: >
   Synkroniser dyrene lagret på VitalControl-enheten med dyr registrert på den automatiske materen og overfør målte verdier registrert med VitalControl-enheten til materen for evalueringsformål og bedre visualisering.
 weight: 20
 categories: [Datautveksling, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/no
 ---

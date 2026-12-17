@@ -8,7 +8,6 @@ description: >
 categories: [資料匯出]
 tags: [匯出檔案, 溫度, 重量, 評分]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## 一般資訊 {#general-information}
 

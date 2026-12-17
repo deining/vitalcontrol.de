@@ -7,7 +7,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Φίλτρο]
 ετικέτες: [Φίλτρο]
-translationKey: filter
 ---
 ## Εφαρμογή φίλτρων {#applying-filters}
 

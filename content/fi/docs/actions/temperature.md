@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Toiminnot]
 tagit: [Toiminnot, kuume, lämpötila]
-translationKey: actions/temperature
 ---
 
 ## Mittaa kuume {#measure-fever}

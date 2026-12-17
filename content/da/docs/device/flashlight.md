@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Enhed]
 tags: [Enhed]
-translationKey: device/flashlight
 ---
 ## Aktivér og deaktiver lys {#activate-and-deactivate-light}
 

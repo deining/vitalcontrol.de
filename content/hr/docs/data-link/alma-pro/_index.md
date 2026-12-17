@@ -7,5 +7,4 @@ description: >
   Uvezite sve životinje iz hranilice u uređaj VitalControl i prenesite zabilježene temperature, težine i ocjene životinja u hranilicu.
 weight: 20
 categories: [Alma Pro]
-translationKey: alma-pro
 ---

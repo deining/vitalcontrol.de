@@ -6,5 +6,4 @@ description: >
   Za napravo VitalControl obstaja več možnosti povezovanja za učinkovito izmenjavo podatkov z drugimi strojno in programsko opremo.
 draft: false
 weight: 20
-translationKey: data-link
 ---

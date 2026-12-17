@@ -3,7 +3,6 @@ title: Hayvan üzerinde işlemler gerçekleştirin
 linkTitle: İşlemler
 description: Farklı hayvan işlemleri gerçekleştirin.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

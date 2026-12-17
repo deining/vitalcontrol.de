@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Utvärdering]
 Taggar: [Utvärdering, Dödlighet]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Tips" %}}
 Du kan inte använda djurfilter inom förlustanalysen. Kalvförluster visas automatiskt för dig.

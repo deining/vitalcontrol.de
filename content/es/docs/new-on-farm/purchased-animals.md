@@ -9,7 +9,6 @@ description: >
   Aquí puedes ver tus compras actuales y exportar los datos.
 categorías: [Nuevo en la granja]
 etiquetas: [Nuevo en la granja]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Animales comprados {#purchased-animals}
 

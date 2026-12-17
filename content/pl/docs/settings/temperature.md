@@ -9,7 +9,6 @@ description: >
  Ustawienia temperatury dla urządzenia VitalControl
 kategorie: [settings]
 tagi: [settings, temperature, threshold, anus spotlight]
-translationKey: settings/temperature
 ---
 ## Ustaw progi i zakresy temperatur {#set-the-threshold--temperature-ranges}
 {{% alert title = "Wskazówka" %}}

@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Actions]
 Taggar: [Actions, newborn care]
-translationKey: actions/newborn-care
 ---
 
 ## Nyföddvård

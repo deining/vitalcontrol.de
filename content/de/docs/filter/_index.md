@@ -7,7 +7,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Auswertungen]
 Tags: [Auswertungen, Filter]
-translationKey: filter
 ---
 ## Tierfilter anwenden
 {{% alert title="HINWEIS" %}}

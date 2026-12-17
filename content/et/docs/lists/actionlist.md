@@ -9,7 +9,6 @@ description: >
  Vaata oma tegevuste nimekirja.
 kategooriad: [Nimekirjad]
 Sildid: [Nimekirjad, Tegevus]
-translationKey: lists/action
 ---
 ## Tegevuste nimekiri {#action-list}
 

@@ -9,7 +9,6 @@ description: >
   Как зарегистрировать новый отел с помощью устройства VitalControl.
 категории: [Отел]
 теги: [Отел]
-translationKey: new/calving
 ---
 ## Регистрация отела {#register-a-calving}
 

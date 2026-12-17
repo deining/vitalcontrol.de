@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Calving]
 tags: [Calving]
-translationKey: actions/calving
 ---
 > [!Note] Hint
 > This function is only displayed for cows, but not for calves or lambs.

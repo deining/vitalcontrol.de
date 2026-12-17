@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Novērtēšana]
 tags: [Novērtēšana, Vērtējums]
-translationKey: evaluation/rating
 ---
 {{% alert title="Padoms" %}}
 Pēc noklusējuma iestatījuma visi dzīvnieki, kas saglabāti VitalControl, tiek iekļauti novērtēšanā. Izmantojot [filtru](../../filter/), jūs varat ierobežot novērtēšanu uz ierīcē esošo dzīvnieku apakškopu, piemēram, tikai uz vīriešu dzimuma dzīvniekiem vai dzīvniekiem līdz noteiktam maksimālajam vecumam.

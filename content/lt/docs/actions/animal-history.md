@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Veiksmai]
 Žymos: [Veiksmai, Gyvūnų istorija]
-translationKey: actions/animalshistory
 ---
 
 ## Gyvūnų istorija {#animal-history}

@@ -3,7 +3,6 @@ title: Veikt darbības ar dzīvnieku
 linkTitle: Darbības
 description: Veikt dažādas dzīvnieku darbības.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

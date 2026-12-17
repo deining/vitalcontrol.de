@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Evaluation]
 tags: [Evaluation, Rating]
-translationKey: evaluation/rating
 ---
 {{% alert title="Hint" %}}
 У налаштуваннях за замовчуванням всі тварини, збережені на VitalControl, включені в оцінку. Використовуючи [фільтр](../../filter/), ви можете обмежити оцінку підмножиною тварин на вашому пристрої, наприклад, тільки самцями або тваринами до певного максимального віку.

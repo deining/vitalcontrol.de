@@ -9,7 +9,6 @@ description: >
   Siin saate kohandada mitmeid tehaseseadistatud standardeid, mis puudutavad uute loomade registreerimist teie farmi nõuetele vastavalt.
 kategooriad: [settings]
 Sildid: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Määra vaikimisi väärtused {#set-default-values}
 ### Määra registreeritud kaalud {#set-recorded-weights}

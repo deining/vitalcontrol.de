@@ -9,7 +9,6 @@ description: >
   連續執行多個動物動作
 categories: [動作鏈]
 tags: [動作鏈, 動作]
-translationKey: action-chain
 ---
 ## 動作鏈 {#chain-of-actions}
 

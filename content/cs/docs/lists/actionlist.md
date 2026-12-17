@@ -9,7 +9,6 @@ description: >
  Podívejte se na svůj seznam akcí.
 kategorie: [Seznamy]
 štítky: [Seznamy, Akce]
-translationKey: lists/action
 ---
 ## Seznam akcí {#action-list}
 

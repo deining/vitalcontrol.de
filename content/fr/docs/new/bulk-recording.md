@@ -9,7 +9,6 @@ description: >
   Utilisez le scanner de codes-barres pour enregistrer une variété d'animaux.
 catégories: [Enregistrement en masse]
 étiquettes: [Enregistrement en masse]
-translationKey: new/bulk-recording
 ---
 ## Enregistrement en masse {#bulk-recording}
 

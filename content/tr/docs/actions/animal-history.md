@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Actions]
 Etiketler: [Actions, Animal history]
-translationKey: actions/animalshistory
 ---
 
 ## Hayvan Geçmişi {#animal-history}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Akcije]
 tags: [Akcije, težina]
-translationKey: actions/weight
 ---
 
 ## Zabilježite težinu {#record-weight}

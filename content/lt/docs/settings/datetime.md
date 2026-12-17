@@ -9,7 +9,6 @@ description: >
   Čia nustatote datą ir laiką.
 kategorijos: [Nustatymai]
 Žymos: [Nustatymai, Data ir laikas]
-translationKey: settings/datetime
 ---
 ## Nustatyti datą {#to-set-the-date}
 {{% alert title="Įspėjimas" color="warning" %}}

@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Вызов информации о производителе
-translationKey: device/info/about
 ---
 ## Вызов меню "О программе" {#call-up-menu-about}
 

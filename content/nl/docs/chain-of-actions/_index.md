@@ -9,7 +9,6 @@ description: >
  Voer meerdere dierenacties achtereenvolgens uit
 categorieën: [Keten van acties]
 tags: [Keten van acties, Acties]
-translationKey: action-chain
 ---
 ## Keten van acties {#chain-of-actions}
 

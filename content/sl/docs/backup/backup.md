@@ -7,7 +7,6 @@ description: >
   S pomočjo varnostne kopije podatkov se ustvari varnostna datoteka, ki vsebuje vse podatke, shranjene na napravi VitalControl.
 categories: [Varnostna kopija podatkov]
 tags: [varnostna datoteka, USB ključek]
-translationKey: backup
 ---
 {{% usb-drive/en "Za izvedbo varnostne kopije podatkov za vašo napravo," %}}
 

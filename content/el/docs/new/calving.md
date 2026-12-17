@@ -9,7 +9,6 @@ description: >
   Πώς να καταχωρίσετε έναν νέο τοκετό χρησιμοποιώντας τη συσκευή VitalControl.
 κατηγορίες: [Calving]
 ετικέτες: [Calving]
-translationKey: new/calving
 ---
 ## Εγγραφή ενός τοκετού {#register-a-calving}
 

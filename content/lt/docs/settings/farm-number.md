@@ -7,7 +7,6 @@ kategorijos: [Nustatymai]
 Žymos: [Nustatymai, Ūkio numeris]
 description: >
   Nuolat išsaugokite savo oficialų dvylikos skaitmenų nacionalinį ūkio ID VitalControl įrenginyje.
-translationKey: settings/farm-number
 ---
 {{< alert title="Dėmesio" >}}
 Ūkio numerio įvedimas šiuo metu aktualus tik Vokietijos ūkininkams. Kitų tautybių ūkininkai šiuo metu **ne** gauna naudos iš ūkio ID įvedimo. Tai gali pasikeisti su būsimomis VitalControl [programinės įrangos versijomis]({{< relref "../firmware/versions/" >}}).

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Åtgärder]
 Taggar: [Åtgärder, Avregistrera]
-translationKey: actions/unregister
 ---
 {{% alert title="Varning" color="warning" %}}
 Så snart du raderar djurets dataregister är det inte längre tillgängligt för utvärderingsändamål! Om du avregistrerar ett djur men vill till exempel utvärdera djurets utveckling igen senare, måste du behålla djurets dataregister!

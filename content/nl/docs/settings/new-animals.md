@@ -9,7 +9,6 @@ description: >
   Hier kunt u verschillende fabrieksinstellingen aanpassen met betrekking tot de registratie van nieuwe dieren naar de eisen van uw boerderij.
 categorieën: [settings]
 tags: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Standaard waardes {#set-default-values}
 ### Opgenomen gewicht {#set-recorded-weights}

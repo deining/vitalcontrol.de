@@ -2,7 +2,6 @@
 title: Uus farmis
 linkTitle: Uus farmis
 description: Halda oma uusi loomi.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

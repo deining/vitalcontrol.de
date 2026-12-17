@@ -9,7 +9,6 @@ description: >
  Se viktig informasjon om flokken din.
 categories: [Flokk]
 tags: [Flokk, Temperatur, Vekt, Vurdering, Dyredata]
-translationKey: herd
 ---
 ## Flokk {#herd}
 

@@ -9,7 +9,6 @@ description: >
  View important information related to individual animals.
 Categories: [Animal]
 tags: [Animal, Temperature, Height, Animal data]
-translationKey: animal/animal
 ---
 ## Animal {#animal}
 

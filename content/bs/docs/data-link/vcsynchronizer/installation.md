@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Kako instalirati VCSynchronizer softver na vašem Windows računaru
-translationKey: vcsynchronizer/installation  
 ---
 1. Preuzmite [instalacijski fajl](/download/SetupVitalControlSynchronizer.exe) za VC Synchronizer softver.
 

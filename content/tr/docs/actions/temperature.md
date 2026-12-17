@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Actions]
 Etiketler: [Actions, fever, temperature]
-translationKey: actions/temperature
 ---
 
 ## Ateşi ölç {#measure-fever}

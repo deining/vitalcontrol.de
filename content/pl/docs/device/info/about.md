@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Wywołaj informacje o dostawcy
-translationKey: device/info/about
 ---
 ## Wywołaj menu "O programie" {#call-up-menu-about}
 

@@ -9,7 +9,6 @@ description: >
  Hier kunt u alle dieren bekijken die nog geen nationaal dier-ID hebben toegewezen gekregen en een nationaal dier-ID toewijzen.
 categorieën: [Nieuw op boerderij]
 tags: [Nieuw op boerderij]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Geen oormerk toegewezen {#no-national-animal-id-assigned}
 

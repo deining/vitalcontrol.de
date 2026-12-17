@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorías: [Dispositivo]
 etiquetas: [Dispositivo]
-translationKey: device/info
 no_list: true
 maphilight: true
 ---

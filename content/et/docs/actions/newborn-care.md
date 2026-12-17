@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Tegevused]
 Sildid: [Tegevused, vastsündinu hooldus]
-translationKey: actions/newborn-care
 ---
 
 ## Vastsündinu hooldus

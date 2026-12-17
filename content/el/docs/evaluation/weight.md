@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Αξιολόγηση]
 ετικέτες: [Αξιολόγηση, βάρος]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="Υπόδειξη" %}}

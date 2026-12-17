@@ -9,7 +9,6 @@ description: >
  Bekijk belangrijke informatie over uw kudde.
 categorieën: [Kudde]
 tags: [Kudde, Temperatuur, Gewicht, Beoordeling, Diergegevens]
-translationKey: herd
 ---
 ## Kudde {#herd}
 

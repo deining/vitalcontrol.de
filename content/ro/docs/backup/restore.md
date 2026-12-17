@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Printr-o restaurare de date, toate datele unui dispozitiv VitalControl pot fi restaurate pe un alt dispozitiv folosind un fișier de backup.
-translationKey: restore
 ---
 {{% usb-drive/en "Pentru a restaura un backup de date pe dispozitivul VitalControl," %}}
 

@@ -9,7 +9,6 @@ description: >
  Pogledajte važne informacije vezane za pojedine životinje.
 Categories: [Životinja]
 tags: [Životinja, Temperatura, Visina, Podaci o životinjama]
-translationKey: animal/animal
 ---
 ## Životinja {#animal}
 

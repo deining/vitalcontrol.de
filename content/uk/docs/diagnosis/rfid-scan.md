@@ -6,7 +6,6 @@ draft: false
 categories: [Діагностика, RFID Сканування]
 description: >
   Перевірте дальність вашого RFID сканера або покажіть протокол зчитування та номери, збережені на невідомих транспондерах.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

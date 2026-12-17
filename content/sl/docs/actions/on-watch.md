@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Dejanja]
 tags: [Dejanja, na opazovanju]
-translationKey: actions/on-watch
 ---
 
 ## Na opazovanju {#on-watch}

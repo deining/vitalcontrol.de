@@ -9,7 +9,6 @@ description: >
   Podívejte se na svůj seznam alarmů.
 kategorie: [Seznamy]
 štítky: [Seznamy, alarm]
-translationKey: lists/alarm
 ---
 ## Seznam alarmů {#alarm-list}
 

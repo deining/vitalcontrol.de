@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Transponder]
 tags: [Transponder]
-translationKey: actions/transponder-unlink
 ---
 {{% alert title="Aviso" color="warning" %}}
 Esta ação não está habilitada por padrão! Ative isso conforme descrito em [configuração de ação](../settings/).

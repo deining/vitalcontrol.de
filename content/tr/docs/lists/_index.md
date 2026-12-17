@@ -2,7 +2,6 @@
 title: Listeler
 linkTitle: Listeler
 description: Hayvanlarınızın listelerini kontrol edin
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

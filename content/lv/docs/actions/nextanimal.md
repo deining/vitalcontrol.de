@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Darbības]
 tags: [Darbības]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Nākamais dzīvnieks {#next-animal}

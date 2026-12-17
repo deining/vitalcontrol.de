@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akcje]
 tagi: [Akcje, utrata-zwierzęcia]
-translationKey: actions/animal-loss
 ---
 
 ## Utrata zwierzęcia {#animal-loss}

@@ -9,7 +9,6 @@ description: >
  Apskatiet savu darbību sarakstu.
 categories: [Saraksti]
 tags: [Saraksti, Darbība]
-translationKey: lists/action
 ---
 ## Darbību saraksts {#action-list}
 

@@ -3,7 +3,6 @@ title: Check device drivers
 linkTitle: Hardware
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Controleer de hardwarecomponenten van uw VitalControl-apparaat, vooral als u een hardwaredefect vermoedt.
 categorieën: [Diagnose, Hardware]

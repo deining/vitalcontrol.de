@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Tegevused]
 Sildid: [Tegevused, valve all]
-translationKey: actions/on-watch
 ---
 
 ## Valve all {#on-watch}

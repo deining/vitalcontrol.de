@@ -5,7 +5,6 @@ weight: 30
 date: 2017-01-05
 toc_hide: true
 hide_summary: true
-translationKey: import-db-nais
 description: >
  Uvezite životinje iz svog stada iz nacionalne baze podataka o životinjama vaše zemlje u VitalControl.
 ---

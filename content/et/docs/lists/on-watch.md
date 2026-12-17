@@ -9,7 +9,6 @@ description: >
  Vaata oma jälgimisnimekirja.
 kategooriad: [Nimekirjad]
 Sildid: [Nimekirjad, jälgimisel]
-translationKey: lists/on-watch
 ---
 ## Jälgimisnimekirjas {#on-watch-list}
 

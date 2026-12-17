@@ -9,7 +9,6 @@ description: >
   Facilitează controlul vacilor tale proaspete.
 categorii: [Lists]
 etichete: [Lists, fresh cow]
-translationKey: lists/fresh-cows
 ---
 ### Lista vacilor proaspete {#fresh-cows-list}
 

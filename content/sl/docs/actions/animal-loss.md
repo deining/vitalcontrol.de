@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Dejanja]
 tags: [Dejanja, izguba-živali]
-translationKey: actions/animal-loss
 ---
 
 ## Izguba živali {#animal-loss}

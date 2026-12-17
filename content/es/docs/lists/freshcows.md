@@ -9,7 +9,6 @@ description: >
   Facilita el control de tus vacas recién paridas.
 categorías: [Listas]
 etiquetas: [Listas, vaca recién parida]
-translationKey: lists/fresh-cows
 ---
 ### Lista de vacas recién paridas {#fresh-cows-list}
 

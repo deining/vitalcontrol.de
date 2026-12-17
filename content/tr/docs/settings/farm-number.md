@@ -7,7 +7,6 @@ Kategoriler: [Ayarlar]
 Etiketler: [Ayarlar, Çiftlik numarası]
 description: >
   Resmi on iki haneli ulusal çiftlik kimliğinizi VitalControl cihazında kalıcı olarak saklayın.
-translationKey: settings/farm-number
 ---
 {{< alert title="Dikkat" >}}
 Çiftlik numarasını girmek şu anda yalnızca Alman çiftçiler için önemlidir. Diğer tüm milletlerden çiftçiler şu anda çiftlik kimliğini girmekten **faydalanmaz**. Bu, VitalControl'ün gelecekteki [yazılım sürümleri]({{< relref "../firmware/versions/" >}}) ile değişebilir.

@@ -9,7 +9,6 @@ description: >
   Prikazuje interaktivno drevo menija naprave VitalControl.
 Categories: [Meni]
 tags: [Glavni meni, Dejanja]
-translationKey: menu-tree
 no_list: true
 ---
 

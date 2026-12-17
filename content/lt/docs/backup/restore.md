@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Per duomenų atkūrimą, visa VitalControl įrenginio duomenų atsarginė kopija gali būti atkurta kitame įrenginyje naudojant atsarginės kopijos failą.
-translationKey: restore
 ---
 {{% usb-drive/en "Norint atkurti duomenų atsarginę kopiją į jūsų VitalControl įrenginį," %}}
 

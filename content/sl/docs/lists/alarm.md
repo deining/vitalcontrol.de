@@ -9,7 +9,6 @@ description: >
   Preverite svoj seznam alarmov.
 categories: [Seznami]
 tags: [Seznami, alarm]
-translationKey: lists/alarm
 ---
 ## Seznam alarmov {#alarm-list}
 

@@ -9,7 +9,6 @@ description: >
   Kuidas registreerida uut vasikat kasutades VitalControl seadet.
 kategooriad: [Calving]
 Sildid: [Calving]
-translationKey: new/calving
 ---
 ## Vasika registreerimine {#register-a-calving}
 

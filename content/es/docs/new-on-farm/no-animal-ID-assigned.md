@@ -9,7 +9,6 @@ description: >
  Aquí puedes ver todos los animales a los que aún no se les ha asignado un ID nacional de animal y asignar un ID nacional de animal.
 categorías: [Nuevo en la granja]
 etiquetas: [Nuevo en la granja]
-translationKey: new-on-farm/no-animal-ID-assigned
 ---
 ## Ningún ID de animal asignado {#no-national-animal-id-assigned}
 

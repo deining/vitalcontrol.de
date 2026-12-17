@@ -2,7 +2,6 @@
 title: Cihaz
 linkTitle: Cihaz
 description: VitalControl cihazınız için cihaz ve süreç ayarları
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

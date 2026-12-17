@@ -9,7 +9,6 @@ description: >
   Как да регистрирате загубата на животно с устройството VitalControl.
 категории: [Animal-loss]
 тагове: [Animal-loss]
-translationKey: new/animal-loss
 ---
 ## Регистриране на загуба на животно {#record-the-loss-of-an-animal}
 

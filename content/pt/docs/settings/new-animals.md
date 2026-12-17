@@ -9,7 +9,6 @@ description: >
   Aqui você pode ajustar vários padrões definidos de fábrica relativos ao registro de novos animais de acordo com os requisitos da sua fazenda.
 categories: [settings]
 tags: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Definir valores padrão {#set-default-values}
 ### Definir peso(s) registrado(s) {#set-recorded-weights}

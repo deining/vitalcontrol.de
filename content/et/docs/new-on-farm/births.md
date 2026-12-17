@@ -9,7 +9,6 @@ description: >
   Siin saate vaadata oma sünniregistreid ja luua ekspordifaili.
 kategooriad: [Sünnid]
 Sildid: [Sünnid]
-translationKey: new-on-farm/births
 ---
 ## Sünnid {#births}
  

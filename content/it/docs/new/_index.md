@@ -2,7 +2,6 @@
 title: Registrazione dei parti e degli animali acquistati
 linkTitle: Nuovo
 description: Come registrare nuovi animali sul dispositivo VitalControl.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

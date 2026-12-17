@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Értékelés]
 címkék: [Értékelés, súly]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="Tipp" %}}

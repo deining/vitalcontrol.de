@@ -9,7 +9,6 @@ description: >
   Как да регистрирате ново телене с устройството VitalControl.
 категории: [Телене]
 тагове: [Телене]
-translationKey: new/calving
 ---
 ## Регистриране на телене {#register-a-calving}
 

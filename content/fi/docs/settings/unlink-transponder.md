@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Asetukset]
 tagit: [Asetukset, Lähetin, EläimenID]
-translationKey: settings/unlink-transponder
 ---
 ## Poista transponderin linkitys {#unlink-transponder}
 

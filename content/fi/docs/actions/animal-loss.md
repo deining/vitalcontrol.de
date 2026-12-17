@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Toiminnat]
 tagit: [Toiminnat, animal-loss]
-translationKey: actions/animal-loss
 ---
 
 ## Eläinten menetys {#animal-loss}

@@ -9,7 +9,6 @@ description: >
  Burada henüz bir transponder atanmamış tüm hayvanları görebilir ve onlara bir transponder atayabilirsiniz.
 Kategoriler: [Çiftlikte yeni, Ulusal hayvan kimliği]
 Etiketler: [Çiftlikte yeni, Ulusal hayvan kimliği]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Transponder atanmamış {#no-transponder-assigned}
 

@@ -5,7 +5,6 @@ date: 2023-07-18T12:47:29+02:00
 draft: false
 weight: 60
 description: 下載最新的韌體版本並安裝在您的 VitalControl 設備上。
-translationKey: firmware
 ---
 #### VitalControl 版本 {{% version/firmware component="gui" %}}
 

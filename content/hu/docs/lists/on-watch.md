@@ -9,7 +9,6 @@ description: >
  Nézze meg a megfigyelési listáját.
 kategóriák: [Lists]
 címkék: [Lists, megfigyelés alatt]
-translationKey: lists/on-watch
 ---
 ## Megfigyelési lista {#on-watch-list}
 

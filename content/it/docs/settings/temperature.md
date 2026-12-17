@@ -9,7 +9,6 @@ description: >
  Imposta le impostazioni della temperatura per l'applicazione del tuo dispositivo VitalControl
 categorie: [settings]
 etichette: [settings, temperature, threshold, anus spotlight]
-translationKey: settings/temperature
 ---
 ## Imposta le soglie e gli intervalli di temperatura {#set-the-threshold--temperature-ranges}
 {{% alert title = "Suggerimento" %}}

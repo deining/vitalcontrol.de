@@ -8,7 +8,6 @@ description: >
   Задайте и запазете постоянно езика на потребителския интерфейс на вашето устройство VitalControl.
 категории: [Настройки]
 тагове: [Настройки, Език]
-translationKey: settings/language
 ---
 ## Настройка на вашия език {#setting-your-language}
 

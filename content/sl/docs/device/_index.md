@@ -2,7 +2,6 @@
 title: Naprava
 linkTitle: Naprava
 description: Nastavitve naprave in postopka za vašo napravo VitalControl
-translationKey: device
 weight: 50
 no_list: true
 maphilight: true

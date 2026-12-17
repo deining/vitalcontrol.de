@@ -9,7 +9,6 @@ description: >
   便於管理您的新鮮牛。
 categories: [清單]
 tags: [清單, 新鮮牛]
-translationKey: lists/fresh-cows
 ---
 ### 新鮮牛清單 {#fresh-cows-list}
 

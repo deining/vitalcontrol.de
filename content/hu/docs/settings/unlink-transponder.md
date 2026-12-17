@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Beállítások]
 címkék: [Beállítások, Transzponder, ÁllatID]
-translationKey: settings/unlink-transponder
 ---
 ## Transzponder leválasztása {#unlink-transponder}
 

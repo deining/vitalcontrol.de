@@ -3,7 +3,6 @@ title: Vérification des composants matériels de votre appareil VitalControl
 linkTitle: Matériel
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Vérifiez les composants matériels de votre appareil VitalControl, surtout si vous suspectez un défaut matériel.
 catégories: [Diagnostic, Matériel]

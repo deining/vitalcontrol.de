@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Kutsu myyjän tietoja
-translationKey: device/info/about
 ---
 ## Kutsu valikko "Tietoja" {#call-up-menu-about}
 

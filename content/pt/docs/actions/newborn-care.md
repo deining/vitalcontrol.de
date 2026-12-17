@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 categories: [Ações]
 tags: [Ações, cuidados com o recém-nascido]
-translationKey: actions/newborn-care
 ---
 
 ## Cuidados com o recém-nascido

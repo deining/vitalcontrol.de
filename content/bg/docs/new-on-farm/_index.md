@@ -2,7 +2,6 @@
 title: Ново на фермата
 linkTitle: Ново на фермата
 description: Управление на новите животни.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

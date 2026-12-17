@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Evaluare]
 etichete: [Evaluare, Temperatură]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Hint" %}}
 În setarea implicită, toate animalele stocate pe VitalControl sunt incluse în evaluare. Folosind un [filtru](../../filter/) poți restricționa evaluarea la un subset de animale de pe dispozitivul tău, de exemplu doar la animalele de sex masculin sau la animalele până la o anumită vârstă maximă.

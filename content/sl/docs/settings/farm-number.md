@@ -7,7 +7,6 @@ categories: [Nastavitve]
 tags: [Nastavitve, Številka kmetije]
 description: >
   Trajno shranite svojo uradno dvanajstmestno nacionalno ID številko kmetije na napravi VitalControl.
-translationKey: settings/farm-number
 ---
 {{< alert title="Pozor" >}}
 Vnos številke kmetije trenutno zanima le nemške kmete. Kmetje vseh drugih narodnosti trenutno **ne** koristijo vnosa ID številke kmetije. To se lahko spremeni z bodočimi [različicami vdelane programske opreme]({{< relref "../firmware/versions/" >}}) VitalControl.

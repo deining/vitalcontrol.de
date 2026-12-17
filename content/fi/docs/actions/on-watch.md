@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 luokat: [Toiminnat]
 tagit: [Toiminnat, On Watch]
-translationKey: actions/on-watch
 ---
 
 ## On Watch {#on-watch}

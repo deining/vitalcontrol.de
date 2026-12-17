@@ -9,7 +9,6 @@ description: >
   Itt rendelhet transzpondert az új állatokhoz, amelyeknek még nincs transzponderük.
 kategóriák: [Új a farmon, transzponder]
 címkék: [Új a farmon, transzponder]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Új a farmon, nincs transzponder {#new-on-farm-no-transponder}
 

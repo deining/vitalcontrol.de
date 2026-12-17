@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Via en datagjenoppretting kan hele dataen til en VitalControl-enhet gjenopprettes på en annen enhet ved hjelp av en backupfil.
-translationKey: restore
 ---
 {{% usb-drive/en "For å gjenopprette en databackup til din VitalControl-enhet," %}}
 

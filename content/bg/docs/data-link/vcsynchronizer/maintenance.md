@@ -6,5 +6,4 @@ weight: 50
 draft: false
 description: >
   Теми свързани с поддръжката и функции, които помагат при отстраняване на проблеми.
-translationKey: vcsynchronizer/maintenance  
 ---

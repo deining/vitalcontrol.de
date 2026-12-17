@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Poprzez przywracanie danych, całość danych urządzenia VitalControl może zostać przywrócona na innym urządzeniu za pomocą pliku kopii zapasowej.
-translationKey: restore
 ---
 {{% usb-drive/en "Aby przywrócić kopię zapasową danych na urządzenie VitalControl," %}}
 

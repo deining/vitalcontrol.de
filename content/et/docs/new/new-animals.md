@@ -9,7 +9,6 @@ description: >
   Kuidas luua VitalControl seadmel korraga mitu uut looma.
 kategooriad: [Uued loomad]
 Sildid: [Uued loomad]
-translationKey: new/animals
 ---
 ## Loo mitu uut looma {#create-several-new-animals}
 

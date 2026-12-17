@@ -3,7 +3,6 @@ title: Provjera hardverskih komponenti vašeg VitalControl uređaja
 linkTitle: Hardver
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Provjerite hardverske komponente vašeg VitalControl uređaja, posebno ako sumnjate na hardverski kvar.
 categories: [Dijagnoza, Hardver]

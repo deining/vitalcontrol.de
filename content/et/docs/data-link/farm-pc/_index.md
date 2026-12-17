@@ -6,7 +6,6 @@ weight: 15
 description: >
  Loomade andmete ja mõõtmisväärtuste eksportimine VitalControl seadmest mitmesse CSV-faili
 kategooriad: [Andmete eksport]
-translationKey: farmPC
 ---
 Järgige järgmisi samme, et eksportida andmeid VitalControl seadmest massmäluseadmesse arvutis:
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Handlinger, Række af handlinger]
 tags: [Handlinger, Række af handlinger]
-translationKey: actions/settings
 ---
 ## Menupunkter {#menu-items}
 

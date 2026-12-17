@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Tegevused]
 Sildid: [Tegevused, Looma ajalugu]
-translationKey: actions/animalshistory
 ---
 
 ## Looma Ajalugu {#animal-history}

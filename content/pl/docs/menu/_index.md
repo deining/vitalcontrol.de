@@ -9,7 +9,6 @@ description: >
   Pokazuje interaktywne drzewo menu urządzenia VitalControl.
 kategorie: [Menu]
 tagi: [Główne menu, Akcje]
-translationKey: menu-tree
 no_list: true
 ---
 

@@ -2,7 +2,6 @@
 title: 清單
 linkTitle: 清單
 description: 查看您的動物清單
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

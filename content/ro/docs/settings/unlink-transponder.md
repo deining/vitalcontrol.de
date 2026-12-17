@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorien: [Settings]
 etichete: [Settings, Transponder, AnimalID]
-translationKey: settings/unlink-transponder
 ---
 ## Deconectare Transponder {#unlink-transponder}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Δράσεις]
 ετικέτες: [Δράσεις]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Επόμενο ζώο {#next-animal}

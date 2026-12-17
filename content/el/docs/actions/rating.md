@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Ενέργειες]
 ετικέτες: [Ενέργειες, Αξιολόγηση]
-translationKey: actions/animal-rating
 ---
 
 ## Αξιολογήστε τα ζώα σας {#rate-your-animals}

@@ -9,7 +9,6 @@ description: >
   Vea información importante relacionada con animales individuales.
 categorías: [Animal]
 etiquetas: [Animal, Temperatura, Altura, Datos del animal]
-translationKey: animal/animal
 ---
 ## Animal {#animal}
 

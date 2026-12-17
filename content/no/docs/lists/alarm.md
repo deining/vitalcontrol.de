@@ -9,7 +9,6 @@ description: >
   Sjekk ut alarm listen din.
 categories: [Lister]
 tags: [Lister, alarm]
-translationKey: lists/alarm
 ---
 ## Alarm liste {#alarm-list}
 

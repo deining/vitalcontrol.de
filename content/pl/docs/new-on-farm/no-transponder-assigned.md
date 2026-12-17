@@ -9,7 +9,6 @@ description: >
  Tutaj możesz zobaczyć wszystkie zwierzęta, którym nie przypisano jeszcze transpondera i przypisać im transponder.
 kategorie: [Nowe na farmie, Krajowy identyfikator zwierząt]
 tagi: [Nowe na farmie, Krajowy identyfikator zwierząt]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Brak przypisanego transpondera {#no-transponder-assigned}
 

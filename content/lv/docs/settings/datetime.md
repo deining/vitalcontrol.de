@@ -9,7 +9,6 @@ description: >
   Šeit jūs iestatāt datumu un laiku.
 categories: [Iestatījumi]
 tags: [Iestatījumi, Datums un laiks]
-translationKey: settings/datetime
 ---
 ## Lai iestatītu datumu {#to-set-the-date}
 {{% alert title="Brīdinājums" color="warning" %}}

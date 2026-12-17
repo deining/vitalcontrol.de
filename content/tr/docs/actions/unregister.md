@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Actions]
 Etiketler: [Actions, Unregister]
-translationKey: actions/unregister
 ---
 {{% alert title="Uyarı" color="warning" %}}
 Hayvan veri kaydını sildiğiniz anda, değerlendirme amaçları için artık kullanılamaz! Bir hayvanın kaydını silerseniz, ancak örneğin hayvanın gelişimini daha sonra tekrar değerlendirmek isterseniz, hayvan veri kaydını saklamalısınız!

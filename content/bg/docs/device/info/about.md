@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Извикване на информация за доставчика
-translationKey: device/info/about
 ---
 ## Извикване на меню "За" {#call-up-menu-about}
 

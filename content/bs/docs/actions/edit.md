@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Akcije]
 tags: [Akcije, podaci o životinjama, uredi]
-translationKey: actions/edit
 ---
 
 ## Uredi podatke o životinji {#edit-animal-data}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Device]
 Taggar: [Device]
-translationKey: device/temperature-measurement
 ---
 ## Testa temperaturmätning {#test-temperature-measurement}
 

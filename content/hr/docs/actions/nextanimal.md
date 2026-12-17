@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Akcije]
 tags: [Akcije]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Sljedeća životinja {#next-animal}

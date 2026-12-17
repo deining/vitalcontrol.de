@@ -9,7 +9,6 @@ description: >
  Her kan du se alle dyr, der endnu ikke har fået tildelt en transponder, og tildele dem en transponder.
 kategorier: [Ny på gården, Nationalt dyre-ID]
 tags: [Ny på gården, Nationalt dyre-ID]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Ingen transponder tildelt {#no-transponder-assigned}
 

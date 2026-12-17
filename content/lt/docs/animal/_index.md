@@ -9,7 +9,6 @@ description: >
  Peržiūrėkite svarbią informaciją, susijusią su atskirais gyvūnais.
 kategorijos: [Animal]
 Žymos: [Animal, Temperature, Height, Animal data]
-translationKey: animal/animal
 ---
 ## Gyvūnas {#animal}
 

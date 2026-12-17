@@ -2,7 +2,6 @@
 title: Nové na farmě
 linkTitle: Nové na farmě
 description: Spravujte svá nová zvířata.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

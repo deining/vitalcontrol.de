@@ -9,7 +9,6 @@ description: >
   Cum să înregistrezi o nouă fătare folosind dispozitivul VitalControl.
 categorii: [Fătare]
 etichete: [Fătare]
-translationKey: new/calving
 ---
 ## Înregistrează o fătare {#register-a-calving}
 

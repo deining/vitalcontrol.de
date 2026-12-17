@@ -9,7 +9,6 @@ description: >
  Sjekk ut din overvåkningsliste.
 categories: [Lister]
 tags: [Lister, overvåking]
-translationKey: lists/on-watch
 ---
 ## På overvåkningslisten {#on-watch-list}
 

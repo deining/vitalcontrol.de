@@ -7,7 +7,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Filtras]
 Žymos: [Filtras]
-translationKey: filter
 ---
 ## Filtrų taikymas {#applying-filters}
 

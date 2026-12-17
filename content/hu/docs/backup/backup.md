@@ -7,7 +7,6 @@ description: >
   Az adatmentés segítségével egy biztonsági mentési fájl jön létre, amely tartalmazza a VitalControl eszközön tárolt összes adatot.
 kategóriák: [Adatmentés]
 címkék: [mentési fájl, USB flash meghajtó]
-translationKey: backup
 ---
 {{% usb-drive/hu "Az eszköz adatmentésének végrehajtásához," %}}
 

@@ -7,7 +7,6 @@ description: >
   Sünkroniseeri VitalControl seadmel salvestatud loomad automaatse söötja registreeritud loomadega ning edasta VitalControl seadmega mõõdetud väärtused söötjale hindamise ja parema visualiseerimise eesmärgil.
 weight: 20
 categories: [Andmevahetus, Alma Pro]
-translationKey: alma-pro/synchronisation
 maphilight: true
 aliases: /vc/sync/et
 ---

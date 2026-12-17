@@ -9,7 +9,6 @@ description: >
  Apskatiet savu sausajām govīm sarakstu.
 categories: [Saraksti]
 tags: [Saraksti, sausā govs]
-translationKey: lists/dry-cows
 ---
 ## Saraksts ar sausajām govīm {#dry-cows-list}
 

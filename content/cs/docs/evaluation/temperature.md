@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Vyhodnocení]
 štítky: [Vyhodnocení, Teplota]
-translationKey: evaluation/temperature
 ---
 {{% alert title="Tip" %}}
 V základním nastavení jsou do vyhodnocení zahrnuta všechna zvířata uložená na VitalControl. Pomocí [filtru](../../filter/) můžete omezit vyhodnocení na podmnožinu zvířat na vašem zařízení, např. pouze na samce nebo na zvířata do určitého maximálního věku.

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Дії, Ланцюг дій]
 tags: [Дії, Ланцюг дій]
-translationKey: actions/settings
 ---
 ## Пункти меню {#menu-items}
 

@@ -9,7 +9,6 @@ description: >
   Použijte čtečku čárových kódů k zaznamenání různých zvířat.
 kategorie: [Hromadný záznam]
 štítky: [Hromadný záznam]
-translationKey: new/bulk-recording
 ---
 ## Hromadný záznam {#bulk-recording}
 

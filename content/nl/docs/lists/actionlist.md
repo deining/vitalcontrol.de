@@ -9,7 +9,6 @@ description: >
  Bekijk uw actielijst.
 categorieën: [Lijsten]
 tags: [Lijsten, Actie]
-translationKey: lists/action
 ---
 ## Actielijst {#action-list}
 

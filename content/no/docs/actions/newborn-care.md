@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 categories: [Handlinger]
 tags: [Handlinger, nyfødtomsorg]
-translationKey: actions/newborn-care
 ---
 
 ## Nyfødtomsorg

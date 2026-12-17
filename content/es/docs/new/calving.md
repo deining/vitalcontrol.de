@@ -9,7 +9,6 @@ description: >
   Cómo registrar un nuevo parto usando el dispositivo VitalControl.
 categorías: [Calving]
 etiquetas: [Calving]
-translationKey: new/calving
 ---
 ## Registrar un parto {#register-a-calving}
 

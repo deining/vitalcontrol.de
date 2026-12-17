@@ -3,7 +3,6 @@ title: A VitalControl készülék hardverkomponenseinek ellenőrzése
 linkTitle: Hardver
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Ellenőrizze a VitalControl készülék hardverkomponenseit, különösen, ha hardverhibára gyanakszik.
 kategóriák: [Diagnózis, Hardver]

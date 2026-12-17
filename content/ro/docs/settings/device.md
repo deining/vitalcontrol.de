@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [settings]
 etichete: [settings, device]
-translationKey: settings/device
 ---
 ## Oprire dispozitiv după {#shutdown-device-after}
 Pentru a seta perioada de inactivitate până când dispozitivul este oprit, procedați după cum urmează.

@@ -9,7 +9,6 @@ description: >
   Ici, vous pouvez consulter vos achats actuels et exporter les données.
 catégories: [Nouveau à la ferme]
 étiquettes: [Nouveau à la ferme]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Animaux achetés {#purchased-animals}
 

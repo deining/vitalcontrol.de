@@ -6,7 +6,6 @@ weight: 20
 description: >
   Restaurarea valorilor implicite pe dispozitivul dvs. VitalControl prin efectuarea unei resetări din fabrică.
 categorii: [Resetare]
-translationKey: reset/factory
 ---
 ## Efectuarea unei resetări din fabrică {#performing-a-factory-reset}
 

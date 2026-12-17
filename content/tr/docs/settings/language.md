@@ -8,7 +8,6 @@ description: >
   VitalControl cihazınızda kullanıcı arayüzünün dilini ayarlayın ve kalıcı olarak saklayın.
 Kategoriler: [Ayarlar]
 Etiketler: [Ayarlar, Dil]
-translationKey: settings/language
 ---
 ## Dilinizi ayarlama {#setting-your-language}
 

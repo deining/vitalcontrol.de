@@ -5,7 +5,6 @@ date: 2023-07-19
 description: >
   Додаток для синхронізації даних між VitalControl та сторонніми додатками.
 weight: 10
-translationKey: vcsynchronizer
 ---
 #### VCSynchronizer версія {{% version/vcsynchronizer component="vcsynchronizer" %}}, {{% version/vcsynchronizer component="vcsynchronizer" info="date" %}}
 

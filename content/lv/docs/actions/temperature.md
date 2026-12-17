@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Categories: [Darbības]
 tags: [Darbības, drudzis, temperatūra]
-translationKey: actions/temperature
 ---
 
 ## Mērīt drudzi {#measure-fever}

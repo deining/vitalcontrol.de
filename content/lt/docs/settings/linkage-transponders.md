@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [settings]
 Žymos: [settings, Maksimalus amžius, įsigytų veršelių maksimalus amžius, Gyvūno ID priskyrimas]
-translationKey: settings/link-transponder
 ---
 ## Nustatyti įsigytų veršelių maksimalų amžių {#set-maximum-age-of-purchased-calves}
 Norėdami nustatyti `{{<T "MaxAgeNewOnFarm" >}}` savo įrenginyje, atlikite šiuos veiksmus.

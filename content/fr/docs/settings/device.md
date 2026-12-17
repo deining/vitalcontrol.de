@@ -7,7 +7,6 @@ description: >
 date: 2023-07-26
 catégories: [paramètres]
 étiquettes: [paramètres, appareil]
-translationKey: settings/device
 ---
 ## Éteindre l'appareil après {#shutdown-device-after}
 Pour régler la période d'inactivité jusqu'à ce que l'appareil s'éteigne, procédez comme suit.

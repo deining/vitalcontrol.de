@@ -9,7 +9,6 @@ description: >
  Bireysel hayvanlarla ilgili önemli bilgileri görüntüleyin.
 Kategoriler: [Hayvan]
 Etiketler: [Hayvan, Sıcaklık, Boy, Hayvan verileri]
-translationKey: animal/animal
 ---
 ## Hayvan {#animal}
 

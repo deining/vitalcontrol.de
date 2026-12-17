@@ -9,7 +9,6 @@ description: >
  Pohranjivanje relevantnih postavki za prikupljanje podataka o životinjama
 categories: [settings]
 tags: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Pregled {#overview}

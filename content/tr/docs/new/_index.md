@@ -2,7 +2,6 @@
 title: Buzağılama ve satın alınan hayvanların kaydı
 linkTitle: Yeni
 description: VitalControl cihazında yeni hayvanların nasıl kaydedileceği.
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

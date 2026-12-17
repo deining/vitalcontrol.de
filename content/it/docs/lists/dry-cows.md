@@ -9,7 +9,6 @@ description: >
  Controlla il tuo elenco di vacche asciutte.
 categorie: [Liste]
 etichette: [Liste, vacca asciutta]
-translationKey: lists/dry-cows
 ---
 ## Elenco vacche asciutte {#dry-cows-list}
 

@@ -9,7 +9,6 @@ description: >
   Hogyan regisztráljuk egy állat elvesztését a VitalControl eszközzel.
 kategóriák: [Állatveszteség]
 címkék: [Állatveszteség]
-translationKey: new/animal-loss
 ---
 ## Állatveszteség rögzítése {#record-the-loss-of-an-animal}
 

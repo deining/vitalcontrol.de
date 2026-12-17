@@ -9,7 +9,6 @@ description: >
   Čia galite pritaikyti kelis gamyklinius standartus, susijusius su naujų gyvūnų registracija, pagal jūsų ūkio reikalavimus.
 kategorijos: [settings]
 Žymos: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Nustatyti numatytąsias vertes {#set-default-values}
 ### Nustatyti registruotą svorį {#set-recorded-weights}

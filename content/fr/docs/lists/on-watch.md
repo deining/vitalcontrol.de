@@ -9,7 +9,6 @@ description: >
  Consultez votre liste de surveillance.
 catégories: [Listes]
 étiquettes: [Listes, en surveillance]
-translationKey: lists/on-watch
 ---
 ## Liste de surveillance {#on-watch-list}
 

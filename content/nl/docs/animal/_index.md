@@ -9,7 +9,6 @@ description: >
  Bekijk belangrijke informatie gerelateerd aan individuele dieren.
 categorieën: [Dier]
 tags: [Dier, Temperatuur, Hoogte, Diergegevens]
-translationKey: animal/animal
 ---
 ## Dier {#animal}
 

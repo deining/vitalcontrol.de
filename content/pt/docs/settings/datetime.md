@@ -9,7 +9,6 @@ description: >
   Aqui, você define a data e a hora.
 categories: [Configurações]
 tags: [Configurações, Data e Hora]
-translationKey: settings/datetime
 ---
 ## Para definir a data {#to-set-the-date}
 {{% alert title="Aviso" color="warning" %}}

@@ -7,7 +7,6 @@ categorie: [Impostazioni]
 etichette: [Impostazioni, Numero azienda agricola]
 description: >
   Salva permanentemente il tuo ID aziendale nazionale ufficiale a dodici cifre sul dispositivo VitalControl.
-translationKey: settings/farm-number
 ---
 {{< alert title="Attenzione" >}}
 L'inserimento del numero aziendale è attualmente di interesse solo per gli agricoltori tedeschi. Gli agricoltori di tutte le altre nazionalità attualmente **non** beneficiano dell'inserimento dell'ID aziendale. Questo potrebbe cambiare con le future [versioni del firmware]({{< relref "../firmware/versions/" >}}) di VitalControl.

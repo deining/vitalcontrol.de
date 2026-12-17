@@ -9,7 +9,6 @@ description: >
   Como registrar a perda de um animal usando o dispositivo VitalControl.
 categories: [Perda de animal]
 tags: [Perda de animal]
-translationKey: new/animal-loss
 ---
 ## Registrar a perda de um animal {#record-the-loss-of-an-animal}
 

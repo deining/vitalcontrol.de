@@ -9,7 +9,6 @@ description: >
  Podívejte se na svůj sledovaný seznam.
 kategorie: [Seznamy]
 štítky: [Seznamy, sledování]
-translationKey: lists/on-watch
 ---
 ## Na sledovaném seznamu {#on-watch-list}
 

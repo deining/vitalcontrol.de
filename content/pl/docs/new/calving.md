@@ -9,7 +9,6 @@ description: >
   Jak zarejestrować nowe wycielenie za pomocą urządzenia VitalControl.
 kategorie: [Wycielenie]
 tagi: [Wycielenie]
-translationKey: new/calving
 ---
 ## Rejestracja wycielenia {#register-a-calving}
 

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorie: [Azioni]
 etichette: [Azioni, Deregistrare]
-translationKey: actions/unregister
 ---
 {{% alert title="Avviso" color="warning" %}}
 Non appena elimini il record dei dati dell'animale, non sarà più disponibile per scopi di valutazione! Se deregistri un animale, ma vuoi ad esempio valutare nuovamente lo sviluppo dell'animale in seguito, devi conservare il record dei dati dell'animale!

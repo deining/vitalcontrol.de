@@ -7,7 +7,6 @@ description: >
 date: 2023-07-26
 categories: [Filtrs]
 tags: [Filtrs]
-translationKey: filter
 ---
 ## Filtru piemērošana {#applying-filters}
 

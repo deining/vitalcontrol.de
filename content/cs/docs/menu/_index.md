@@ -9,7 +9,6 @@ description: >
   Zobrazuje interaktivní strom menu zařízení VitalControl.
 kategorie: [Menu]
 štítky: [Hlavní menu, Akce]
-translationKey: menu-tree
 no_list: true
 ---
 

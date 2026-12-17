@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [settings]
 címkék: [settings, device]
-translationKey: settings/device
 ---
 ## Eszköz kikapcsolása után {#shutdown-device-after}
 Az eszköz kikapcsolásáig tartó inaktivitási időszak beállításához kövesse az alábbi lépéseket.

@@ -9,7 +9,6 @@ description: >
   Aici puteți ajusta mai multe standarde setate din fabrică referitoare la înregistrarea noilor animale conform cerințelor fermei dvs.
 categorii: [settings]
 etichete: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Setare valori implicite {#set-default-values}
 ### Setare greutate înregistrată {#set-recorded-weights}

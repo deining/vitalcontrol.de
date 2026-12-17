@@ -6,5 +6,4 @@ weight: 50
 draft: false
 description: >
   Vedlikeholdsrelaterte emner og funksjoner som er nyttige for feilsøking.
-translationKey: vcsynchronizer/maintenance  
 ---

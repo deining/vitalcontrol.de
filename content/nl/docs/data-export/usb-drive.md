@@ -7,7 +7,6 @@ description: >
   Exporteer CSV-gegevensbestanden met dierengegevens en meetwaarden opgeslagen op het VitalControl-apparaat naar een USB-stick.
 categorieën: [Gegevensexport]
 tags: [CSV-bestanden, USB-stick]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/nl "Om een export van uw apparaatgegevens uit te voeren," %}}
 

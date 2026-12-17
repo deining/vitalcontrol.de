@@ -9,7 +9,6 @@ description: >
   Viser den interaktive menustruktur af VitalControl-enheden.
 kategorier: [Menu]
 tags: [Hovedmenu, Handlinger]
-translationKey: menu-tree
 no_list: true
 ---
 

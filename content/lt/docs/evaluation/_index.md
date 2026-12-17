@@ -2,7 +2,6 @@
 title: Vertinimas
 linkTitle: Vertinimas
 description: Įvertinkite savo saugomus duomenis.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

@@ -3,7 +3,6 @@ title: Kontrollige oma VitalControl seadme riistvarakomponente
 linkTitle: Riistvara
 date: 2023-08-07T10:09:46+02:00
 draft: false
-translationKey: diagnosis/hardware
 description: >
   Kontrollige oma VitalControl seadme riistvarakomponente, eriti kui kahtlustate riistvaraviga.
 kategooriad: [Diagnoos, Riistvara]

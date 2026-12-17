@@ -8,7 +8,6 @@ description: >
  Wyrejestrowanie zwierząt z Twojego VitalControl.
 Kategorien: [Animaldata]
 tagi: [Animaldata, Unregister]
-translationKey: device/unregister-animals
 ---
 ## Wyrejestrowanie zwierząt {#unregister-animals}
 

@@ -8,7 +8,6 @@ description: >
   Aseta ja tallenna pysyvästi käyttöliittymän kieli VitalControl-laitteellasi.
 luokat: [Asetukset]
 tagit: [Asetukset, Kieli]
-translationKey: settings/language
 ---
 ## Kielen asettaminen {#setting-your-language}
 

@@ -5,7 +5,6 @@ date: 2023-07-26
 description: >
   Ierīces un procesa iestatījumi jūsu VitalControl ierīcei
 weight: 70
-translationKey: settings
 no_list: true
 maphilight: true
 ---

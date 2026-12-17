@@ -1,7 +1,6 @@
 ---
 title: Galvenā izvēlne
 linkTitle: Galvenā izvēlne
-translationKey: mainmenu
 weight: 130
 no_list: true
 maphilight: true

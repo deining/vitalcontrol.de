@@ -9,7 +9,6 @@ description: >
   Brug stregkodescanneren til at registrere en række dyr.
 kategorier: [Bulk-recording]
 tags: [Bulk-recording]
-translationKey: new/bulk-recording
 ---
 ## Masse-registrering {#bulk-recording}
 

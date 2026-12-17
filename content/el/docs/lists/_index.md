@@ -2,7 +2,6 @@
 title: Λίστες
 linkTitle: Λίστες
 description: Ελέγξτε τις λίστες των ζώων σας
-translationKey: lists
 weight: 50
 no_list: true
 maphilight: true

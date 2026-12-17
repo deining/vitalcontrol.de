@@ -9,7 +9,6 @@ description: >
   Zde můžete zobrazit své aktuální nákupy a exportovat data.
 kategorie: [Nové na farmě]
 štítky: [Nové na farmě]
-translationKey: new-on-farm/new-on-farm
 ---
 ## Zakoupená zvířata {#purchased-animals}
 

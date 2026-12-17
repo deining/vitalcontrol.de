@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Darbības]
 tags: [Darbības, Atcelt reģistrāciju]
-translationKey: actions/unregister
 ---
 {{% alert title="Brīdinājums" color="warning" %}}
 Tiklīdz jūs izdzēšat dzīvnieka datu ierakstu, tas vairs nav pieejams novērtēšanas nolūkiem! Ja jūs atceļat dzīvnieka reģistrāciju, bet vēlaties, piemēram, vēlreiz novērtēt dzīvnieka attīstību, jums ir jāsaglabā dzīvnieka datu ieraksts!

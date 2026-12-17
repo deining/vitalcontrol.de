@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Naprava]
 tags: [Naprava]
-translationKey: device/temperature-measurement
 ---
 ## Preizkus merjenja temperature {#test-temperature-measurement}
 

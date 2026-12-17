@@ -9,7 +9,6 @@ description: >
  Перегляньте список ваших сухостійних корів.
 categories: [Lists]
 tags: [Lists, dry cow]
-translationKey: lists/dry-cows
 ---
 ## Список сухостійних корів {#dry-cows-list}
 

@@ -9,7 +9,6 @@ description: >
  Az állati adatgyűjtéshez szükséges beállítások tárolása
 kategóriák: [settings]
 címkék: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Áttekintés {#overview}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akce]
 štítky: [Akce]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Další zvíře {#next-animal}

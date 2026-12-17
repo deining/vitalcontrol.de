@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Sušenje]
 tags: [Sušenje]
-translationKey: actions/dry-cows
 ---
 
 ## Sušenje {#dry-off}

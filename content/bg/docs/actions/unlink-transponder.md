@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Транспондер]
 тагове: [Транспондер]
-translationKey: actions/transponder-unlink
 ---
 {{% alert title="Внимание" color="warning" %}}
 Тази функция не е активирана по подразбиране! Активирайте я както е описано в [настройките на действията](../settings/).

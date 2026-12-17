@@ -9,7 +9,6 @@ description: >
   Qui puoi adattare diversi standard preimpostati riguardanti la registrazione di nuovi animali ai requisiti della tua fattoria.
 categorie: [settings]
 etichette: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Imposta valori predefiniti {#set-default-values}
 ### Imposta peso registrato {#set-recorded-weights}

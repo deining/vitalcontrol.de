@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Osušit]
 štítky: [Osušit]
-translationKey: actions/dry-cows
 ---
 
 ## Osušit {#dry-off}

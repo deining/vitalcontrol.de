@@ -9,7 +9,6 @@ description: >
  Aici puteți vizualiza toate animalele cărora nu li s-a atribuit încă un transponder și le puteți atribui un transponder.
 categorii: [Nou pe fermă, ID național animal]
 etichete: [Nou pe fermă, ID național animal]
-translationKey: new-on-farm/no-transponder-assigned
 ---
 ## Fără transponder atribuit {#no-transponder-assigned}
 

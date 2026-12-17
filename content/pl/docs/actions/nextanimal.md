@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akcje]
 tagi: [Akcje]
-translationKey: actions/next-animal
 draft: true
 ---
 ## Następne zwierzę {#next-animal}

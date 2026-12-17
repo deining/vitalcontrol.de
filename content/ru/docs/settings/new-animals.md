@@ -9,7 +9,6 @@ description: >
   Здесь вы можете настроить несколько заводских стандартов, касающихся регистрации новых животных, в соответствии с требованиями вашей фермы.
 категории: [settings]
 теги: [settings, Default values]
-translationKey: settings/new-animals
 ---
 ## Установка значений по умолчанию {#set-default-values}
 ### Установка зарегистрированного веса {#set-recorded-weights}

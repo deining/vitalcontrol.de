@@ -7,7 +7,6 @@ description: >
   Exportera CSV-datafiler som innehåller djurdata och mätvärden lagrade på VitalControl-enheten till ett USB-minne.
 Kategorier: [Dataexport]
 Taggar: [CSV-filer, USB-minne]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/en "För att utföra en export av dina enhetsdata," %}}
 

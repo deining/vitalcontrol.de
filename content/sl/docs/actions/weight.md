@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Dejanja]
 tags: [Dejanja, teža]
-translationKey: actions/weight
 ---
 
 ## Zabeleži težo {#record-weight}

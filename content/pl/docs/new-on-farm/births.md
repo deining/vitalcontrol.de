@@ -9,7 +9,6 @@ description: >
   Tutaj możesz zobaczyć swoje porody i utworzyć plik eksportu.
 kategorie: [Porody]
 tagi: [Porody]
-translationKey: new-on-farm/births
 ---
 ## Porody {#births}
 

@@ -5,5 +5,4 @@ date: 2023-07-20
 weight: 30
 description: >
   Exportați datele despre animale și valorile măsurătorilor pe VitalControl în fișiere de date CSV.
-translationKey: data-export
 ---

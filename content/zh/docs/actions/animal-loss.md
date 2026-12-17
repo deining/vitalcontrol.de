@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [動作]
 tags: [動作, 動物損失]
-translationKey: actions/animal-loss
 ---
 
 ## 動物損失 {#animal-loss}

@@ -8,7 +8,6 @@ luokat: [Asetukset]
 tagit: [Asetukset, Maatilan numero]
 description: >
   Tallenna virallinen kaksitoistamerkkinen kansallinen maatilatunnus pysyvästi VitalControl-laitteeseesi.
-translationKey: settings/farm-number
 ---
 {{< alert title="Huomio" >}}
 Maatilan numeron syöttäminen koskee tällä hetkellä vain saksalaisia viljelijöitä. Muiden kansallisuuksien viljelijät eivät tällä hetkellä hyödy maatilatunnuksen syöttämisestä. Tämä saattaa muuttua tulevissa [laitteiston versioissa]({{< relref "../firmware/versions/" >}}) VitalControl-laitteessa.

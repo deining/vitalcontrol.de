@@ -9,7 +9,6 @@ description: >
   Burada, tarih ve saati ayarlarsınız.
 Kategoriler: [Ayarlar]
 Etiketler: [Ayarlar, Tarih ve Saat]
-translationKey: settings/datetime
 ---
 ## Tarihi ayarlamak için {#to-set-the-date}
 {{% alert title="Uyarı" color="warning" %}}

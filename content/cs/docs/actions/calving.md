@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Telení]
 štítky: [Telení]
-translationKey: actions/calving
 ---
 {{% alert title="Tip" %}}
 Tato funkce je zobrazena pouze pro krávy, nikoli pro telata nebo jehňata.

@@ -9,7 +9,6 @@ description: >
   Könnyítse meg a friss tehenek ellenőrzését.
 kategóriák: [Lists]
 címkék: [Lists, fresh cow]
-translationKey: lists/fresh-cows
 ---
 ### Friss tehenek listája {#fresh-cows-list}
 

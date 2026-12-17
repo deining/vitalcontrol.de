@@ -6,5 +6,4 @@ weight: 50
 draft: false
 description: >
   Karbantartással kapcsolatos témák és funkciók, amelyek hasznosak a hibaelhárításhoz.
-translationKey: vcsynchronizer/maintenance  
 ---

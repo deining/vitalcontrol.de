@@ -5,7 +5,6 @@ date: 2023-07-19
 weight: 10
 description: >
   Hogyan telepítsük a VCSynchronizer szoftvert Windows PC-re
-translationKey: vcsynchronizer/installation  
 ---
 1. Töltse le a [telepítő fájlt](/download/SetupVitalControlSynchronizer.exe) a VC Synchronizer szoftverhez.
 

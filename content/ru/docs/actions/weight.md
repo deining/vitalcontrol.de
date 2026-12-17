@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Действия]
 теги: [Действия, вес]
-translationKey: actions/weight
 ---
 
 ## Запись веса {#record-weight}

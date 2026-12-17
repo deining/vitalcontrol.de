@@ -9,7 +9,6 @@ description: >
  Opbevaring af relevante indstillinger for dyredataindsamling
 kategorier: [settings]
 tags: [settings, data acquisition]
-translationKey: settings/data-acquisition
 maphilight: true
 ---
 ## Oversigt {#overview}

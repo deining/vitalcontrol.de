@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategorier: [Åtgärder]
 Taggar: [Åtgärder, under bevakning]
-translationKey: actions/on-watch
 ---
 
 ## Under bevakning {#on-watch}

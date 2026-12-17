@@ -9,7 +9,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Actions]
 címkék: [Actions, újszülött gondozása]
-translationKey: actions/newborn-care
 ---
 
 ## Újszülött gondozása

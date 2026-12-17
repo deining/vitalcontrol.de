@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Actions]
 tags: [Actions, Unregister]
-translationKey: actions/unregister
 ---
 {{% alert title="Warning" color="warning" %}}
 As soon as you delete the animal data record, it is no longer available for evaluation purposes! If you deregister an animal, but want for example evaluate the animal's development again afterwards, you must retain the animal data record!

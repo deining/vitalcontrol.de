@@ -9,7 +9,6 @@ description: >
  Šeit jūs izvēlaties temperatūras un masas vienības.
 categories: [settings]
 tags: [settings, units]
-translationKey: settings/units
 ---
 ## Iestatīt temperatūras vienību {#set-temperature-unit}
 

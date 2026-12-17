@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [Ενέργειες]
 ετικέτες: [Ενέργειες, σε παρακολούθηση]
-translationKey: actions/on-watch
 ---
 
 ## Σε παρακολούθηση {#on-watch}

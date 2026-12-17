@@ -6,7 +6,6 @@ weight: 20
 description: >
   Vraćanje podrazumijevanih vrijednosti na vašem VitalControl uređaju izvođenjem fabričkog resetovanja.
 categories: [Resetovanje]
-translationKey: reset/factory
 ---
 ## Izvođenje fabričkog resetovanja {#performing-a-factory-reset}
 

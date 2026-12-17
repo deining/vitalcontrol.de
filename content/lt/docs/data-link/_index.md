@@ -6,5 +6,4 @@ description: >
   VitalControl įrenginiui yra keletas sujungimo galimybių efektyviems duomenų mainams su kitais aparatinės ir programinės įrangos sprendimais.
 draft: false
 weight: 20
-translationKey: data-link
 ---

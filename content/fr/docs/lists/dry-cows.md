@@ -9,7 +9,6 @@ description: >
  Consultez votre liste de vaches taries.
 catégories: [Listes]
 étiquettes: [Listes, vache tarie]
-translationKey: lists/dry-cows
 ---
 ## Liste des vaches taries {#dry-cows-list}
 

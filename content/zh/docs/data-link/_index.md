@@ -6,5 +6,4 @@ description: >
   VitalControl 裝置有多種連接選項，可與其他硬體和軟體解決方案進行高效的資料交換。
 draft: false
 weight: 20
-translationKey: data-link
 ---

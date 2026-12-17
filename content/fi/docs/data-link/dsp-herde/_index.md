@@ -7,5 +7,4 @@ description: >
   Tallenna lämpötilat, painot ja terveystiedot helposti VitalControl-laitteella ja tuo tallennetut tiedot *Herde*-ohjelmistoon.
 weight: 30
 luokat: [DSP Herde]
-translationKey: DSPherde
 ---

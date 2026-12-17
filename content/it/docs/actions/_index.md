@@ -3,7 +3,6 @@ title: Esegui azioni sull'animale
 linkTitle: Azioni
 description: Esegui diverse azioni sugli animali.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

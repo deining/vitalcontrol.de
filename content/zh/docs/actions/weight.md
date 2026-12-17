@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [動作]
 tags: [動作, 體重]
-translationKey: actions/weight
 ---
 
 ## 記錄體重 {#record-weight}

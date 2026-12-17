@@ -9,7 +9,6 @@ description: >
  Zobacz ważne informacje dotyczące poszczególnych zwierząt.
 kategorie: [Zwierzę]
 tagi: [Zwierzę, Temperatura, Wzrost, Dane zwierząt]
-translationKey: animal/animal
 ---
 ## Zwierzę {#animal}
 

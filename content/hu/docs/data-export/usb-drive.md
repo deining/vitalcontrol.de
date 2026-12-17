@@ -7,7 +7,6 @@ description: >
   Állatadatokat és mérési értékeket tartalmazó CSV adatfájlok exportálása a VitalControl eszközről egy USB flash meghajtóra.
 kategóriák: [Adatok exportálása]
 címkék: [CSV fájlok, USB flash meghajtó]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/hu "Az eszköz adatainak exportálásához," %}}
 

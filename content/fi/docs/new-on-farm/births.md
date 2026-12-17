@@ -9,7 +9,6 @@ description: >
   Täältä voit tarkastella syntyneitä ja luoda vientitiedoston.
 luokat: [Syntymät]
 tagit: [Syntymät]
-translationKey: new-on-farm/births
 ---
 ## Syntymät {#births}
 

@@ -5,7 +5,6 @@ date: 2017-01-03
 description: >
   Επαναφορά των προεπιλεγμένων τιμών στη συσκευή σας VitalControl εκτελώντας μια επαναφορά εργοστασίου.
 κατηγορίες: [Reset]
-translationKey: reset/factory
 ---
 ## Εκτέλεση επαναφοράς εργοστασίου {#performing-a-factory-reset}
 

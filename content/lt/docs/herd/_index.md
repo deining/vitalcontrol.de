@@ -9,7 +9,6 @@ description: >
  Peržiūrėkite svarbią informaciją apie savo bandą.
 kategorijos: [Banda]
 Žymos: [Banda, Temperatūra, Svoris, Įvertinimas, Gyvūnų duomenys]
-translationKey: herd
 ---
 ## Banda {#herd}
 

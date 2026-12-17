@@ -9,7 +9,6 @@ description: >
   Ovdje možete vidjeti svoje porode i kreirati izvoznu datoteku.
 categories: [Porodi]
 tags: [Porodi]
-translationKey: new-on-farm/births
 ---
 ## Porodi {#births}
 

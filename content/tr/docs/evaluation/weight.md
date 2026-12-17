@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 Kategoriler: [Değerlendirme]
 Etiketler: [Değerlendirme, ağırlık]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="İpucu" %}}

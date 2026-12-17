@@ -9,7 +9,6 @@ description: >
  Sprawdź swoją listę obserwacyjną.
 kategorie: [Listy]
 tagi: [Listy, na obserwacji]
-translationKey: lists/on-watch
 ---
 ## Na liście obserwacyjnej {#on-watch-list}
 

@@ -9,7 +9,6 @@ description: >
  Skatīt svarīgu informāciju par savu ganāmpulku.
 categories: [Ganāmpulks]
 tags: [Ganāmpulks, Temperatūra, Svars, Vērtējums, Dzīvnieku dati]
-translationKey: herd
 ---
 ## Ganāmpulks {#herd}
 

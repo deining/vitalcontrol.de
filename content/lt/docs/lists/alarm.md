@@ -9,7 +9,6 @@ description: >
   Patikrinkite savo pavojaus sąrašą.
 kategorijos: [Sąrašai]
 Žymos: [Sąrašai, pavojaus]
-translationKey: lists/alarm
 ---
 ## Pavojaus sąrašas {#alarm-list}
 

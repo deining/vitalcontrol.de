@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 κατηγορίες: [settings]
 ετικέτες: [settings, Μέγιστη ηλικία, μέγιστη ηλικία αγορασμένων μοσχαριών, Ανάθεση αναγνωριστικού ζώου]
-translationKey: settings/link-transponder
 ---
 ## Ορισμός μέγιστης ηλικίας αγορασμένων μοσχαριών {#set-maximum-age-of-purchased-calves}
 Για να ορίσετε την `{{<T "MaxAgeNewOnFarm" >}}` στη συσκευή σας, προχωρήστε ως εξής.

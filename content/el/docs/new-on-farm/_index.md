@@ -2,7 +2,6 @@
 title: Νέο στη φάρμα
 linkTitle: Νέο στη φάρμα
 description: Διαχειριστείτε τα νέα σας ζώα.
-translationKey: new-on-farm
 weight: 52
 no_list: true
 maphilight: true

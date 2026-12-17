@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Izsaukt piegādātāja informāciju
-translationKey: device/info/about
 ---
 ## Izsaukt izvēlni "Par" {#call-up-menu-about}
 

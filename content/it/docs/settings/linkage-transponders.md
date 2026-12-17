@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorie: [settings]
 etichette: [settings, Età massima, età massima dei vitelli acquistati, Assegnazione ID animale]
-translationKey: settings/link-transponder
 ---
 ## Imposta l'età massima dei vitelli acquistati {#set-maximum-age-of-purchased-calves}
 Per impostare l'`{{<T "MaxAgeNewOnFarm" >}}` sul tuo dispositivo, procedi come segue.

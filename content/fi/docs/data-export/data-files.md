@@ -8,7 +8,6 @@ description: >
 luokat: [Tietojen vienti]
 tagit: [vientitiedostot, lämpötilat, painot, arvioinnit]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Yleistä tietoa {#general-information}
 

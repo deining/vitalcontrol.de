@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 catégories: [Évaluation]
 étiquettes: [Évaluation, Mortalité]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Conseil" %}}
 Vous ne pouvez pas utiliser de filtres pour animaux dans l'analyse du taux de perte. Les pertes de veaux vous sont automatiquement affichées.

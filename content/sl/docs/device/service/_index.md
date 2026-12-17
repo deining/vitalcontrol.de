@@ -8,7 +8,6 @@ description: >
   Preverite gonilnike naprave, posodobite vdelano programsko opremo in izvedite test dosega
 categories: [Naprava]
 tags: [Naprava]
-translationKey: device/service
 no_list: true
 maphilight: true
 ---

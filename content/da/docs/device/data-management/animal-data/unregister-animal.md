@@ -8,7 +8,6 @@ description: >
  Afmeld dyr fra din VitalControl.
 Kategorien: [Dyredata]
 Tags: [Dyredata, Afmeld]
-translationKey: device/unregister-animals
 ---
 ## Afmeld dyr {#unregister-animals}
 

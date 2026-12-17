@@ -7,7 +7,6 @@ description: >
   Definējiet sinhronizācijas parametrus datu apmaiņai starp programmatūru *Herde* un ierīci VitalControl.
 weight: 10
 categories: [DSP Herde]
-translationKey: DSPherde/installation
 ---
 Pirms pirmās [datu apmaiņas](../data-exchange/), tehnoloģijas savienojums ar ierīci VitalControl ir jāizveido un jāiestata vienreiz.
 

@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  S pomočjo obnove podatkov lahko celotne podatke naprave VitalControl obnovite na drugo napravo z uporabo varnostne kopije.
-translationKey: restore
 ---
 {{% usb-drive/en "Za obnovitev varnostne kopije podatkov na vaši napravi VitalControl," %}}
 

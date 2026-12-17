@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorii: [Dispozitiv, Export de date]
 etichete: [Dispozitiv, Export de date]
-translationKey: device/save-data
 no_list: true
 maphilight: true
 ---

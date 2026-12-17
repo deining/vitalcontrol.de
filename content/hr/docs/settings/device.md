@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [settings]
 tags: [settings, device]
-translationKey: settings/device
 ---
 ## Isključivanje uređaja nakon {#shutdown-device-after}
 Da biste postavili razdoblje neaktivnosti do isključivanja uređaja, postupite na sljedeći način.

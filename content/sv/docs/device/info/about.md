@@ -6,7 +6,6 @@ weight: 40
 draft: false
 description: >
  Visa leverantörsinformation
-translationKey: device/info/about
 ---
 ## Visa meny "Om" {#call-up-menu-about}
 

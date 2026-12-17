@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 catégories: [Évaluation]
 étiquettes: [Évaluation, poids]
-translationKey: evaluation/weight
 maphilight: true
 ---
 {{% alert title="Conseil" %}}

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Действия]
 тагове: [Действия, на наблюдение]
-translationKey: actions/on-watch
 ---
 
 ## На наблюдение {#on-watch}

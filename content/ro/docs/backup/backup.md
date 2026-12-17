@@ -7,7 +7,6 @@ description: >
   Prin intermediul unui backup de date, se creează un fișier de backup care conține toate datele stocate pe dispozitivul VitalControl.
 categorii: [Backup de date]
 etichete: [fișier de backup, unitate flash USB]
-translationKey: backup
 ---
 {{% usb-drive/ro "Pentru a efectua un backup de date pentru dispozitivul dvs.," %}}
 

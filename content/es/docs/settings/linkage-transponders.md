@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categorías: [settings]
 etiquetas: [settings, Edad máxima, Comprados terneros edad maximá, Asignación ID animal]
-translationKey: settings/link-transponder
 ---
 ## Establecer la Comprados terneros edad maximá {#set-maximum-age-of-purchased-calves}
 Para configurar la `{{<T "MaxAgeNewOnFarm" >}}` en tu dispositivo, procede de la siguiente manera.

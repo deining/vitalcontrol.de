@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorier: [Evaluation]
 tags: [Evaluation, Mortality]
-translationKey: evaluation/mortality
 ---
 {{% alert title="Hint" %}}
 Du kan ikke bruge dyrefiltre inden for tabshastighedsanalysen. Kalvetab vises automatisk for dig.

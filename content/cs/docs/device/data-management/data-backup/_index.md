@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Zařízení, Export dat]
 štítky: [Zařízení, Export dat]
-translationKey: device/save-data
 no_list: true
 maphilight: true
 ---

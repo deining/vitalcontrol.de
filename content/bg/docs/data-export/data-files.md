@@ -8,7 +8,6 @@ description: >
 категории: [Експорт на данни]
 тагове: [експортни файлове, температури, тегла, оценки]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Обща информация {#general-information}
 

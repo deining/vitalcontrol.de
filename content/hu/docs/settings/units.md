@@ -9,7 +9,6 @@ description: >
  Itt választhatja ki a hőmérséklet és a tömeg egységeit.
 kategóriák: [settings]
 címkék: [settings, units]
-translationKey: settings/units
 ---
 ## Hőmérsékleti egység beállítása {#set-temperature-unit}
 

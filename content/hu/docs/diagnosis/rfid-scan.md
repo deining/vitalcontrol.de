@@ -6,7 +6,6 @@ draft: false
 kategóriák: [Diagnosztika, RFID Szkennelés]
 description: >
   Ellenőrizze RFID szkennerének hatótávolságát, vagy mutassa meg az olvasási protokollt és az ismeretlen transzpondereken tárolt számokat.
-translationKey: diagnosis/rfid-scan
 weight: 20
 ---
 

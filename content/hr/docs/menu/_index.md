@@ -9,7 +9,6 @@ description: >
   Prikazuje interaktivno stablo izbornika uređaja VitalControl.
 Categories: [Izbornik]
 tags: [Glavni izbornik, Akcije]
-translationKey: menu-tree
 no_list: true
 ---
 

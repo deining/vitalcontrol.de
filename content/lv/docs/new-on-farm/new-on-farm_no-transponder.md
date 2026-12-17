@@ -9,7 +9,6 @@ description: >
   Šeit jūs piešķirat transponderu jauniem dzīvniekiem bez transpondera.
 categories: [Jauns saimniecībā, transponders]
 tags: [Jauns saimniecībā, transponders]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### Jauns saimniecībā, bez transpondera {#new-on-farm-no-transponder}
 

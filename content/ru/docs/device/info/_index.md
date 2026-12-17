@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Устройство]
 теги: [Устройство]
-translationKey: device/info
 no_list: true
 maphilight: true
 ---

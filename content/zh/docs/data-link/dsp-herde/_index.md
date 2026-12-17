@@ -7,5 +7,4 @@ description: >
   使用 VitalControl 設備輕鬆記錄溫度、重量和健康數據，並將記錄的數據導入 *Herde* 軟體。
 weight: 30
 categories: [DSP Herde]
-translationKey: DSPherde
 ---

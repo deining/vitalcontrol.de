@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akcje]
 tagi: [Akcje, na obserwacji]
-translationKey: actions/on-watch
 ---
 
 ## Na obserwacji {#on-watch}
@@ -42,7 +41,6 @@ Jeśli ta akcja nie jest dostępna, prawdopodobnie została dezaktywowana! Aktyw
 ```markdown
 ---
 slug: /guides/using-graphql
-translationKey: usingGraphQL
 ---
 
 # Using GraphQL

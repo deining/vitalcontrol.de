@@ -2,7 +2,6 @@
 title: Novērtēšana
 linkTitle: Novērtēšana
 description: Novērtējiet savus saglabātos datus.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

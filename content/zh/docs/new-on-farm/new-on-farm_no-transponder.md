@@ -9,7 +9,6 @@ description: >
   在這裡，您可以為沒有晶片的新動物分配晶片。
 categories: [新進農場, 晶片]
 tags: [新進農場, 晶片]
-translationKey: new-on-farm/new-on-farm, no transponder
 ---
 ### 新進農場，無晶片 {#new-on-farm-no-transponder}
 

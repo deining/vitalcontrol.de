@@ -7,7 +7,6 @@ description: >
   Exportujte soubory CSV obsahující data o zvířatech a hodnoty měření uložené na zařízení VitalControl na USB flash disk.
 kategorie: [Export dat]
 štítky: [CSV soubory, USB flash disk]
-translationKey: data-export/usb-drive
 ---
 {{% usb-drive/cs "Pro provedení exportu dat vašeho zařízení," %}}
 

@@ -9,7 +9,6 @@ description: >
   Atvieglojiet svaigu govju kontroli.
 categories: [Saraksti]
 tags: [Saraksti, svaiga govs]
-translationKey: lists/fresh-cows
 ---
 ### Svaigu govju saraksts {#fresh-cows-list}
 

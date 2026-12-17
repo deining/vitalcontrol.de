@@ -6,7 +6,6 @@ draft: false
 weight: 20
 type: docs
 slug: ummeldung
-translationKey: massenmeldung/ummeldung
 description: >
   Melden Sie gemäß der folgenden Anleitung im HI-Tier Portal unter Zuhilfenahme der CSV-Exportdatei ihre Tiere von einem Betrieb auf einen anderen um.
 ---

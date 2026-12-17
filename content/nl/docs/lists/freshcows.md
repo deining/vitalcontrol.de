@@ -9,7 +9,6 @@ description: >
   Faciliteer de controle van uw verse koeien.
 categorieën: [Lijsten]
 tags: [Lijsten, verse koe]
-translationKey: lists/fresh-cows
 ---
 ### Lijst van verse koeien {#fresh-cows-list}
 

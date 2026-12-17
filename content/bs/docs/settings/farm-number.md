@@ -7,7 +7,6 @@ categories: [Postavke]
 tags: [Postavke, Broj farme]
 description: >
   Trajno sačuvajte svoj službeni dvanaestocifreni nacionalni ID farme na uređaju VitalControl.
-translationKey: settings/farm-number
 ---
 {{< alert title="Pažnja" >}}
 Unos broja farme trenutno je relevantan samo za njemačke farmere. Farmeri svih drugih nacionalnosti trenutno **ne** imaju koristi od unosa ID-a farme. Ovo se može promijeniti s budućim [verzijama firmvera]({{< relref "../firmware/versions/" >}}) VitalControl-a.

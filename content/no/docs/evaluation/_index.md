@@ -2,7 +2,6 @@
 title: Evaluering
 linkTitle: Evaluering
 description: Evaluer dine lagrede data.
-translationKey: evaluation
 no_list: true
 maphilight: true
 ---

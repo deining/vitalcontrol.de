@@ -8,7 +8,6 @@ description: >
 categories: [Datu eksports]
 tags: [eksporta faili, temperatūras, svari, vērtējumi]
 slug: export-files
-translationKey: data-export/data-files
 ---
 ## Vispārīga informācija {#general-information}
 

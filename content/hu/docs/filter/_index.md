@@ -7,7 +7,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Szűrő]
 címkék: [Szűrő]
-translationKey: filter
 ---
 ## Szűrők alkalmazása {#applying-filters}
 

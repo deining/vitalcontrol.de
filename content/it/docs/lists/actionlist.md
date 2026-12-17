@@ -9,7 +9,6 @@ description: >
  Controlla il tuo elenco di azioni.
 categorie: [Liste]
 etichette: [Liste, Azione]
-translationKey: lists/action
 ---
 ## Elenco azioni {#action-list}
 

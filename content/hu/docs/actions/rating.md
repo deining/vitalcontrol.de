@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Actions]
 címkék: [Actions, Rating]
-translationKey: actions/animal-rating
 ---
 
 ## Értékeld az állataidat {#rate-your-animals}

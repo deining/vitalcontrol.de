@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorie: [Akce]
 štítky: [Akce, horečka, teplota]
-translationKey: actions/temperature
 ---
 
 ## Měření horečky {#measure-fever}

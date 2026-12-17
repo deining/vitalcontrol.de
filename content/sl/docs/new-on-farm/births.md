@@ -9,7 +9,6 @@ description: >
   Tukaj lahko vidite svoja rojstva in ustvarite izvozno datoteko.
 categories: [Rojstva]
 tags: [Rojstva]
-translationKey: new-on-farm/births
 ---
 ## Rojstva {#births}
 

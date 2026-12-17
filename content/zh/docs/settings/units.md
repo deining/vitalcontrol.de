@@ -9,7 +9,6 @@ description: >
  在此選擇溫度和質量的單位。
 categories: [settings]
 tags: [settings, units]
-translationKey: settings/units
 ---
 ## 設定溫度單位 {#set-temperature-unit}
 

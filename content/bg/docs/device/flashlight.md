@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 категории: [Device]
 тагове: [Device]
-translationKey: device/flashlight
 ---
 ## Активиране и деактивиране на светлината {#activate-and-deactivate-light}
  

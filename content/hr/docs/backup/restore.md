@@ -5,7 +5,6 @@ date: 2023-07-20
 weight: 20
 description: >
  Putem vraćanja podataka, svi podaci uređaja VitalControl mogu se vratiti na drugi uređaj koristeći sigurnosnu kopiju.
-translationKey: restore
 ---
 {{% usb-drive/en "Kako biste vratili sigurnosnu kopiju podataka na vaš VitalControl uređaj," %}}
 

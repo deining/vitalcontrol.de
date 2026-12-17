@@ -2,7 +2,6 @@
 title: 登記分娩和購買的動物
 linkTitle: 新增
 description: 如何在 VitalControl 設備上登記新動物。
-translationKey: new
 weight: 50
 no_list: true
 maphilight: true

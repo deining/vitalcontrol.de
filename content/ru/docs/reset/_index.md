@@ -5,5 +5,4 @@ date: 2017-01-02
 description: >
   Сброс настроек устройства VitalControl и/или удаление всех данных о животных.
 weight: 40
-translationKey: reset
 ---

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [Uređaj]
 tags: [Uređaj]
-translationKey: device/flashlight
 ---
 ## Aktivirajte i deaktivirajte svjetlo {#activate-and-deactivate-light}
 

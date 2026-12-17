@@ -7,7 +7,6 @@ kategorie: [Nastavení]
 štítky: [Nastavení, Číslo farmy]
 description: >
   Trvale uložte své oficiální dvanáctimístné národní ID farmy na zařízení VitalControl.
-translationKey: settings/farm-number
 ---
 {{< alert title="Pozor" >}}
 Zadání čísla farmy je v současné době zajímavé pouze pro německé farmáře. Farmáři z jiných zemí aktuálně **ne**těží ze zadání ID farmy. To se může změnit s budoucími [verzemi firmwaru]({{< relref "../firmware/versions/" >}}) VitalControl.

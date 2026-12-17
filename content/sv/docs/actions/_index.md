@@ -3,7 +3,6 @@ title: Utför åtgärder på djuret
 linkTitle: Åtgärder
 description: Utför olika djuråtgärder.
 no_list: true
-translationKey: actions
 weight: 50
 maphilight: true
 ---

@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 categories: [裝置, 資料匯出]
 tags: [裝置, 資料匯出]
-translationKey: device/data-management
 no_list: true
 maphilight: true
 ---

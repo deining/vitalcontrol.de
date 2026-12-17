@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategóriák: [Actions]
 címkék: [Actions, fever, temperature]
-translationKey: actions/temperature
 ---
 
 ## Lázmérés {#measure-fever}

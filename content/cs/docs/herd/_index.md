@@ -9,7 +9,6 @@ description: >
  Zobrazte důležité informace o vašem stádu.
 kategorie: [Stádo]
 štítky: [Stádo, Teplota, Hmotnost, Hodnocení, Údaje o zvířatech]
-translationKey: herd
 ---
 ## Stádo {#herd}
 

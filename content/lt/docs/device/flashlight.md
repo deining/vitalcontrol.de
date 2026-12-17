@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategorijos: [Įrenginys]
 Žymos: [Įrenginys]
-translationKey: device/flashlight
 ---
 ## Įjungti ir išjungti šviesą {#activate-and-deactivate-light}
 

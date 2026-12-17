@@ -9,7 +9,6 @@ description: >
   Legg til rette for kontroll av dine nykalvede kyr.
 categories: [Lister]
 tags: [Lister, nykalvet ku]
-translationKey: lists/fresh-cows
 ---
 ### Liste over nykalvede kyr {#fresh-cows-list}
 

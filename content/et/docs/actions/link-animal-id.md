@@ -8,7 +8,6 @@ description: >
 date: 2023-07-26
 kategooriad: [Rahvuslik looma ID]
 Sildid: [Rahvuslik looma ID]
-translationKey: actions/national-animal-id
 ---
 {{% alert title="Hoiatus" color="warning" %}}
 See toiming ei ole vaikimisi lubatud! Aktiveeri see, nagu kirjeldatud [toimingute seadetes](../settings).

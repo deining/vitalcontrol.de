@@ -9,7 +9,6 @@ description: >
   Använd streckkodsläsaren för att registrera en mängd djur.
 Kategorier: [Massregistrering]
 Taggar: [Massregistrering]
-translationKey: new/bulk-recording
 ---
 ## Massregistrering {#bulk-recording}
 
