@@ -37,156 +37,156 @@ var index;if(!index)throw new Error("The application file '_project.js' isn't ye
 );if(index.aco)throw new Error("The unit file 'DeviceDemonstrator.js' included twice!"
 );index.aco=(function(){var A=index;var C={};
 var Cg=[0,0];var BC=[0,0,1000,740];var E_=[200,5,577,745];var Ht=[270,69,510,389];
-var I5=[605,30,975,740];var Iy=[25,25,45,41];var Pk=[547,610,687,750];var Qn=[270
-,390];var Qo=[350,390];var CK=[350,450];var Fi=[270,450];var LK=[430,390];var Qp=[
-510,390];var Kb=[510,450];var Oq=[430,450];var Qq=[360,390];var M0=[420,390];var
-Tn=[420,450];var U7=[360,450];var Aak=[335,460];var Xn=[447,460];var Iz=[447,500
-];var U8=[335,500];var Aal=[350,512];var U9=[430,512];var Aam=[430,592];var Xo=[
-350,592];var Aan=[335,605];var Aao=[447,605];var U_=[447,665];var Xp=[335,665];var
-Pl=[264,504];var Aap=[344,504];var Or=[344,601];var RB=[264,601];var Xq=[436,504
-];var Xr=[516,504];var U$=[516,601];var Xs=[436,601];var Aaq=[10,130,210,310];var
-Xt="%d%m%Y";var Xu="0";var RC="1";var To="2";var Tp="3";
-C.A5_={Bhq:null,Background:null,AcB:null,Ak8:null,AgT:null,Ap:null,Z9:null,Th:null
-,Z_:null,Aaa:null,Z$:null,Xi:null,Aab:null,Xc:null,Xg:null,Xh:null,Aby:null,Dp:null
-,Init:function(aArg){var K=this.K;var B;A._GetAutoObject(A.Device.Device).Ask(A.
-_NewObject(A.Device.Transponder,0));A.zX([this,K.ALe],[B=A._GetAutoObject(C.GP),
-B.AFa,B.Asl],0);},DriveCursorHitting:function(Ts,BI,Fl){var AAn=this.APo();if(!!
-AAn){var A3i=AAn.M;A3i=A.abJ(A3i,AAn.Bku(Cg));if(!A.wa(A3i,Fl)){this.AC$(AAn);AAn.
-Ct(0x10,0x0);}}return A.Core.Root.DriveCursorHitting.call(this,Ts,BI,Fl);},Bqh:function(
-G){var K=this.K;this.Device.UpdateActiveScreen(3);K.Ak8.Aq(false);},NR:function(
-G){var K=this.K;var B;var D8=(A.Core.Bn.isPrototypeOf(G)?G:null);var AiU=0;if(D8===
-K.Z$)AiU=27;else if(D8===K.Z_)AiU=26;else if(D8===K.Aaa)AiU=28;else if(D8===K.Xg
-)AiU=6;else if(D8===K.Xh)AiU=7;else if(D8===K.Xi)AiU=4;else if(D8===K.Xc)AiU=5;else
-if(D8===K.Aab)AiU=1;if(!!D8){if((D8.Down&&(D8.JB>0))&&(D8.JB<400))return;var BAp=
-this.AV;this.Bb(this.GN);this.Ir().DriveKeyboardHitting(AiU,0x00,D8.Down);this.Bb(
-BAp);K.Th.H(A.abM(K.Th.M,D8.H5[0]-((((B=K.Th.M)[2]-B[0])/2)|0)));K.Th.H(A.abO(K.
-Th.M,D8.H5[1]-((((B=K.Th.M)[3]-B[1])/2)|0)));K.Z9.Aq(true);}},Ai2:function(G){var
-K=this.K;var B;var JM=(A.Core.BG.isPrototypeOf(G)?G:null);if((String.fromCharCode(
-JM.Dz).toLowerCase().charCodeAt(0)||0)===0x73)A._GetAutoObject(C.GP).Bgf(this);else
-if((String.fromCharCode(JM.Dz).toLowerCase().charCodeAt(0)||0)===0x74)A._GetAutoObject(
-A.Device.Helper).ALG(this);else if((String.fromCharCode(JM.Dz).toLowerCase().charCodeAt(
-0)||0)===0x64)this.Bb(this.GN);else if((String.fromCharCode(JM.Dz).toLowerCase().
-charCodeAt(0)||0)===0x63)this.Bb(K.AgT);else if(JM.CR===152){if(this.AV===K.AgT)
-this.Bb(this.GN);else this.Bb(K.AgT);}else if(this.AV===this.GN){if(JM.CR===11){
-this.Ir().DriveKeyboardHitting(26,0x00,true);this.Ir().DriveKeyboardHitting(26,0x00
-,false);}else if(JM.CR===12){this.Ir().DriveKeyboardHitting(27,0x00,true);this.Ir(
-).DriveKeyboardHitting(27,0x00,false);}else if(JM.CR===13){this.Ir().DriveKeyboardHitting(
-28,0x00,true);this.Ir().DriveKeyboardHitting(28,0x00,false);}}},ALe:function(G){
-A._GetAutoObject(A.acq.W9).Bzf(A._GetAutoObject(C.GP).AfA===2);},_Init:function(
+var I6=[605,30,975,740];var IB=[25,25,45,41];var Po=[547,610,687,750];var Qr=[270
+,390];var Qs=[350,390];var CK=[350,450];var Fi=[270,450];var LL=[430,390];var Qt=[
+510,390];var Kc=[510,450];var Ot=[430,450];var Qu=[360,390];var M1=[420,390];var
+RE=[420,450];var Vc=[360,450];var Aan=[335,460];var Xq=[447,460];var IC=[447,500
+];var Vd=[335,500];var Aao=[350,512];var Ve=[430,512];var Aap=[430,592];var Xr=[
+350,592];var Aaq=[335,605];var Aar=[447,605];var Vf=[447,665];var Xs=[335,665];var
+Pp=[264,504];var Aas=[344,504];var Ou=[344,601];var RF=[264,601];var Xt=[436,504
+];var Xu=[516,504];var Vg=[516,601];var Xv=[436,601];var Aat=[10,130,210,310];var
+Xw="%d%m%Y";var Xx="0";var Ts="1";var RG="2";var Tt="3";
+C.A6f={Bhw:null,Background:null,AcG:null,Ali:null,Ag1:null,Ap:null,Aaa:null,Tm:null
+,Aab:null,Aad:null,Aac:null,Xl:null,Aae:null,Xf:null,Xj:null,Xk:null,AbD:null,Dp:
+null,Init:function(aArg){var K=this.K;var B;A._GetAutoObject(A.Device.Device).AsH(
+A._NewObject(A.Device.Transponder,0));A.zX([this,K.ALk],[B=A._GetAutoObject(C.GP
+),B.AFh,B.AsI],0);},DriveCursorHitting:function(Tx,BJ,Fl){var AAs=this.APu();if(
+!!AAs){var A3p=AAs.M;A3p=A.abJ(A3p,AAs.BkD(Cg));if(!A.wa(A3p,Fl)){this.ADg(AAs);
+AAs.Ct(0x10,0x0);}}return A.Core.Root.DriveCursorHitting.call(this,Tx,BJ,Fl);},Bqq:
+function(G){var K=this.K;this.Device.UpdateActiveScreen(3);K.Ali.Aq(false);},NU:
+function(G){var K=this.K;var B;var D8=(A.Core.Bn.isPrototypeOf(G)?G:null);var Ai6=
+0;if(D8===K.Aac)Ai6=27;else if(D8===K.Aab)Ai6=26;else if(D8===K.Aad)Ai6=28;else if(
+D8===K.Xj)Ai6=6;else if(D8===K.Xk)Ai6=7;else if(D8===K.Xl)Ai6=4;else if(D8===K.Xf
+)Ai6=5;else if(D8===K.Aae)Ai6=1;if(!!D8){if((D8.Down&&(D8.JC>0))&&(D8.JC<400))return;
+var BAB=this.AW;this.Bb(this.GN);this.Iu().DriveKeyboardHitting(Ai6,0x00,D8.Down
+);this.Bb(BAB);K.Tm.H(A.abM(K.Tm.M,D8.H7[0]-((((B=K.Tm.M)[2]-B[0])/2)|0)));K.Tm.
+H(A.abO(K.Tm.M,D8.H7[1]-((((B=K.Tm.M)[3]-B[1])/2)|0)));K.Aaa.Aq(true);}},Ajc:function(
+G){var K=this.K;var B;var JN=(A.Core.BH.isPrototypeOf(G)?G:null);if((String.fromCharCode(
+JN.Dz).toLowerCase().charCodeAt(0)||0)===0x73)A._GetAutoObject(C.GP).Bgl(this);else
+if((String.fromCharCode(JN.Dz).toLowerCase().charCodeAt(0)||0)===0x74)A._GetAutoObject(
+A.Device.Helper).ALM(this);else if((String.fromCharCode(JN.Dz).toLowerCase().charCodeAt(
+0)||0)===0x64)this.Bb(this.GN);else if((String.fromCharCode(JN.Dz).toLowerCase().
+charCodeAt(0)||0)===0x63)this.Bb(K.Ag1);else if(JN.CR===152){if(this.AW===K.Ag1)
+this.Bb(this.GN);else this.Bb(K.Ag1);}else if(this.AW===this.GN){if(JN.CR===11){
+this.Iu().DriveKeyboardHitting(26,0x00,true);this.Iu().DriveKeyboardHitting(26,0x00
+,false);}else if(JN.CR===12){this.Iu().DriveKeyboardHitting(27,0x00,true);this.Iu(
+).DriveKeyboardHitting(27,0x00,false);}else if(JN.CR===13){this.Iu().DriveKeyboardHitting(
+28,0x00,true);this.Iu().DriveKeyboardHitting(28,0x00,false);}}},ALk:function(G){
+A._GetAutoObject(A.acq.Xa).Bzq(A._GetAutoObject(C.GP).AfE===2);},_Init:function(
 aArg){var K=this.K;A.acg.Ap._Init.call(K.Background={I:this},0);A.acg.Ap._Init.call(
-K.AcB={I:this},0);A.Core.Timer._Init.call(K.Ak8={I:this},0);A.acw.AVn._Init.call(
-K.AgT={I:this},0);A.acg.Ap._Init.call(K.Ap={I:this},0);A.acl.ANY._Init.call(K.Z9={
-I:this},0);A.acg.Ap._Init.call(K.Th={I:this},0);A.Core.Bn._Init.call(K.Z_={I:this
-},0);A.Core.Bn._Init.call(K.Aaa={I:this},0);A.Core.Bn._Init.call(K.Z$={I:this},0
-);A.Core.Bn._Init.call(K.Xi={I:this},0);A.Core.Bn._Init.call(K.Aab={I:this},0);A.
-Core.Bn._Init.call(K.Xc={I:this},0);A.Core.Bn._Init.call(K.Xg={I:this},0);A.Core.
-Bn._Init.call(K.Xh={I:this},0);A.acw.Aby._Init.call(K.Aby={I:this},0);A.Core.BG.
-_Init.call(K.Dp={I:this},0);K.__proto__=C.A5_;var B;this.H(BC);K.Background.H(BC
-);K.AcB.H(E_);this.GN.H(Ht);K.Ak8.P$(2000);K.Ak8.Aq(true);K.AgT.H(I5);K.Ap.H(Iy);
-K.Z9.Ak_=true;K.Z9.WZ(9);K.Z9.HR(1);K.Z9.Fu(300);K.Z9.B5=0xA0FFFFFF;K.Z9.Cy=0x00FFFFFF;
-K.Th.H(Pk);K.Th.L(0x00FFFFFF);K.Z_.J7(Qn);K.Z_.KF(Qo);K.Z_.DE(CK);K.Z_.DO(Fi);K.
-Aaa.J7(LK);K.Aaa.KF(Qp);K.Aaa.DE(Kb);K.Aaa.DO(Oq);K.Z$.J7(Qq);K.Z$.KF(M0);K.Z$.DE(
-Tn);K.Z$.DO(U7);K.Xi.J7(Aak);K.Xi.KF(Xn);K.Xi.DE(Iz);K.Xi.DO(U8);K.Aab.J7(Aal);K.
-Aab.KF(U9);K.Aab.DE(Aam);K.Aab.DO(Xo);K.Xc.J7(Aan);K.Xc.KF(Aao);K.Xc.DE(U_);K.Xc.
-DO(Xp);K.Xg.J7(Pl);K.Xg.KF(Aap);K.Xg.DE(Or);K.Xg.DO(RB);K.Xh.J7(Xq);K.Xh.KF(Xr);
-K.Xh.DE(U$);K.Xh.DO(Xs);K.Aby.H(Aaq);this.J(K.Background,-1);this.J(K.AcB,-1);this.
-J(K.AgT,0);this.J(K.Ap,0);this.J(K.Th,0);this.J(K.Z_,0);this.J(K.Aaa,0);this.J(K.
-Z$,0);this.J(K.Xi,0);this.J(K.Aab,0);this.J(K.Xc,0);this.J(K.Xg,0);this.J(K.Xh,0
-);this.J(K.Aby,0);K.Background.Ax(A.aaL(A.acw.Background));K.AcB.Ax(A.aaL(A.acx.
-AcB));K.Ak8.MS=[this,K.Bqh];K.Ap.Ax(A.aaL(A.acw.ASv));K.Z9.Q=[B=K.Th,B.BlW,B.L];
-K.Th.Ax(A.aaL(A.acx.ASb));K.Z_.Lx=[this,K.NR];K.Z_.BH=[this,K.NR];K.Aaa.Lx=[this
-,K.NR];K.Aaa.BH=[this,K.NR];K.Z$.Lx=[this,K.NR];K.Z$.BH=[this,K.NR];K.Xi.D3=[this
-,K.NR];K.Xi.Lx=[this,K.NR];K.Xi.BH=[this,K.NR];K.Aab.Lx=[this,K.NR];K.Aab.BH=[this
-,K.NR];K.Xc.D3=[this,K.NR];K.Xc.Lx=[this,K.NR];K.Xc.BH=[this,K.NR];K.Xg.D3=[this
-,K.NR];K.Xg.Lx=[this,K.NR];K.Xg.BH=[this,K.NR];K.Xh.D3=[this,K.NR];K.Xh.Lx=[this
-,K.NR];K.Xh.BH=[this,K.NR];K.Aby.Aco([B=A._GetAutoObject(A.Device.Helper),B.Vf,B.
-Vi]);K.Dp.BH=[this,K.Ai2];K.Bhq=A._GetAutoObject(A.acq.W9);K.Init.call(this,aArg
-);A.h7++;},_Done:function(){var K=this.K;K.__proto__=null;K.Background._Done();K.
-AcB._Done();K.Ak8._Done();K.AgT._Done();K.Ap._Done();K.Z9._Done();K.Th._Done();K.
-Z_._Done();K.Aaa._Done();K.Z$._Done();K.Xi._Done();K.Aab._Done();K.Xc._Done();K.
-Xg._Done();K.Xh._Done();K.Aby._Done();K.Dp._Done();A.h7--;},_ReInit:function(){var
-K=this.K;K.Background._ReInit();K.AcB._ReInit();K.Ak8._ReInit();K.AgT._ReInit();
-K.Ap._ReInit();K.Z9._ReInit();K.Th._ReInit();K.Z_._ReInit();K.Aaa._ReInit();K.Z$.
-_ReInit();K.Xi._ReInit();K.Aab._ReInit();K.Xc._ReInit();K.Xg._ReInit();K.Xh._ReInit(
-);K.Aby._ReInit();K.Dp._ReInit();},_Mark:function(D){var B;if((B=this.Bhq)&&(B._cycle
-!=D))B._Mark(B._cycle=D);if((B=this.Background)._cycle!=D)B._Mark(B._cycle=D);if((
-B=this.AcB)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Ak8)._cycle!=D)B._Mark(B._cycle=
-D);if((B=this.AgT)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Ap)._cycle!=D)B._Mark(
-B._cycle=D);if((B=this.Z9)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Th)._cycle!=
-D)B._Mark(B._cycle=D);if((B=this.Z_)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Aaa
-)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Z$)._cycle!=D)B._Mark(B._cycle=D);if((
-B=this.Xi)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Aab)._cycle!=D)B._Mark(B._cycle=
-D);if((B=this.Xc)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Xg)._cycle!=D)B._Mark(
-B._cycle=D);if((B=this.Xh)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Aby)._cycle!=
-D)B._Mark(B._cycle=D);if((B=this.Dp)._cycle!=D)B._Mark(B._cycle=D);},_variants:function(
-){return this;},_className:"DeviceDemonstrator::ApplicationDemonstration"};C.DeviceClass={
-AKt:null,AvO:null,Au7:null,Init:function(aArg){var K=this.K;var B;A.zV([this,K.BlH
-],this.Am,0);A.zX([this,K.BnQ],[B=K.AKt,B.A99,B.A$w],0);A.zX([this,K.Bm3],[B=K.AKt
-,B.A9q,B.ATF],0);},Asj:function(E){this.UpdateScanState(E);},Axd:function(E){this.
-UpdateMeasureState(E);},Axr:function(E){this.UpdateTempValue(E);},Ax4:function(){
-this.UpdateMeasureState(1);this.UpdateTempValue(0);},Ah0:function(){var B;A._GetAutoObject(
-A.Device.Helper).S$.Aoa(this);this.UpdateMeasureState(0);},AhX:function(){this.UpdateScanState(
-1);},Aob:function(){this.UpdateScanState(0);},Ask:function(E){this.UpdateScanTransponder(
-E.Id,E.TransponderType,E.TransponderProtocol);if(this.ScanState!==1)return;this.
-UpdateScanState(2);},BnQ:function(G){var K=this.K;var Al1=A._GetAutoObject(C.GP).
-AG1;if(Al1<0)K.AvO=null;else{K.AvO=A._NewObject(A.Device.Int32FilterCriterion,0);
-K.AvO.Initialize(2,0,Al1,true);}A.pe([this,K.Bk],this);},Bm3:function(G){var K=this.
-K;var Bhe=A._GetAutoObject(C.GP).ACc;if(Bhe<=0)K.Au7=null;else{K.Au7=A._NewObject(
-A.Device.Int32FilterCriterion,0);K.Au7.Initialize(1,4,Bhe,false);}A.pe([this,K.Bk
-],this);},Bk:function(G){var K=this.K;var Be=A._GetAutoObject(A.Device.Helper).MJ(
-);Be.CX(K.AvO);Be.CX(K.Au7);A._GetAutoObject(C.Aqx).Bk(Be);},BlH:function(G){var
-K=this.K;A.pe([this,K.Bk],this);},_Init:function(aArg){var K=this.K;A.acq.DeviceClass.
-_Init.call(this,aArg);K.__proto__=C.DeviceClass;this.O3(4);this.Axm(276034580109999
-);this.AwT(10);K.AKt=A._GetAutoObject(C.GP);K.Init.call(this,aArg);},_Mark:function(
-D){var B;A.acq.DeviceClass._Mark.call(this,D);if((B=this.AKt)&&(B._cycle!=D))B._Mark(
-B._cycle=D);if((B=this.AvO)&&(B._cycle!=D))B._Mark(B._cycle=D);if((B=this.Au7)&&(
-B._cycle!=D))B._Mark(B._cycle=D);},_variants:function(){return this;},_className:
-"DeviceDemonstrator::DeviceClass"};C.UQ={_Init:function(){A.acq.UQ._Init.call(this
-,0);this.AUj(false);this.AUk(false);},_ReInit:function(){A.acq.UQ._ReInit.call(this
-,0);},_variants:function(){return this;},_this:null};C.A60={AGY:0,AG1:0,ACc:0,AsP:
-null,Xb:3950,AfA:0,AxM:true,A$w:function(E){if(this.AG1===E)return;this.AG1=E;A.
-abo([this,this.A99,this.A$w],0);},A99:function(){return this.AG1;},ATF:function(
-E){if(this.ACc===E)return;this.ACc=E;A.abo([this,this.A9q,this.ATF],0);},A9q:function(
-){return this.ACc;},Bgf:function(G){this.Bhp(this.AGY);},A$u:function(E){if(this.
-AGY===E)return;this.AGY=E;A.abo([this,this.Bmu,this.A$u],0);},A$x:function(E){if(
-this.AsP===E)return;this.AsP=E;A.abo([this,this.A9_,this.A$x],0);},A9_:function(
-){return this.AsP;},Bhp:function(IE){var B;var Im=false;if((A._GetAutoObject(A.Device.
-Device).ScanState===1)&&!!IE){A._GetAutoObject(A.Device.Device).O8.AUw(1);A._GetAutoObject(
-A.Device.Device).O8.OnSetId(IE);A._GetAutoObject(A.Device.Device).O8.AUv(2);A._GetAutoObject(
-A.Device.Device).Asj(2);A.abo([B=A._GetAutoObject(A.Device.Device),B.ATt,B.A1h],
-0);Im=true;}return Im;},AUe:function(E){if(this.AxM===E)return;this.AxM=E;A.abo([
-this,this.ATq,this.AUe],0);},AGf:function(E){if(this.Xb===E)return;this.Xb=E;A.abo([
-this,this.BmA,this.AGf],0);},Bf3:function(G){var B;if(this.AxM)A._GetAutoObject(
-A.Device.Helper).ALG(this);else A._GetAutoObject(A.Device.Helper).Bd4(this.Xb);}
-,BDh:function(Bx6){var AtU=Bx6.toFixed();AtU=AtU+A._GetAutoObject(A.acj.VY).ADt(
-AtU).toFixed();var O;for(O=0;O<AtU.length;O++){A.aam().DriveKeyboardHitting(0,AtU.
-charCodeAt(O)||0,true);A.aam().DriveKeyboardHitting(0,AtU.charCodeAt(O)||0,false
-);}A.aam().DriveKeyboardHitting(0,0x0D,true);A.aam().DriveKeyboardHitting(0,0x0D
-,false);return true;},Asl:function(E){if(this.AfA===E)return;this.AfA=E;A.abo([this
-,this.AFa,this.Asl],0);},BDi:function(AoU){var Aw=A._NewObject(A.Core.Bq,0);Aw.Initialize(
-AoU);var JN=Aw.Format(Xt)+Xu;JN=JN+A._GetAutoObject(A.acj.VY).ADt(JN).toFixed();
-var O;for(O=0;O<JN.length;O++){A.aam().DriveKeyboardHitting(0,JN.charCodeAt(O)||
-0,true);A.aam().DriveKeyboardHitting(0,JN.charCodeAt(O)||0,false);}A.aam().DriveKeyboardHitting(
-149,0x00,true);A.aam().DriveKeyboardHitting(149,0x00,false);return true;},Bmu:function(
-){return this.AGY;},ATq:function(){return this.AxM;},BmA:function(){return this.
-Xb;},AFa:function(){return this.AfA;},_Init:function(aArg){this.__proto__=C.A60;
-this.AsP=A.acw.AM$;A.h7++;},_Done:function(){this.__proto__=null;A.h7--;},_ReInit:
-function(){},_Mark:function(D){var B;if((B=this.I)&&(B._cycle!=D))B._Mark(B._cycle=
-D);},I:null,_cycle:0,_observers:null,_className:"DeviceDemonstrator::DemonstrationConfigClass"
-};C.GP={_Init:function(){C.A60._Init.call(this,0);},_ReInit:function(){},_variants:
-function(){return this;},_this:null};C.Aqx={_Init:function(){A.Device.Table._Init.
+K.AcG={I:this},0);A.Core.Timer._Init.call(K.Ali={I:this},0);A.acw.AVt._Init.call(
+K.Ag1={I:this},0);A.acg.Ap._Init.call(K.Ap={I:this},0);A.acl.AN4._Init.call(K.Aaa={
+I:this},0);A.acg.Ap._Init.call(K.Tm={I:this},0);A.Core.Bn._Init.call(K.Aab={I:this
+},0);A.Core.Bn._Init.call(K.Aad={I:this},0);A.Core.Bn._Init.call(K.Aac={I:this},
+0);A.Core.Bn._Init.call(K.Xl={I:this},0);A.Core.Bn._Init.call(K.Aae={I:this},0);
+A.Core.Bn._Init.call(K.Xf={I:this},0);A.Core.Bn._Init.call(K.Xj={I:this},0);A.Core.
+Bn._Init.call(K.Xk={I:this},0);A.acw.AbD._Init.call(K.AbD={I:this},0);A.Core.BH.
+_Init.call(K.Dp={I:this},0);K.__proto__=C.A6f;var B;this.H(BC);K.Background.H(BC
+);K.AcG.H(E_);this.GN.H(Ht);K.Ali.Qe(2000);K.Ali.Aq(true);K.Ag1.H(I6);K.Ap.H(IB);
+K.Aaa.Alk=true;K.Aaa.W2(9);K.Aaa.HS(1);K.Aaa.Fu(300);K.Aaa.B5=0xA0FFFFFF;K.Aaa.Cy=
+0x00FFFFFF;K.Tm.H(Po);K.Tm.L(0x00FFFFFF);K.Aab.J8(Qr);K.Aab.KH(Qs);K.Aab.DE(CK);
+K.Aab.DO(Fi);K.Aad.J8(LL);K.Aad.KH(Qt);K.Aad.DE(Kc);K.Aad.DO(Ot);K.Aac.J8(Qu);K.
+Aac.KH(M1);K.Aac.DE(RE);K.Aac.DO(Vc);K.Xl.J8(Aan);K.Xl.KH(Xq);K.Xl.DE(IC);K.Xl.DO(
+Vd);K.Aae.J8(Aao);K.Aae.KH(Ve);K.Aae.DE(Aap);K.Aae.DO(Xr);K.Xf.J8(Aaq);K.Xf.KH(Aar
+);K.Xf.DE(Vf);K.Xf.DO(Xs);K.Xj.J8(Pp);K.Xj.KH(Aas);K.Xj.DE(Ou);K.Xj.DO(RF);K.Xk.
+J8(Xt);K.Xk.KH(Xu);K.Xk.DE(Vg);K.Xk.DO(Xv);K.AbD.H(Aat);this.J(K.Background,-1);
+this.J(K.AcG,-1);this.J(K.Ag1,0);this.J(K.Ap,0);this.J(K.Tm,0);this.J(K.Aab,0);this.
+J(K.Aad,0);this.J(K.Aac,0);this.J(K.Xl,0);this.J(K.Aae,0);this.J(K.Xf,0);this.J(
+K.Xj,0);this.J(K.Xk,0);this.J(K.AbD,0);K.Background.Ax(A.aaL(A.acw.Background));
+K.AcG.Ax(A.aaL(A.acx.AcG));K.Ali.MT=[this,K.Bqq];K.Ap.Ax(A.aaL(A.acw.ASB));K.Aaa.
+Q=[B=K.Tm,B.Bl5,B.L];K.Tm.Ax(A.aaL(A.acx.ASh));K.Aab.Ly=[this,K.NU];K.Aab.BI=[this
+,K.NU];K.Aad.Ly=[this,K.NU];K.Aad.BI=[this,K.NU];K.Aac.Ly=[this,K.NU];K.Aac.BI=[
+this,K.NU];K.Xl.D3=[this,K.NU];K.Xl.Ly=[this,K.NU];K.Xl.BI=[this,K.NU];K.Aae.Ly=[
+this,K.NU];K.Aae.BI=[this,K.NU];K.Xf.D3=[this,K.NU];K.Xf.Ly=[this,K.NU];K.Xf.BI=[
+this,K.NU];K.Xj.D3=[this,K.NU];K.Xj.Ly=[this,K.NU];K.Xj.BI=[this,K.NU];K.Xk.D3=[
+this,K.NU];K.Xk.Ly=[this,K.NU];K.Xk.BI=[this,K.NU];K.AbD.Act([B=A._GetAutoObject(
+A.Device.Helper),B.Vk,B.Vn]);K.Dp.BI=[this,K.Ajc];K.Bhw=A._GetAutoObject(A.acq.Xa
+);K.Init.call(this,aArg);A.h7++;},_Done:function(){var K=this.K;K.__proto__=null;
+K.Background._Done();K.AcG._Done();K.Ali._Done();K.Ag1._Done();K.Ap._Done();K.Aaa.
+_Done();K.Tm._Done();K.Aab._Done();K.Aad._Done();K.Aac._Done();K.Xl._Done();K.Aae.
+_Done();K.Xf._Done();K.Xj._Done();K.Xk._Done();K.AbD._Done();K.Dp._Done();A.h7--;
+},_ReInit:function(){var K=this.K;K.Background._ReInit();K.AcG._ReInit();K.Ali._ReInit(
+);K.Ag1._ReInit();K.Ap._ReInit();K.Aaa._ReInit();K.Tm._ReInit();K.Aab._ReInit();
+K.Aad._ReInit();K.Aac._ReInit();K.Xl._ReInit();K.Aae._ReInit();K.Xf._ReInit();K.
+Xj._ReInit();K.Xk._ReInit();K.AbD._ReInit();K.Dp._ReInit();},_Mark:function(D){var
+B;if((B=this.Bhw)&&(B._cycle!=D))B._Mark(B._cycle=D);if((B=this.Background)._cycle
+!=D)B._Mark(B._cycle=D);if((B=this.AcG)._cycle!=D)B._Mark(B._cycle=D);if((B=this.
+Ali)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Ag1)._cycle!=D)B._Mark(B._cycle=D);
+if((B=this.Ap)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Aaa)._cycle!=D)B._Mark(B.
+_cycle=D);if((B=this.Tm)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Aab)._cycle!=D
+)B._Mark(B._cycle=D);if((B=this.Aad)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Aac
+)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Xl)._cycle!=D)B._Mark(B._cycle=D);if((
+B=this.Aae)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Xf)._cycle!=D)B._Mark(B._cycle=
+D);if((B=this.Xj)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Xk)._cycle!=D)B._Mark(
+B._cycle=D);if((B=this.AbD)._cycle!=D)B._Mark(B._cycle=D);if((B=this.Dp)._cycle!=
+D)B._Mark(B._cycle=D);},_variants:function(){return this;},_className:"DeviceDemonstrator::ApplicationDemonstration"
+};C.DeviceClass={AKA:null,Av4:null,Avl:null,Init:function(aArg){var K=this.K;var
+B;A.zV([this,K.BlQ],this.Am,0);A.zX([this,K.BnZ],[B=K.AKA,B.A_d,B.A$C],0);A.zX([
+this,K.Bna],[B=K.AKA,B.A9w,B.ATL],0);},AsG:function(E){this.UpdateScanState(E);}
+,Axt:function(E){this.UpdateMeasureState(E);},AxH:function(E){this.UpdateTempValue(
+E);},Ayh:function(){this.UpdateMeasureState(1);this.UpdateTempValue(0);},Ah9:function(
+){var B;A._GetAutoObject(A.Device.Helper).Te.Aoo(this);this.UpdateMeasureState(0
+);},Ah6:function(){this.UpdateScanState(1);},Aop:function(){this.UpdateScanState(
+0);},AsH:function(E){this.UpdateScanTransponder(E.Id,E.TransponderType,E.TransponderProtocol
+);if(this.ScanState!==1)return;this.UpdateScanState(2);},BnZ:function(G){var K=this.
+K;var Amd=A._GetAutoObject(C.GP).AG8;if(Amd<0)K.Av4=null;else{K.Av4=A._NewObject(
+A.Device.Int32FilterCriterion,0);K.Av4.Initialize(2,0,Amd,true);}A.pe([this,K.Bk
+],this);},Bna:function(G){var K=this.K;var Bhk=A._GetAutoObject(C.GP).ACi;if(Bhk<=
+0)K.Avl=null;else{K.Avl=A._NewObject(A.Device.Int32FilterCriterion,0);K.Avl.Initialize(
+1,4,Bhk,false);}A.pe([this,K.Bk],this);},Bk:function(G){var K=this.K;var Be=A._GetAutoObject(
+A.Device.Helper).MK();Be.CY(K.Av4);Be.CY(K.Avl);A._GetAutoObject(C.AqV).Bk(Be);}
+,BlQ:function(G){var K=this.K;A.pe([this,K.Bk],this);},_Init:function(aArg){var K=
+this.K;A.acq.DeviceClass._Init.call(this,aArg);K.__proto__=C.DeviceClass;this.O6(
+4);this.AxC(276034580109999);this.Aw9(10);K.AKA=A._GetAutoObject(C.GP);K.Init.call(
+this,aArg);},_Mark:function(D){var B;A.acq.DeviceClass._Mark.call(this,D);if((B=
+this.AKA)&&(B._cycle!=D))B._Mark(B._cycle=D);if((B=this.Av4)&&(B._cycle!=D))B._Mark(
+B._cycle=D);if((B=this.Avl)&&(B._cycle!=D))B._Mark(B._cycle=D);},_variants:function(
+){return this;},_className:"DeviceDemonstrator::DeviceClass"};C.UX={_Init:function(
+){A.acq.UX._Init.call(this,0);this.AUp(false);this.AUq(false);},_ReInit:function(
+){A.acq.UX._ReInit.call(this,0);},_variants:function(){return this;},_this:null};
+C.A66={AG5:0,AG8:0,ACi:0,Atb:null,Xe:3950,AfE:0,Ax2:true,A$C:function(E){if(this.
+AG8===E)return;this.AG8=E;A.abo([this,this.A_d,this.A$C],0);},A_d:function(){return this.
+AG8;},ATL:function(E){if(this.ACi===E)return;this.ACi=E;A.abo([this,this.A9w,this.
+ATL],0);},A9w:function(){return this.ACi;},Bgl:function(G){this.Bhv(this.AG5);},
+A$A:function(E){if(this.AG5===E)return;this.AG5=E;A.abo([this,this.BmD,this.A$A]
+,0);},A$D:function(E){if(this.Atb===E)return;this.Atb=E;A.abo([this,this.A_e,this.
+A$D],0);},A_e:function(){return this.Atb;},Bhv:function(HW){var B;var Ip=false;if((
+A._GetAutoObject(A.Device.Device).ScanState===1)&&!!HW){A._GetAutoObject(A.Device.
+Device).Pa.AUC(1);A._GetAutoObject(A.Device.Device).Pa.OnSetId(HW);A._GetAutoObject(
+A.Device.Device).Pa.AUB(2);A._GetAutoObject(A.Device.Device).AsG(2);A.abo([B=A._GetAutoObject(
+A.Device.Device),B.ATz,B.A1o],0);Ip=true;}return Ip;},AUk:function(E){if(this.Ax2===
+E)return;this.Ax2=E;A.abo([this,this.ATw,this.AUk],0);},AGm:function(E){if(this.
+Xe===E)return;this.Xe=E;A.abo([this,this.BmJ,this.AGm],0);},Bf9:function(G){var B;
+if(this.Ax2)A._GetAutoObject(A.Device.Helper).ALM(this);else A._GetAutoObject(A.
+Device.Helper).Bd_(this.Xe);},BDu:function(Byf){var At9=Byf.toFixed();At9=At9+A.
+_GetAutoObject(A.acj.T4).ADA(At9).toFixed();var O;for(O=0;O<At9.length;O++){A.aam(
+).DriveKeyboardHitting(0,At9.charCodeAt(O)||0,true);A.aam().DriveKeyboardHitting(
+0,At9.charCodeAt(O)||0,false);}A.aam().DriveKeyboardHitting(0,0x0D,true);A.aam().
+DriveKeyboardHitting(0,0x0D,false);return true;},AsI:function(E){if(this.AfE===E
+)return;this.AfE=E;A.abo([this,this.AFh,this.AsI],0);},BDv:function(Adk){var Av=
+A._NewObject(A.Core.Bp,0);Av.Initialize(Adk);var JO=Av.Format(Xw)+Xx;JO=JO+A._GetAutoObject(
+A.acj.T4).ADA(JO).toFixed();var O;for(O=0;O<JO.length;O++){A.aam().DriveKeyboardHitting(
+0,JO.charCodeAt(O)||0,true);A.aam().DriveKeyboardHitting(0,JO.charCodeAt(O)||0,false
+);}A.aam().DriveKeyboardHitting(149,0x00,true);A.aam().DriveKeyboardHitting(149,
+0x00,false);return true;},BmD:function(){return this.AG5;},ATw:function(){return this.
+Ax2;},BmJ:function(){return this.Xe;},AFh:function(){return this.AfE;},_Init:function(
+aArg){this.__proto__=C.A66;this.Atb=A.acw.ANf;A.h7++;},_Done:function(){this.__proto__=
+null;A.h7--;},_ReInit:function(){},_Mark:function(D){var B;if((B=this.I)&&(B._cycle
+!=D))B._Mark(B._cycle=D);},I:null,_cycle:0,_observers:null,_className:"DeviceDemonstrator::DemonstrationConfigClass"
+};C.GP={_Init:function(){C.A66._Init.call(this,0);},_ReInit:function(){},_variants:
+function(){return this;},_this:null};C.AqV={_Init:function(){A.Device.Table._Init.
 call(this,0);this.OnSetId(0);},_ReInit:function(){},_variants:function(){return this;
-},_this:null};C.A61={AhU:A.jV,Delete:function(){this.AGa(A.abV(this.AhU,this.AhU.
-length-1));},EB:function(Adg){if(!this.AhU.length&&(Adg===0x30))return;if(this.AhU.
-length<6)this.AGa(this.AhU+String.fromCharCode(Adg));},AGa:function(E){if(this.AhU===
-E)return;this.AhU=E;A.abo([this,this.A97,this.AGa],0);A._GetAutoObject(C.GP).ATF(
-A.wz(this.AhU,-1,10));},A97:function(){return this.AhU;},_Init:function(aArg){this.
-__proto__=C.A61;A.h7++;},_Done:function(){this.__proto__=null;A.h7--;},_ReInit:function(
+},_this:null};C.A67={Ah3:A.jV,Delete:function(){this.AGh(A.abV(this.Ah3,this.Ah3.
+length-1));},EB:function(Adl){if(!this.Ah3.length&&(Adl===0x30))return;if(this.Ah3.
+length<6)this.AGh(this.Ah3+String.fromCharCode(Adl));},AGh:function(E){if(this.Ah3===
+E)return;this.Ah3=E;A.abo([this,this.A_b,this.AGh],0);A._GetAutoObject(C.GP).ATL(
+A.wz(this.Ah3,-1,10));},A_b:function(){return this.Ah3;},_Init:function(aArg){this.
+__proto__=C.A67;A.h7++;},_Done:function(){this.__proto__=null;A.h7--;},_ReInit:function(
 ){},_Mark:function(D){var B;if((B=this.I)&&(B._cycle!=D))B._Mark(B._cycle=D);},I:
 null,_cycle:0,_observers:null,_className:"DeviceDemonstrator::DemonstrationSearchHelperClass"
-};C.Ag2={_Init:function(){C.A61._Init.call(this,0);},_ReInit:function(){},_variants:
-function(){return this;},_this:null};C.Qd={AKC:function(G){var Ac=A._GetAutoObject(
-A.Device.Helper).Dt();this.A2(276000312341001,2,1,Ac-1382400,0,1,false,false,false
+};C.Ag$={_Init:function(){C.A67._Init.call(this,0);},_ReInit:function(){},_variants:
+function(){return this;},_this:null};C.Qh={AKJ:function(G){var Ac=A._GetAutoObject(
+A.Device.Helper).Dq();this.A2(276000312341001,2,1,Ac-1382400,0,1,false,false,false
 ,true,40800,0,0,false,0,false,1,1,1,0,true,true,A._GetAutoObject(A.Device.Device
 ).A3,A._GetAutoObject(A.Device.Device).AF);this.A2(276000312341002,2,1,Ac-1296000
 ,0,1,false,false,false,true,38300,0,0,false,0,false,1,1,1,0,true,true,A._GetAutoObject(
@@ -505,7 +505,7 @@ AF);this.A2(276000187530696,5,1,Ac-2678400,0,0,false,false,false,true,0,0,0,fals
 0,0,false,false,false,true,0,0,0,false,0,true,85,0,2,0,true,false,5,A._GetAutoObject(
 A.Device.Device).AF);this.A2(276001692014618,5,1,Ac-2851200,0,0,false,false,false
 ,true,0,0,0,false,0,true,85,0,2,0,true,false,5,A._GetAutoObject(A.Device.Device).
-AF);},AKE:function(G){var Ac=A._GetAutoObject(A.Device.Helper).Dt();this.AG(Ac-3542400
+AF);},AKL:function(G){var Ac=A._GetAutoObject(A.Device.Helper).Dq();this.AG(Ac-3542400
 ,276000312342001,0,0,5,5,3,5,84100);this.AG(Ac-3542400,276000312342002,0,0,5,5,3
 ,5,77500);this.AG(Ac-3542400,276000312342003,0,0,5,5,3,5,79700);this.AG(Ac-3542400
 ,276000312342004,0,0,5,5,3,5,78900);this.AG(Ac-3542400,276000312342005,0,0,5,5,3
@@ -617,26 +617,26 @@ Ac-6048000,276000312341005,3780,3,0,0,0,0,0);this.AG(Ac-5961600,276000312341005,
 ,3670,3,0,0,0,0,0);this.AG(Ac-432000,276000312343007,3910,2,0,0,0,0,0);this.AG(Ac-
 345600,276000312343007,4090,1,0,0,0,0,0);this.AG(Ac-259200,276000312343007,3680,
 3,0,0,0,0,0);this.AG(Ac-172800,276000312343007,4130,1,0,0,0,0,0);this.AG(Ac-86400
-,276000312343007,3730,3,0,0,0,0,0);},AKB:function(G){this.Al3(1,RC);this.Al3(2,To
-);this.Al3(3,Tp);},AKD:function(G){this.AaQ(2016,216,11);this.AaQ(2017,217,10);this.
-AaQ(2018,218,9);this.AaQ(2019,219,8);this.AaQ(2020,220,7);this.AaQ(2021,221,6);}
-,_Init:function(aArg){var K=this.K;K.__proto__=C.Qd;A.h7++;},_Done:function(){var
+,276000312343007,3730,3,0,0,0,0,0);},AKI:function(G){this.Amf(1,Ts);this.Amf(2,RG
+);this.Amf(3,Tt);},AKK:function(G){this.AaV(2016,216,11);this.AaV(2017,217,10);this.
+AaV(2018,218,9);this.AaV(2019,219,8);this.AaV(2020,220,7);this.AaV(2021,221,6);}
+,_Init:function(aArg){var K=this.K;K.__proto__=C.Qh;A.h7++;},_Done:function(){var
 K=this.K;K.__proto__=null;A.h7--;},_ReInit:function(){},_Mark:function(D){},_variants:
-function(){return this;},_className:"DeviceDemonstrator::TableData"};C.An6={A3A:
-0,AK8:function(G){var K=this.K;A.kR.An6.BcM.call(this,G);if(A._GetAutoObject(A.Device.
-Device).In===K.A3A)return;if(A._GetAutoObject(A.Device.Device).In===27)A._GetAutoObject(
-C.GP).Asl(2);else if(K.A3A===27)A._GetAutoObject(C.GP).Asl(0);K.A3A=A._GetAutoObject(
-A.Device.Device).In;},_Init:function(aArg){var K=this.K;K.__proto__=C.An6;A.h7++;
+function(){return this;},_className:"DeviceDemonstrator::TableData"};C.Aoi={A3H:
+0,ALd:function(G){var K=this.K;A.kR.Aoi.BcR.call(this,G);if(A._GetAutoObject(A.Device.
+Device).Iq===K.A3H)return;if(A._GetAutoObject(A.Device.Device).Iq===27)A._GetAutoObject(
+C.GP).AsI(2);else if(K.A3H===27)A._GetAutoObject(C.GP).AsI(0);K.A3H=A._GetAutoObject(
+A.Device.Device).Iq;},_Init:function(aArg){var K=this.K;K.__proto__=C.Aoi;A.h7++;
 },_Done:function(){var K=this.K;K.__proto__=null;A.h7--;},_ReInit:function(){},_Mark:
 function(D){},_variants:function(){return this;},_className:"DeviceDemonstrator::ScreenLoaderClass"
 };
 C._Init=function(){C.DeviceClass.__proto__=A.acq.DeviceClass;};C._ReInit=function(
-){var B;if((B=C.UQ._this))B._ReInit(),C.UQ._ReInit.call(B);if((B=C.GP._this))B._ReInit(
-),C.GP._ReInit.call(B);if((B=C.Aqx._this))B._ReInit(),C.Aqx._ReInit.call(B);if((
-B=C.Ag2._this))B._ReInit(),C.Ag2._ReInit.call(B);};C.DJ=function(D){var B;if((B=
-C.UQ._this)&&(B._cycle!=D))B._Done(C.UQ._this=null);if((B=C.GP._this)&&(B._cycle
-!=D))B._Done(C.GP._this=null);if((B=C.Aqx._this)&&(B._cycle!=D))B._Done(C.Aqx._this=
-null);if((B=C.Ag2._this)&&(B._cycle!=D))B._Done(C.Ag2._this=null);};return C;})(
+){var B;if((B=C.UX._this))B._ReInit(),C.UX._ReInit.call(B);if((B=C.GP._this))B._ReInit(
+),C.GP._ReInit.call(B);if((B=C.AqV._this))B._ReInit(),C.AqV._ReInit.call(B);if((
+B=C.Ag$._this))B._ReInit(),C.Ag$._ReInit.call(B);};C.DJ=function(D){var B;if((B=
+C.UX._this)&&(B._cycle!=D))B._Done(C.UX._this=null);if((B=C.GP._this)&&(B._cycle
+!=D))B._Done(C.GP._this=null);if((B=C.AqV._this)&&(B._cycle!=D))B._Done(C.AqV._this=
+null);if((B=C.Ag$._this)&&(B._cycle!=D))B._Done(C.Ag$._this=null);};return C;})(
 );
 
 /* VitalControl demonstration application, © Urban GmbH & Co.KG 2025 */

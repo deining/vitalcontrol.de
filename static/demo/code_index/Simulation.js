@@ -37,26 +37,26 @@ var index;if(!index)throw new Error("The application file '_project.js' isn't ye
 );if(index.acx)throw new Error("The unit file 'Simulation.js' included twice!");
 index.acx=(function(){var A=index;var C={};
 var Cg=[26,26];
-C.AcB={_class:function(){return A.aci.Al;},0:{FileName:"./res_index/SimulationReader.png"
+C.AcG={_class:function(){return A.aci.Al;},0:{FileName:"./res_index/SimulationReader.png"
 ,Format:A._PIXEL_FORMAT_NATIVE,NoOfFrames:1,FrameSize:[354,730],FrameDelay:0,_this:
-null}};C.ASb={_class:function(){return A.aci.Al;},0:{FileName:"./res_index/SimulationLightCone.png"
+null}};C.ASh={_class:function(){return A.aci.Al;},0:{FileName:"./res_index/SimulationLightCone.png"
 ,Format:A._PIXEL_FORMAT_ALPHA8,NoOfFrames:1,FrameSize:[120,120],FrameDelay:0,_this:
-null}};C.Avf={_Init:function(){A.acs.AV7._Init.call(this,0);this.Bod(0xFF706E6C);
-this.Bog(0xFF706E6C);this.Bof(0xFFABABA8);this.Boe(0xFF706E6C);this.Bn$(0xFF706E6C
-);this.Boc(0xFF706E6C);this.Bob(0xFFABABA8);this.Boa(0xFF706E6C);this.Bn_(34);this.
-BnZ(0xFF706E6C);this.Bn2(0xFF706E6C);this.Bn1(0xAAABABA8);this.Bn0(0xFF706E6C);this.
-BnV(0xFF706E6C);this.BnY(0xFF706E6C);this.BnX(0xAAABABA8);this.BnW(0xFF706E6C);this.
-BnU(34);this.Bn8(0x11);this.A$c(A.aaL(A.fl.Ak));this.A$b(A.aaL(A.fl.Ak));this.BnS(
-0x11);this.Bns(0x4);this.BnF(7);this.BnI(5);this.BnH(1);this.BnG(3);this.BnB(A.aaL(
-A.acs.Aep));this.BnE(A.aaL(A.acs.Aep));this.BnD(A.aaL(A.acs.Aep));this.BnC(A.aaL(
-A.acs.Aep));this.Bnx(6);this.BnA(4);this.Bnz(0);this.Bny(2);this.Bnt(A.aaL(A.acs.
-Aep));this.Bnw(A.aaL(A.acs.Aep));this.Bnv(A.aaL(A.acs.Aep));this.Bnu(A.aaL(A.acs.
-Aep));this.AGv(Cg);},_ReInit:function(){this.A$c(A.aaL(A.fl.Ak));this.A$b(A.aaL(
+null}};C.Avv={_Init:function(){A.acs.AWb._Init.call(this,0);this.Bom(0xFF706E6C);
+this.Bop(0xFF706E6C);this.Boo(0xFFABABA8);this.Bon(0xFF706E6C);this.Boi(0xFF706E6C
+);this.Bol(0xFF706E6C);this.Bok(0xFFABABA8);this.Boj(0xFF706E6C);this.Boh(34);this.
+Bn8(0xFF706E6C);this.Bn$(0xFF706E6C);this.Bn_(0xAAABABA8);this.Bn9(0xFF706E6C);this.
+Bn4(0xFF706E6C);this.Bn7(0xFF706E6C);this.Bn6(0xAAABABA8);this.Bn5(0xFF706E6C);this.
+Bn3(34);this.Bof(0x11);this.A$i(A.aaL(A.fl.Ak));this.A$h(A.aaL(A.fl.Ak));this.Bn1(
+0x11);this.BnB(0x4);this.BnO(7);this.BnR(5);this.BnQ(1);this.BnP(3);this.BnK(A.aaL(
+A.acs.Aet));this.BnN(A.aaL(A.acs.Aet));this.BnM(A.aaL(A.acs.Aet));this.BnL(A.aaL(
+A.acs.Aet));this.BnG(6);this.BnJ(4);this.BnI(0);this.BnH(2);this.BnC(A.aaL(A.acs.
+Aet));this.BnF(A.aaL(A.acs.Aet));this.BnE(A.aaL(A.acs.Aet));this.BnD(A.aaL(A.acs.
+Aet));this.AGC(Cg);},_ReInit:function(){this.A$i(A.aaL(A.fl.Ak));this.A$h(A.aaL(
 A.fl.Ak));},_variants:function(){return this;},_this:null};
-C._Init=function(){};C._ReInit=function(){var B;if((B=C.Avf._this))B._ReInit(),C.
-Avf._ReInit.call(B);};C.DJ=function(D){var B;if((B=C.AcB[0]._this)&&(B._cycle!=D
-))B._Done(C.AcB[0]._this=null);if((B=C.ASb[0]._this)&&(B._cycle!=D))B._Done(C.ASb[
-0]._this=null);if((B=C.Avf._this)&&(B._cycle!=D))B._Done(C.Avf._this=null);};return C;
+C._Init=function(){};C._ReInit=function(){var B;if((B=C.Avv._this))B._ReInit(),C.
+Avv._ReInit.call(B);};C.DJ=function(D){var B;if((B=C.AcG[0]._this)&&(B._cycle!=D
+))B._Done(C.AcG[0]._this=null);if((B=C.ASh[0]._this)&&(B._cycle!=D))B._Done(C.ASh[
+0]._this=null);if((B=C.Avv._this)&&(B._cycle!=D))B._Done(C.Avv._this=null);};return C;
 })();
 
 /* VitalControl demonstration application, © Urban GmbH & Co.KG 2025 */
