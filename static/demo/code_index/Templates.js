@@ -44,7 +44,7 @@ function(aArg){A.Core.P._Init.call(this,aArg);this.__proto__=C.Menu;},_className
 "Templates::Menu"};C.AhT={_Init:function(aArg){A.Core.P._Init.call(this,aArg);this.
 __proto__=C.AhT;},_className:"Templates::PickerControl"};
 C._Init=function(){C.AhV.__proto__=A.Core.P;C.Jo.__proto__=A.Core.P;C.Menu.__proto__=
-A.Core.P;C.AhT.__proto__=A.Core.P;};C._ReInit=function(){};C.DJ=function(D){};return C;
+A.Core.P;C.AhT.__proto__=A.Core.P;};C._ReInit=function(){};C.DK=function(D){};return C;
 })();
 
 /* VitalControl demonstration application, © Urban GmbH & Co.KG 2025 */

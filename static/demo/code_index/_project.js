@@ -41,7 +41,7 @@ A.Bosnian=1;A.Bulgarian=2;A.Chinese_TWN=3;A.Czech=4;A.Danish=5;A.Default=0;A.Dut
 13;A.Japanese=14;A.Latvian=15;A.Norwegian=16;A.Polish=17;A.Portuguese=18;A.Romanian=
 19;A.Russian=20;A.Spanish=21;A.Swedish=22;A.Turkish=23;A.Ukrainian=24;A.Croatian=
 25;A.Lithuanian=26;A.Slovenian=27;
-A.abC=[1000,740];A.rs=function(){return A.kR.ANn;};A.zU="URBAN VitalControl - Demo App";
+A.abC=[1000,740];A.rs=function(){return A.kR.ANo;};A.zU="URBAN VitalControl - Demo App";
 A.o7=0;A.wA=0;A.j0=[];A._Init=function(){A.Core._Init();A.acl._Init();A.Graphics.
 _Init();A.aci._Init();A.acg._Init();A.kR._Init();A.acf._Init();A.ach._Init();A.jb.
 _Init();A.fl._Init();A.acx._Init();A.acn._Init();A.acv._Init();A.Device._Init();
@@ -54,10 +54,10 @@ _ReInit();A.fl._ReInit();A.acx._ReInit();A.acn._ReInit();A.acv._ReInit();A.Devic
 _ReInit();A.acq._ReInit();A.aco._ReInit();A.acw._ReInit();A.acr._ReInit();A.acy.
 _ReInit();A.acj._ReInit();A.acA._ReInit();A.acB._ReInit();A.acs._ReInit();A.acm.
 _ReInit();A.acz._ReInit();A.acu._ReInit();A.ack._ReInit();A.acp._ReInit();A.act.
-_ReInit();};A.abA=function(D){A.Core.DJ(D);A.acl.DJ(D);A.Graphics.DJ(D);A.aci.DJ(
-D);A.acg.DJ(D);A.kR.DJ(D);A.acf.DJ(D);A.ach.DJ(D);A.jb.DJ(D);A.fl.DJ(D);A.acx.DJ(
-D);A.acn.DJ(D);A.acv.DJ(D);A.Device.DJ(D);A.acq.DJ(D);A.aco.DJ(D);A.acw.DJ(D);A.
-acr.DJ(D);A.acy.DJ(D);A.acj.DJ(D);A.acA.DJ(D);A.acB.DJ(D);A.acs.DJ(D);A.acm.DJ(D
-);A.acz.DJ(D);A.acu.DJ(D);A.ack.DJ(D);A.acp.DJ(D);A.act.DJ(D);};return A;})();
+_ReInit();};A.abA=function(D){A.Core.DK(D);A.acl.DK(D);A.Graphics.DK(D);A.aci.DK(
+D);A.acg.DK(D);A.kR.DK(D);A.acf.DK(D);A.ach.DK(D);A.jb.DK(D);A.fl.DK(D);A.acx.DK(
+D);A.acn.DK(D);A.acv.DK(D);A.Device.DK(D);A.acq.DK(D);A.aco.DK(D);A.acw.DK(D);A.
+acr.DK(D);A.acy.DK(D);A.acj.DK(D);A.acA.DK(D);A.acB.DK(D);A.acs.DK(D);A.acm.DK(D
+);A.acz.DK(D);A.acu.DK(D);A.ack.DK(D);A.acp.DK(D);A.act.DK(D);};return A;})();
 
 /* VitalControl demonstration application, © Urban GmbH & Co.KG 2025 */

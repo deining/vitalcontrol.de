@@ -40,23 +40,23 @@ fl=(function(){var A=index;var C={};
 C.Ak={_class:function(){return A.aci.B_;},0:{Data:function(){return A.acG;},Cache:[
 ],_this:null}};C.Ag={_class:function(){return A.aci.B_;},0:{Data:function(){return A.
 acF;},Cache:[],_this:null}};C.EN={_class:function(){return A.aci.B_;},0:{Data:function(
-){return A.acE;},Cache:[],_this:null}};C.AeN={_class:function(){return A.aci.B_;
-},0:{Data:function(){return A.acK;},Cache:[],_this:null}};C.H8={_class:function(
+){return A.acE;},Cache:[],_this:null}};C.AeP={_class:function(){return A.aci.B_;
+},0:{Data:function(){return A.acK;},Cache:[],_this:null}};C.H9={_class:function(
 ){return A.aci.B_;},0:{Data:function(){return A.acH;},Cache:[],_this:null}};C.Bi={
 _class:function(){return A.aci.B_;},0:{Data:function(){return A.acL;},Cache:[],_this:
-null}};C.APf={_class:function(){return A.aci.B_;},0:{Data:function(){return A.acI;
-},Cache:[],_this:null}};C.HN={_class:function(){return A.aci.B_;},0:{Data:function(
+null}};C.APg={_class:function(){return A.aci.B_;},0:{Data:function(){return A.acI;
+},Cache:[],_this:null}};C.HO={_class:function(){return A.aci.B_;},0:{Data:function(
 ){return A.acD;},Cache:[],_this:null}};C.Ky={_class:function(){return A.aci.B_;}
-,0:{Data:function(){return A.acC;},Cache:[],_this:null}};C.APg={_class:function(
+,0:{Data:function(){return A.acC;},Cache:[],_this:null}};C.APh={_class:function(
 ){return A.aci.B_;},0:{Data:function(){return A.acJ;},Cache:[],_this:null}};
-C._Init=function(){};C._ReInit=function(){};C.DJ=function(D){var B;if((B=C.Ak[0].
+C._Init=function(){};C._ReInit=function(){};C.DK=function(D){var B;if((B=C.Ak[0].
 _this)&&(B._cycle!=D))B._Done(C.Ak[0]._this=null);if((B=C.Ag[0]._this)&&(B._cycle
 !=D))B._Done(C.Ag[0]._this=null);if((B=C.EN[0]._this)&&(B._cycle!=D))B._Done(C.EN[
-0]._this=null);if((B=C.AeN[0]._this)&&(B._cycle!=D))B._Done(C.AeN[0]._this=null);
-if((B=C.H8[0]._this)&&(B._cycle!=D))B._Done(C.H8[0]._this=null);if((B=C.Bi[0]._this
-)&&(B._cycle!=D))B._Done(C.Bi[0]._this=null);if((B=C.APf[0]._this)&&(B._cycle!=D
-))B._Done(C.APf[0]._this=null);if((B=C.HN[0]._this)&&(B._cycle!=D))B._Done(C.HN[
+0]._this=null);if((B=C.AeP[0]._this)&&(B._cycle!=D))B._Done(C.AeP[0]._this=null);
+if((B=C.H9[0]._this)&&(B._cycle!=D))B._Done(C.H9[0]._this=null);if((B=C.Bi[0]._this
+)&&(B._cycle!=D))B._Done(C.Bi[0]._this=null);if((B=C.APg[0]._this)&&(B._cycle!=D
+))B._Done(C.APg[0]._this=null);if((B=C.HO[0]._this)&&(B._cycle!=D))B._Done(C.HO[
 0]._this=null);if((B=C.Ky[0]._this)&&(B._cycle!=D))B._Done(C.Ky[0]._this=null);if((
-B=C.APg[0]._this)&&(B._cycle!=D))B._Done(C.APg[0]._this=null);};return C;})();
+B=C.APh[0]._this)&&(B._cycle!=D))B._Done(C.APh[0]._this=null);};return C;})();
 
 /* VitalControl demonstration application, © Urban GmbH & Co.KG 2025 */
