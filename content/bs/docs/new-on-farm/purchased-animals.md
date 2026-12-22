@@ -15,7 +15,7 @@ tags: [Novo na farmi]
 Na ovoj listi ćete pronaći sve životinje koje ste kreirali putem grupnog unosa. Možete izvesti ovu listu i tako direktno registrovati svoje dodatke u program za upravljanje stadom DSP-Herde i u HI-Tier. Alternativno, možete izbrisati sve obavijesti o kupovini.
 
 {{% alert title="Savjet" %}}
-Za izvoz podataka potreban vam je priloženi UBS stick. Povežite USB stick sa USB-C adapterom na vaš VitalControl uređaj prije nego što slijedite upute.
+Za izvoz podataka potreban vam je priloženi USB stick. Povežite USB stick sa USB-C adapterom na vaš VitalControl uređaj prije nego što slijedite upute.
 {{% /alert %}}
 
 1. Na glavnom ekranu vašeg VitalControl uređaja, odaberite stavku izbornika <img src="/icons/main/new-on-farm.svg" width="40" align="bottom" alt="Novo na farmi" /> `{{<T "NewOnFarm" >}}` i pritisnite dugme `{{<T "Ok" >}}`.

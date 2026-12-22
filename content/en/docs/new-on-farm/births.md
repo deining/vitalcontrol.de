@@ -15,7 +15,7 @@ tags: [Births]
 In this list you can view your births, edit them and create an export file to register in HI-Tier. To create an export file, proceed as follows:
 
 > [!Note] Hint
-> To export data you need the included UBS stick. Connect the USB stick with the USB-C adapter to your VitalControl device before following the instructions.
+> To export data you need the included USB stick. Connect the USB stick with the USB-C adapter to your VitalControl device before following the instructions.
 
 1. In the main screen of your VitalControl device, select the menu item <img src="/icons/main/new-on-farm.svg" width="40" align="bottom" alt="New on farm" /> `{{<T "NewOnFarm" >}}` and press the `{{<T "Ok" >}}` button.
 

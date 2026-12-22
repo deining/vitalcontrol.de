@@ -68,7 +68,7 @@ Einige Aktionen sind genauso auszuführen wie in der [Alarmliste](../alarm/). Di
 
 ### Gemessene ausblenden {#hide-measured-cows}
 
-Wenn diese Funktion aktiviert ist werden die Tiere, bei denen eine Messung der Temperatur durchgeführt wurde, auf der Trockensteherliste ausgeblendet. Ist diese Funktion nicht aktiviert bleiben die Tiere auf der Liste sichtbar.
+Wenn diese Funktion aktiviert ist werden die Tiere, bei denen eine Messung der Temperatur durchgeführt wurde, auf der Frischmelkerliste ausgeblendet. Ist diese Funktion nicht aktiviert bleiben die Tiere auf der Liste sichtbar.
 
 1. Führen Sie die vorbereitenden Schritte aus.
 

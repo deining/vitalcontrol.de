@@ -7,7 +7,7 @@ draft: false
 slug: geburten
 url: "/docs/zugaenge/geburten/"
 description: >
-  Hier sehen Sie ihre Geburten eine und können ein Datei für die Massenmeldung der Geburten bei HI-Tier erstellen.
+  Hier sehen Sie ihre Geburten ein und können eine Datei für die Massenmeldung der Geburten bei HI-Tier erstellen.
 Kategorien: [Geburten, Datenexport]
 Tags: [Geburten, Datenexport]
 ---
@@ -16,7 +16,7 @@ Tags: [Geburten, Datenexport]
 In dieser Liste können Sie ihre Geburten einsehen, diese bearbeiten und eine Export-Datei erstellen um die Anmeldung in HI-Tier vorzunehmen. Um eine Exportdatei zu erstellen gehen Sie wie folgt vor:
 
 > [!Note] Hinweis
-> Für den Datenexport benötigen Sie den mitgelieferten UBS-Stick. Schließen Sie den USB-Stick mit dem USB-C Adapter an ihr VitalControl-Gerät an bevor Sie der Anleitung folgen.
+> Für den Datenexport benötigen Sie den mitgelieferten USB-Stick. Schließen Sie den USB-Stick mit dem USB-C Adapter an ihr VitalControl-Gerät an bevor Sie der Anleitung folgen.
 
 1. Wählen Sie im Hauptbildschirm Ihres VitalControl-Geräts den Menüpunkt <img src="/icons/main/new-on-farm.svg" width="40" align="bottom" alt="Zugänge" /> `Zugänge` und drücken Sie die Taste `OK`.
 

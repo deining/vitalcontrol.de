@@ -15,7 +15,7 @@ tags: [New on farm]
 In this list you will find all the animals that you have created via bulk recording. You can export this list and thus register your additions directly in the herd management program DSP-Herde and in HI-Tier. Alternatively, you can delete all purchase notices.
 
 {{% alert title="Hint" %}}
-To export data you need the included UBS stick. Connect the USB stick with the USB-C adapter to your VitalControl device before following the instructions.
+To export data you need the included USB stick. Connect the USB stick with the USB-C adapter to your VitalControl device before following the instructions.
 {{% /alert %}}
 
 1. In the main screen of your VitalControl device, select the menu item <img src="/icons/main/new-on-farm.svg" width="40" align="bottom" alt="New on farm" /> `{{<T "NewOnFarm" >}}` and press the `{{<T "Ok" >}}` button.

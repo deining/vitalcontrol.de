@@ -15,7 +15,7 @@ címkék: [Születések]
 Ebben a listában megtekintheti a születéseket, szerkesztheti őket és létrehozhat egy export fájlt a HI-Tier rendszerbe való regisztrációhoz. Az export fájl létrehozásához kövesse az alábbi lépéseket:
 
 {{% alert title="Tipp" %}}
-Az adatok exportálásához szüksége van a mellékelt UBS stickre. Csatlakoztassa az USB stick-et az USB-C adapterrel a VitalControl készülékéhez, mielőtt követné az utasításokat.
+Az adatok exportálásához szüksége van a mellékelt USB stickre. Csatlakoztassa az USB stick-et az USB-C adapterrel a VitalControl készülékéhez, mielőtt követné az utasításokat.
 {{% /alert %}}
 
 1. A VitalControl készülék főképernyőjén válassza ki a <img src="/icons/main/new-on-farm.svg" width="40" align="bottom" alt="Új a farmon" /> `{{<T "NewOnFarm" >}}` menüpontot és nyomja meg az `{{<T "Ok" >}}` gombot.

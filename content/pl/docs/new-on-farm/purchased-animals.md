@@ -15,7 +15,7 @@ tagi: [Nowość na farmie]
 Na tej liście znajdziesz wszystkie zwierzęta, które utworzyłeś za pomocą masowego rejestrowania. Możesz wyeksportować tę listę i tym samym zarejestrować swoje dodatki bezpośrednio w programie zarządzania stadem DSP-Herde i w HI-Tier. Alternatywnie, możesz usunąć wszystkie powiadomienia o zakupie.
 
 {{% alert title="Wskazówka" %}}
-Do eksportu danych potrzebny jest dołączony UBS stick. Podłącz USB stick za pomocą adaptera USB-C do urządzenia VitalControl przed wykonaniem instrukcji.
+Do eksportu danych potrzebny jest dołączony USB stick. Podłącz USB stick za pomocą adaptera USB-C do urządzenia VitalControl przed wykonaniem instrukcji.
 {{% /alert %}}
 
 1. Na głównym ekranie urządzenia VitalControl wybierz pozycję menu <img src="/icons/main/new-on-farm.svg" width="40" align="bottom" alt="Nowość na farmie" /> `{{<T "NewOnFarm" >}}` i naciśnij przycisk `{{<T "Ok" >}}`.

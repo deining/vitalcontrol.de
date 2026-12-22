@@ -7,7 +7,7 @@ draft: false
 slug: zukaeufe-kein-transponder
 url: "/docs/zugaenge/zukaeufe-kein-transponder/"
 description: >
-  Hier weisen Sie ihren neu zugekauften Tiere  einen Transponder zu.
+  Hier weisen Sie ihren neu zugekauften Tieren einen Transponder zu.
 Kategorien: [Zukäufe, Transponder]
 Tags: [Zukäufe, Transponder]
 ---

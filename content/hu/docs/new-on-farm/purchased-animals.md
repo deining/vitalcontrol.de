@@ -15,7 +15,7 @@ címkék: [Új a farmon]
 Ebben a listában megtalálja az összes állatot, amelyet tömeges rögzítés útján hozott létre. Ezt a listát exportálhatja, és így közvetlenül regisztrálhatja a kiegészítéseket a DSP-Herde állománykezelő programban és a HI-Tier-ben. Alternatív megoldásként törölheti az összes vásárlási értesítést.
 
 {{% alert title="Tipp" %}}
-Az adatok exportálásához szüksége van a mellékelt UBS stickre. Csatlakoztassa az USB sticket az USB-C adapterrel a VitalControl készülékéhez, mielőtt követné az utasításokat.
+Az adatok exportálásához szüksége van a mellékelt USB stickre. Csatlakoztassa az USB sticket az USB-C adapterrel a VitalControl készülékéhez, mielőtt követné az utasításokat.
 {{% /alert %}}
 
 1. A VitalControl készülék főképernyőjén válassza ki a <img src="/icons/main/new-on-farm.svg" width="40" align="bottom" alt="Új a farmon" /> `{{<T "NewOnFarm" >}}` menüpontot, és nyomja meg az `{{<T "Ok" >}}` gombot.

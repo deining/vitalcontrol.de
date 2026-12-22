@@ -111,7 +111,7 @@ Um die Zugangsmeldung eines Tieres aus der Liste zu löschen gehen Sie wie folgt
 
 ### Daten eines zu meldenden Tieres bearbeiten {#edit-data-of-purchased-animal}
 
-Um die Daten eines Tieres in der Zugangsliste vorhanden ist, gehen Sie wie folgt vor:
+Um die Daten eines Tieres in der Zugangsliste zu bearbeiten, gehen Sie wie folgt vor:
 
 1. Wählen Sie mit den Pfeiltasten △ ▽ das Tier aus, welches Sie bearbeiten möchten.
 

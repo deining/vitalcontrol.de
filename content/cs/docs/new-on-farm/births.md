@@ -15,7 +15,7 @@ kategorie: [Narození]
 V tomto seznamu můžete zobrazit svá narození, upravit je a vytvořit exportní soubor pro registraci v HI-Tier. Pro vytvoření exportního souboru postupujte následovně:
 
 {{% alert title="Tip" %}}
-Pro export dat potřebujete přiložený UBS stick. Připojte USB stick s USB-C adaptérem k vašemu zařízení VitalControl předtím, než budete pokračovat podle pokynů.
+Pro export dat potřebujete přiložený USB stick. Připojte USB stick s USB-C adaptérem k vašemu zařízení VitalControl předtím, než budete pokračovat podle pokynů.
 {{% /alert %}}
 
 1. Na hlavní obrazovce vašeho zařízení VitalControl vyberte položku menu <img src="/icons/main/new-on-farm.svg" width="40" align="bottom" alt="Nové na farmě" /> `{{<T "NewOnFarm" >}}` a stiskněte tlačítko `{{<T "Ok" >}}`.

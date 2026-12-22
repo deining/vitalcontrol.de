@@ -15,7 +15,7 @@ kategorie: [Nové na farmě]
 V tomto seznamu najdete všechna zvířata, která jste vytvořili prostřednictvím hromadného záznamu. Tento seznam můžete exportovat a tím přímo zaregistrovat své přírůstky v programu pro správu stáda DSP-Herde a v HI-Tier. Alternativně můžete smazat všechny oznámení o nákupu.
 
 {{% alert title="Tip" %}}
-Pro export dat potřebujete přiložený UBS stick. Před pokračováním podle pokynů připojte USB stick s USB-C adaptérem k vašemu zařízení VitalControl.
+Pro export dat potřebujete přiložený USB stick. Před pokračováním podle pokynů připojte USB stick s USB-C adaptérem k vašemu zařízení VitalControl.
 {{% /alert %}}
 
 1. Na hlavní obrazovce vašeho zařízení VitalControl vyberte položku menu <img src="/icons/main/new-on-farm.svg" width="40" align="bottom" alt="Nové na farmě" /> `{{<T "NewOnFarm" >}}` a stiskněte tlačítko `{{<T "Ok" >}}`.

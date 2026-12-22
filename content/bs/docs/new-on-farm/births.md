@@ -15,7 +15,7 @@ tags: [Rođenja]
 Na ovoj listi možete pregledati svoja rođenja, urediti ih i kreirati izvoznu datoteku za registraciju u HI-Tier. Da biste kreirali izvoznu datoteku, postupite na sljedeći način:
 
 {{% alert title="Savjet" %}}
-Za izvoz podataka potreban vam je priloženi UBS stick. Povežite USB stick s USB-C adapterom na vaš VitalControl uređaj prije nego što slijedite upute.
+Za izvoz podataka potreban vam je priloženi USB stick. Povežite USB stick s USB-C adapterom na vaš VitalControl uređaj prije nego što slijedite upute.
 {{% /alert %}}
 
 1. Na glavnom ekranu vašeg VitalControl uređaja, odaberite stavku izbornika <img src="/icons/main/new-on-farm.svg" width="40" align="bottom" alt="New on farm" /> `{{<T "NewOnFarm" >}}` i pritisnite dugme `{{<T "Ok" >}}`.

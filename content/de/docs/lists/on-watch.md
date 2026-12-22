@@ -25,7 +25,7 @@ Auf der Beobachtungsliste finden Sie alle Tiere, die Sie manuell auf die Liste g
 - [Filter setzen](../alarm/#set-filter)
 
 {{% alert title="Hinweis" %}}
-Einige Aktionen sind genauso auszuführen wie in der [Alarmliste](). Diese sind hier nicht erläutert. Führen Sie die vorbereitenden Schritte durch und verwenden Sie den Link der jeweiligen Aktion, um zu der Anleitung zu gelangen.
+Einige Aktionen sind genauso auszuführen wie in der [Alarmliste](../alarm/). Diese sind hier nicht erläutert. Führen Sie die vorbereitenden Schritte durch und verwenden Sie den Link der jeweiligen Aktion, um zu der Anleitung zu gelangen.
 {{% /alert %}}
 
 Die Beobachtungsliste ist wie folgt aufgebaut:
@@ -70,6 +70,6 @@ Die Beobachtungsliste ist wie folgt aufgebaut:
 
 3. Wählen Sie innerhalb der Beobachtungsliste mit den Pfeiltasten △ ▽ das gewünschte Tier aus und bestätigen Sie mit `OK`. Alternativ können Sie ein Tier suchen. Verwenden Sie die `An/Aus` Taste <img src="/icons/footer/search.svg" width="15" align="bottom" alt="Lupe" /> und nutzen Sie die Pfeiltasten ◁ ▷ △ ▽ um die gewünschten Ziffern auszuwählen. Bestätigen Sie abschließend mit `OK`.
 
-4. Das Tier ist nun, abhängig von seinem Ausgangsstatus, zu der Alarmliste hinzugefügt oder von dieser entfernt.
+4. Das Tier ist nun, abhängig von seinem Ausgangsstatus, zu der Beobachtungsliste hinzugefügt oder von dieser entfernt.
 
    ![VitalControl Listen Beobachtungsliste](../bilder/alarmstatusaendern.png "Alarmstatus ändern")

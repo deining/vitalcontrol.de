@@ -20,7 +20,7 @@ Um erfolgreich eine [Massenmeldung] ihrer zugekauften Tiere bei der HI-Tier Date
         <a name="EingabeBetriebsdaten"><figcaption class="figure-caption fs-6">Abbildung 1: Aufruf des Bildschirms <span style="font-style: italic;">Eingabe Betriebsdaten</span></figcaption></a>
     </figure>
 
-3. Bestätigen Sie mit `OK`, sobald Sie ihre Nummernfolge korrekt eingeben ist. Das Land ihrer Betriebsstätte und ihre Betriebsnummer sind jetzt auf dem Gerät gespeichert.
+3. Bestätigen Sie mit `OK`, sobald Ihr Land korrekt ausgewählt wurde und Ihre Betriebsnummer korrekt eingegeben ist. Das Land ihrer Betriebsstätte und ihre Betriebsnummer sind jetzt dauerhaft auf dem Gerät gespeichert.
 
 <div style="max-width: 80%; margin-top: 45px;">
 <div class="container-fluid">
