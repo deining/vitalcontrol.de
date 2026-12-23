@@ -13,9 +13,9 @@ jobs:
   deploy:
     runs-on: ubuntu-26.04
     env:
-      GO_VERSION: 1.27.4
-      HUGO_VERSION: 0.171.0
-      DART_SASS_VERSION: 1.108.2
+      GO_VERSION: 1.27.5
+      HUGO_VERSION: 0.173.0
+      DART_SASS_VERSION: 1.109.0
     concurrency:
       group: ${{ github.workflow }}-${{ github.ref }}
     steps:
